@@ -43,7 +43,7 @@
                <p>Folders: 1837-1848 (broadside), 1849-1852 (Art)</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="295">295</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="20775">20,775</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="296">296</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="20910">20,910</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -73,10 +73,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-24T23:01:02-05:00</eventdatetime>
+            <eventdatetime>2026-11-30T23:01:00-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday November 24, 2026 at 23:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Monday November 30, 2026 at 23:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -21265,6 +21265,35 @@
                         <todate standarddate="1930">1930</todate>
                      </daterange>
                   </unitdatestructured>
+                  <daoset altrender="/repositories/11/digital_objects/368693">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/33926257"
+                          identifier="oid:33926257"
+                          linktitle="135 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/33926328/full/!150,150/0/default.jpg"
+                          identifier="oid:33926257"
+                          linktitle="135 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33926257"
+                          identifier="oid:33926257"
+                          linktitle="135 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Nitrate negatives</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
                <accessrestrict id="aspace_13b210fd86e09c4b8abf7f09cccadf03" localtype="NoRequest">
                   <head>Conditions Governing Access</head>
