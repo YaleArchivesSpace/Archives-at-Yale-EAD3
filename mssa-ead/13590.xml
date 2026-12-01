@@ -39,6 +39,9 @@
             <controlnote localtype="offsite">
                <p>Box: 1</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="88">88</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -70,10 +73,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-13T03:03:26-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:31:48-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday October 13, 2026 at 03:03</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:31</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -445,6 +448,35 @@
                <container id="aspace_5daba713118c8efdb27bc9aa18435fed_c2"
                           localtype="folder"
                           parent="aspace_5daba713118c8efdb27bc9aa18435fed_c1">11</container>
+               <daoset altrender="/repositories/12/digital_objects/368943">
+                  <dao actuate="onrequest"
+                       audience="external"
+                       daotype="unknown"
+                       href="https://collections.library.yale.edu/manifests/33968097"
+                       identifier="oid:33968097"
+                       linktitle="88 images"
+                       linkrole="text-json"
+                       show="embed"/>
+                  <dao actuate="onrequest"
+                       audience="external"
+                       daotype="unknown"
+                       href="https://collections.library.yale.edu/iiif/2/33969750/full/!150,150/0/default.jpg"
+                       identifier="oid:33968097"
+                       linktitle="88 images"
+                       linkrole="image-thumbnail"
+                       show="embed"/>
+                  <dao actuate="onrequest"
+                       audience="external"
+                       daotype="unknown"
+                       href="https://collections.library.yale.edu/catalog/33968097"
+                       identifier="oid:33968097"
+                       linktitle="88 images"
+                       linkrole="text-html"
+                       show="new"/>
+                  <descriptivenote>
+                     <p>Public Transit Committee</p>
+                  </descriptivenote>
+               </daoset>
             </did>
          </c>
          <c altrender="/repositories/12/archival_objects/3870116"

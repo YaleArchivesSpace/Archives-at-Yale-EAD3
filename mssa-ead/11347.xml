@@ -39,6 +39,9 @@
             <controlnote>
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="204">204</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -64,10 +67,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-13T03:03:25-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:32:36-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday October 13, 2026 at 03:03</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:32</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -170,6 +173,35 @@
                   <container id="aspace_2db045738b61cf060c3e36f7878f5359_c2"
                              localtype="folder"
                              parent="aspace_2db045738b61cf060c3e36f7878f5359_c1">1</container>
+                  <daoset altrender="/repositories/12/digital_objects/368949">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/33968021"
+                          identifier="oid:33968021"
+                          linktitle="204 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/33969853/full/!150,150/0/default.jpg"
+                          identifier="oid:33968021"
+                          linktitle="204 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33968021"
+                          identifier="oid:33968021"
+                          linktitle="204 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Photocopy of diary</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/3245116"

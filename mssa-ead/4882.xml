@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="9">9</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="818">818</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="13">13</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1360">1,360</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-10T03:04:27-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:13:45-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday October 10, 2026 at 03:04</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:13</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -15982,6 +15982,35 @@ See: <ref actuate="onrequest" show="replace" target="ref480">box 11, folders 383
                                    label="Mixed Materials"
                                    localtype="box">48</container>
                         <container id="aspace_ref939_c2" localtype="folder" parent="aspace_ref939_c1">343</container>
+                        <daoset altrender="/repositories/12/digital_objects/368731">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/manifests/33936075"
+                                identifier="oid:33936075"
+                                linktitle="170 images"
+                                linkrole="text-json"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/iiif/2/33936377/full/!150,150/0/default.jpg"
+                                identifier="oid:33936075"
+                                linktitle="170 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33936075"
+                                identifier="oid:33936075"
+                                linktitle="170 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Album</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                </c>
@@ -16310,6 +16339,35 @@ See: <ref actuate="onrequest" show="replace" target="ref480">box 11, folders 383
                                    label="Mixed Materials"
                                    localtype="box">50</container>
                         <container id="aspace_ref961_c2" localtype="folder" parent="aspace_ref961_c1">364</container>
+                        <daoset altrender="/repositories/12/digital_objects/368732">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/manifests/33936136"
+                                identifier="oid:33936136"
+                                linktitle="90 images"
+                                linkrole="text-json"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/iiif/2/33936346/full/!150,150/0/default.jpg"
+                                identifier="oid:33936136"
+                                linktitle="90 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33936136"
+                                identifier="oid:33936136"
+                                linktitle="90 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Album</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                   <c altrender="/repositories/12/archival_objects/2024428"
@@ -16384,6 +16442,35 @@ See: <ref actuate="onrequest" show="replace" target="ref480">box 11, folders 383
                                 label="Mixed Materials"
                                 localtype="box">51</container>
                      <container id="aspace_ref966_c2" localtype="folder" parent="aspace_ref966_c1">369</container>
+                     <daoset altrender="/repositories/12/digital_objects/368730">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33936251"
+                             identifier="oid:33936251"
+                             linktitle="162 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33936381/full/!150,150/0/default.jpg"
+                             identifier="oid:33936251"
+                             linktitle="162 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33936251"
+                             identifier="oid:33936251"
+                             linktitle="162 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Reports in scientific journals of the eclipse</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/2024433"
@@ -30544,6 +30631,35 @@ taken from <title render="italic">
                      <container id="aspace_ref1794_c2"
                                 localtype="folder"
                                 parent="aspace_ref1794_c1">46</container>
+                     <daoset altrender="/repositories/12/digital_objects/368729">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33936340"
+                             identifier="oid:33936340"
+                             linktitle="120 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33936359/full/!150,150/0/default.jpg"
+                             identifier="oid:33936340"
+                             linktitle="120 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33936340"
+                             identifier="oid:33936340"
+                             linktitle="120 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Rhoda Peck Todd newspaper accounts and letters</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/2025224"

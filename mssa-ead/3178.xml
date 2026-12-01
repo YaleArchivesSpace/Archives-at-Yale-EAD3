@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="586">586</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="4">4</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1182">1,182</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-12T03:01:08-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:23:14-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday October 12, 2026 at 03:01</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:23</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -309,6 +309,27 @@
                              label="Mixed Materials"
                              localtype="box">3</container>
                   <container id="aspace_ref19_c2" localtype="folder" parent="aspace_ref19_c1">22-23</container>
+                  <daoset altrender="/repositories/12/digital_objects/368870">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:33956972"
+                          linktitle="211 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33956972"
+                          identifier="oid:33956972"
+                          linktitle="211 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Bolling, George M.</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1197734"
@@ -1103,6 +1124,27 @@
                              label="Mixed Materials"
                              localtype="box">13</container>
                   <container id="aspace_ref62_c2" localtype="folder" parent="aspace_ref62_c1">116-118</container>
+                  <daoset altrender="/repositories/12/digital_objects/368864">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:33957135"
+                          linktitle="158 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33957135"
+                          identifier="oid:33957135"
+                          linktitle="158 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Harris, Zellig</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1197777"
@@ -2719,6 +2761,27 @@
                              label="Mixed Materials"
                              localtype="box">28</container>
                   <container id="aspace_ref147_c2" localtype="folder" parent="aspace_ref147_c1">278-279</container>
+                  <daoset altrender="/repositories/12/digital_objects/368876">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:33957442"
+                          linktitle="227 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33957442"
+                          identifier="oid:33957442"
+                          linktitle="227 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Swadesh, Morris</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1197862"

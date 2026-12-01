@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="9">9</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="342">342</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="12">12</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="762">762</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-10T03:49:16-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:21:28-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday October 10, 2026 at 03:49</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:21</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -4276,6 +4276,27 @@ See: <ref actuate="onrequest" show="replace" target="ref2095">box 58, folder 173
                                 label="Mixed Materials"
                                 localtype="box">3</container>
                      <container id="aspace_ref218_c2" localtype="folder" parent="aspace_ref218_c1">68</container>
+                     <daoset altrender="/repositories/12/digital_objects/368820">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33950757"
+                             linktitle="104 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33950757"
+                             identifier="oid:33950757"
+                             linktitle="104 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Harr - Harv</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1456483"
@@ -18360,6 +18381,27 @@ See also: <ref actuate="onrequest" show="replace" target="ref1408">box 37, folde
                                 label="Mixed Materials"
                                 localtype="box">22</container>
                      <container id="aspace_ref948_c2" localtype="folder" parent="aspace_ref948_c1">111</container>
+                     <daoset altrender="/repositories/12/digital_objects/368827">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33950918"
+                             linktitle="178 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33950918"
+                             identifier="oid:33950918"
+                             linktitle="178 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>"The Original Understanding and the Segregation Decision," Harvard Law Review: memorandum for Felix Frankfurter</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1457207"
@@ -29688,6 +29730,27 @@ to the Pentagon Papers," <title render="italic">
                         <container id="aspace_ref1485_c2"
                                    localtype="folder"
                                    parent="aspace_ref1485_c1">61</container>
+                        <daoset altrender="/repositories/12/digital_objects/368832">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                identifier="oid:33951050"
+                                linktitle="138 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33951050"
+                                identifier="oid:33951050"
+                                linktitle="138 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>correspondence</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                </c>

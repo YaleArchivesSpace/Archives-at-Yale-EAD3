@@ -40,6 +40,9 @@
             <controlnote>
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="3">3</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="788">788</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -71,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-29T03:00:41-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:25:42-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday October 29, 2026 at 03:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:25</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -7565,6 +7568,27 @@
                                 label="Mixed Materials"
                                 localtype="box">1</container>
                      <container id="aspace_ref544_c2" localtype="folder" parent="aspace_ref544_c1">9</container>
+                     <daoset altrender="/repositories/12/digital_objects/368850">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33954021"
+                             linktitle="288 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33954021"
+                             identifier="oid:33954021"
+                             linktitle="288 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>vol. VIII: 1-4</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <scopecontent id="aspace_c9ca3496336ef63f5c5679e9f9427454">
                      <head>Scope and Contents</head>
@@ -7699,6 +7723,27 @@
                                 label="Mixed Materials"
                                 localtype="box">2</container>
                      <container id="aspace_ref555_c2" localtype="folder" parent="aspace_ref555_c1">12-15</container>
+                     <daoset altrender="/repositories/12/digital_objects/368891">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33956285"
+                             linktitle="368 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33956285"
+                             identifier="oid:33956285"
+                             linktitle="368 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>1994-1997 1994-1997</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1478361"
@@ -7719,6 +7764,27 @@
                                 label="Mixed Materials"
                                 localtype="box">2</container>
                      <container id="aspace_ref556_c2" localtype="folder" parent="aspace_ref556_c1">16</container>
+                     <daoset altrender="/repositories/12/digital_objects/368858">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33956433"
+                             linktitle="132 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33956433"
+                             identifier="oid:33956433"
+                             linktitle="132 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>vol. XII: 1-3</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <scopecontent id="aspace_e0bf54849fec47948c044645ff4ea5cb">
                      <head>Scope and Contents</head>

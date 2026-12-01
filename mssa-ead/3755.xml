@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="4">4</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="91">91</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="5">5</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="563">563</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-18T03:04:33-05:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:32:38-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 18, 2026 at 03:04</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:32</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -257,6 +257,35 @@
                                 id="aspace_ref13_c3"
                                 label="Mixed Materials"
                                 localtype="reel">1U</container>
+                     <daoset altrender="/repositories/12/digital_objects/368950">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33964411"
+                             identifier="oid:33964411"
+                             linktitle="472 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33964842/full/!150,150/0/default.jpg"
+                             identifier="oid:33964411"
+                             linktitle="472 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33964411"
+                             identifier="oid:33964411"
+                             linktitle="472 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Author: Villalobos, Gabriel Fernandez de (Marquis de Varinas). Title: Grandeza de Yndias Estado eclesíastico, político y civil de ellas. Location: [Havana?] Description: Handwritten copy of a memorial [directed to the king of Spain?] which focuses on the economic, geographical, and military circumstances of the provinces of the Spanish empire. The major focus of the work is the Caribbean Basin region and the ports of that area. Also included is a discussion of the general political and economic problems facing the empire. This copy was made in 1849 in Madrid by Domingo Guzman del Monte from a copy. Based on the 1990 published edition of the work, Guzman del Monte's copy may be one of only two in existence.</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <accessrestrict id="aspace_5fa5da012413654990a5d4219daf7898" localtype="UseSurrogate">
                      <head>Conditions Governing Access</head>

@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="5">5</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="183">183</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="11">11</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1117">1,117</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-17T03:08:27-05:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:31:01-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday November 17, 2026 at 03:08</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:31</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -1502,6 +1502,35 @@
                                 label="Mixed Materials"
                                 localtype="box">1</container>
                      <container id="aspace_ref81_c2" localtype="folder" parent="aspace_ref81_c1">2</container>
+                     <daoset altrender="/repositories/12/digital_objects/368929">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33964738"
+                             identifier="oid:33964738"
+                             linktitle="400 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33965076/full/!150,150/0/default.jpg"
+                             identifier="oid:33964738"
+                             linktitle="400 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33964738"
+                             identifier="oid:33964738"
+                             linktitle="400 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Correspondence</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1204426"
@@ -1517,6 +1546,35 @@
                                 label="Mixed Materials"
                                 localtype="box">1</container>
                      <container id="aspace_ref82_c2" localtype="folder" parent="aspace_ref82_c1">3</container>
+                     <daoset altrender="/repositories/12/digital_objects/368914">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33964742"
+                             identifier="oid:33964742"
+                             linktitle="4 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33964749/full/!150,150/0/default.jpg"
+                             identifier="oid:33964742"
+                             linktitle="4 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33964742"
+                             identifier="oid:33964742"
+                             linktitle="4 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Interview with Kofi Busia</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1204427"
@@ -1537,6 +1595,35 @@
                                 label="Mixed Materials"
                                 localtype="box">1</container>
                      <container id="aspace_ref83_c2" localtype="folder" parent="aspace_ref83_c1">4</container>
+                     <daoset altrender="/repositories/12/digital_objects/368913">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33964750"
+                             identifier="oid:33964750"
+                             linktitle="8 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33964763/full/!150,150/0/default.jpg"
+                             identifier="oid:33964750"
+                             linktitle="8 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33964750"
+                             identifier="oid:33964750"
+                             linktitle="8 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Manuscripts and Archives (MSSA) ceremony bringing his African photographs to the African collections</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1204428"
@@ -1557,6 +1644,35 @@
                                 label="Mixed Materials"
                                 localtype="box">1</container>
                      <container id="aspace_ref84_c2" localtype="folder" parent="aspace_ref84_c1">5</container>
+                     <daoset altrender="/repositories/12/digital_objects/368922">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33964904"
+                             identifier="oid:33964904"
+                             linktitle="160 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33965064/full/!150,150/0/default.jpg"
+                             identifier="oid:33964904"
+                             linktitle="160 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33964904"
+                             identifier="oid:33964904"
+                             linktitle="160 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Speaking engagements</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1204429"
@@ -1621,6 +1737,35 @@
                                 label="Mixed Materials"
                                 localtype="box">1</container>
                      <container id="aspace_ref86_c2" localtype="folder" parent="aspace_ref86_c1">7</container>
+                     <daoset altrender="/repositories/12/digital_objects/368938">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33965126"
+                             identifier="oid:33965126"
+                             linktitle="340 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33965572/full/!150,150/0/default.jpg"
+                             identifier="oid:33965126"
+                             linktitle="340 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33965126"
+                             identifier="oid:33965126"
+                             linktitle="340 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>The United Nations and the Peace Corps</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
             </c>
@@ -1642,6 +1787,35 @@
                              label="Mixed Materials"
                              localtype="box">1</container>
                   <container id="aspace_ref87_c2" localtype="folder" parent="aspace_ref87_c1">8</container>
+                  <daoset altrender="/repositories/12/digital_objects/368916">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/33965149"
+                          identifier="oid:33965149"
+                          linktitle="22 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/33965170/full/!150,150/0/default.jpg"
+                          identifier="oid:33965149"
+                          linktitle="22 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33965149"
+                          identifier="oid:33965149"
+                          linktitle="22 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Carew, Jan, "The Coup in Ghana"</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1204432"

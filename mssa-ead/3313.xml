@@ -40,6 +40,9 @@
             <controlnote>
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="2">2</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="10">10</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -71,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-12T03:04:28-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:23:20-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday October 12, 2026 at 03:04</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:23</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2061,6 +2064,35 @@
                      <container id="aspace_6206be9b8887e388d3b77a5f571accb8_c2"
                                 localtype="folder"
                                 parent="aspace_6206be9b8887e388d3b77a5f571accb8_c1">5</container>
+                     <daoset altrender="/repositories/12/digital_objects/368877">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33962115"
+                             identifier="oid:33962115"
+                             linktitle="2 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33962122/full/!150,150/0/default.jpg"
+                             identifier="oid:33962115"
+                             linktitle="2 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33962115"
+                             identifier="oid:33962115"
+                             linktitle="2 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Group photograph with women in traditional attire and Mr. and Mrs. Ladd, Korea</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/2640248"
@@ -2152,6 +2184,35 @@
                      <container id="aspace_de69ef3ceb5acd7d3691890f924ed312_c2"
                                 localtype="folder"
                                 parent="aspace_de69ef3ceb5acd7d3691890f924ed312_c1">10</container>
+                     <daoset altrender="/repositories/12/digital_objects/368880">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33962121"
+                             identifier="oid:33962121"
+                             linktitle="8 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33962136/full/!150,150/0/default.jpg"
+                             identifier="oid:33962121"
+                             linktitle="8 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33962121"
+                             identifier="oid:33962121"
+                             linktitle="8 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Photograph of Mrs. Ladd with Korean women and the daughters of Itialian consul Luigi Casati, Seoul, Korea</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/2640253"

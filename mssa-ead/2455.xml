@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2025-03-18T05:51:04-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:13:42-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday March 18, 2025 at 05:51</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:13</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -91,13 +91,15 @@
             <language langcode="eng">English</language>
          </langmaterial>
          <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-            <quantity>2.5</quantity>
+            <quantity>2.7</quantity>
             <unittype>Linear Feet</unittype>
          </physdescstructured>
-         <unitdatestructured altrender="1921-1948" label="creation" unitdatetype="inclusive">
+         <unitdatestructured altrender="1921-1948, 2026"
+                             label="creation"
+                             unitdatetype="inclusive">
             <daterange>
                <fromdate standarddate="1921">1921</fromdate>
-               <todate standarddate="1948">1948</todate>
+               <todate standarddate="2026">2026</todate>
             </daterange>
          </unitdatestructured>
          <abstract id="aspace_98b32ccf2b305f4ac1987cc0215b79e9">The records consist of correspondence, manuscripts, legal and financial papers, and cartoons documenting the Yale Record.</abstract>

@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="20">20</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="705">705</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="22">22</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="965">965</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-09T03:11:33-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:04:18-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday October  9, 2026 at 03:11</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:04</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -29216,6 +29216,35 @@
                            <container id="aspace_ref1398_c2"
                                       localtype="folder"
                                       parent="aspace_ref1398_c1">339</container>
+                           <daoset altrender="/repositories/12/digital_objects/368675">
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/manifests/33924677"
+                                   identifier="oid:33924677"
+                                   linktitle="34 images"
+                                   linkrole="text-json"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/iiif/2/33924739/full/!150,150/0/default.jpg"
+                                   identifier="oid:33924677"
+                                   linktitle="34 images"
+                                   linkrole="image-thumbnail"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/catalog/33924677"
+                                   identifier="oid:33924677"
+                                   linktitle="34 images"
+                                   linkrole="text-html"
+                                   show="new"/>
+                              <descriptivenote>
+                                 <p>Steffen's reports</p>
+                              </descriptivenote>
+                           </daoset>
                         </did>
                      </c>
                      <c altrender="/repositories/12/archival_objects/1403826"
@@ -29238,6 +29267,35 @@
                            <container id="aspace_ref1399_c2"
                                       localtype="folder"
                                       parent="aspace_ref1399_c1">340 - 341</container>
+                           <daoset altrender="/repositories/12/digital_objects/368684">
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/manifests/33924896"
+                                   identifier="oid:33924896"
+                                   linktitle="226 images"
+                                   linkrole="text-json"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/iiif/2/33925197/full/!150,150/0/default.jpg"
+                                   identifier="oid:33924896"
+                                   linktitle="226 images"
+                                   linkrole="image-thumbnail"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/catalog/33924896"
+                                   identifier="oid:33924896"
+                                   linktitle="226 images"
+                                   linkrole="text-html"
+                                   show="new"/>
+                              <descriptivenote>
+                                 <p>Bullitt's report to Wilson and Peace Commission</p>
+                              </descriptivenote>
+                           </daoset>
                         </did>
                      </c>
                      <c altrender="/repositories/12/archival_objects/1403827"

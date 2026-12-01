@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="5">5</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="9">9</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="7">7</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="403">403</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-12T03:01:23-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:25:55-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday October 12, 2026 at 03:01</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:25</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -17175,6 +17175,35 @@
                              id="aspace_ref858_c1"
                              label="Mixed Materials"
                              localtype="box">22</container>
+                  <daoset altrender="/repositories/12/digital_objects/368868">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/33958602"
+                          identifier="oid:33958602"
+                          linktitle="86 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/33958712/full/!150,150/0/default.jpg"
+                          identifier="oid:33958602"
+                          linktitle="86 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33958602"
+                          identifier="oid:33958602"
+                          linktitle="86 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>No. 1: Dutton, Matthew Rice (1783-1825): diary and notebook including an essay on Persia and a note on his will</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1482254"
@@ -22636,6 +22665,35 @@ of Yale University and Its Colleges at New Haven</part>
                              id="aspace_ref1143_c1"
                              label="Mixed Materials"
                              localtype="box">67</container>
+                  <daoset altrender="/repositories/12/digital_objects/368895">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/33958937"
+                          identifier="oid:33958937"
+                          linktitle="308 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/33959263/full/!150,150/0/default.jpg"
+                          identifier="oid:33958937"
+                          linktitle="308 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33958937"
+                          identifier="oid:33958937"
+                          linktitle="308 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>No. 266: Fuller, Daniel (Class of 1808): Diary containing observations on student life and local history</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1482529"

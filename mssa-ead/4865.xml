@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="68">68</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1879">1,879</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="71">71</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="2635">2,635</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-17T03:13:28-05:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:35:09-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday November 17, 2026 at 03:13</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:35</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -7490,6 +7490,27 @@
                                    label="Mixed Materials"
                                    localtype="box">45</container>
                         <container id="aspace_ref369_c2" localtype="folder" parent="aspace_ref369_c1">150</container>
+                        <daoset altrender="/repositories/12/digital_objects/368899">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                identifier="oid:33963149"
+                                linktitle="28 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33963149"
+                                identifier="oid:33963149"
+                                linktitle="28 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Condition 21, prediction of behavior</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                   <c altrender="/repositories/12/archival_objects/2007745"
@@ -7622,6 +7643,27 @@
                                    label="Mixed Materials"
                                    localtype="box">45</container>
                         <container id="aspace_ref375_c2" localtype="folder" parent="aspace_ref375_c1">156</container>
+                        <daoset altrender="/repositories/12/digital_objects/368910">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                identifier="oid:33963220"
+                                linktitle="74 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33963220"
+                                identifier="oid:33963220"
+                                linktitle="74 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Responsibility clock</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                   <c altrender="/repositories/12/archival_objects/2007751"
@@ -37590,6 +37632,27 @@ correspondence</unittitle>
                   <container id="aspace_a108f8208b7e1060ea3b8f80dbf01cc7_c2"
                              localtype="folder"
                              parent="aspace_a108f8208b7e1060ea3b8f80dbf01cc7_c1">11-12</container>
+                  <daoset altrender="/repositories/12/digital_objects/368956">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:33963121"
+                          linktitle="654 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33963121"
+                          identifier="oid:33963121"
+                          linktitle="654 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Milgram student papers, correspondence, press releases, etc.</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/2374252"

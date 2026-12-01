@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="2">2</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="172">172</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="5">5</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="420">420</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-17T03:09:26-05:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:26:14-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday November 17, 2026 at 03:09</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:26</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -195,6 +195,27 @@
                           label="Mixed Materials"
                           localtype="box">1</container>
                <container id="aspace_ref10_c2" localtype="folder" parent="aspace_ref10_c1">2</container>
+               <daoset altrender="/repositories/12/digital_objects/368903">
+                  <dao actuate="onrequest"
+                       audience="external"
+                       daotype="unknown"
+                       href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                       identifier="oid:33962534"
+                       linktitle="86 images"
+                       linkrole="image-thumbnail"
+                       show="embed"/>
+                  <dao actuate="onrequest"
+                       audience="external"
+                       daotype="unknown"
+                       href="https://collections.library.yale.edu/catalog/33962534"
+                       identifier="oid:33962534"
+                       linktitle="86 images"
+                       linkrole="text-html"
+                       show="new"/>
+                  <descriptivenote>
+                     <p>"The Fighting 4077th"</p>
+                  </descriptivenote>
+               </daoset>
             </did>
          </c>
          <c altrender="/repositories/12/archival_objects/1249022"
@@ -425,6 +446,27 @@
                           label="Mixed Materials"
                           localtype="box">1</container>
                <container id="aspace_ref21_c2" localtype="folder" parent="aspace_ref21_c1">13</container>
+               <daoset altrender="/repositories/12/digital_objects/368900">
+                  <dao actuate="onrequest"
+                       audience="external"
+                       daotype="unknown"
+                       href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                       identifier="oid:33962596"
+                       linktitle="80 images"
+                       linkrole="image-thumbnail"
+                       show="embed"/>
+                  <dao actuate="onrequest"
+                       audience="external"
+                       daotype="unknown"
+                       href="https://collections.library.yale.edu/catalog/33962596"
+                       identifier="oid:33962596"
+                       linktitle="80 images"
+                       linkrole="text-html"
+                       show="new"/>
+                  <descriptivenote>
+                     <p>"Sometimes You Hear the Bullet"</p>
+                  </descriptivenote>
+               </daoset>
             </did>
          </c>
          <c altrender="/repositories/12/archival_objects/1249033"
@@ -3111,6 +3153,27 @@
                           label="Mixed Materials"
                           localtype="box">7</container>
                <container id="aspace_ref147_c2" localtype="folder" parent="aspace_ref147_c1">142</container>
+               <daoset altrender="/repositories/12/digital_objects/368904">
+                  <dao actuate="onrequest"
+                       audience="external"
+                       daotype="unknown"
+                       href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                       identifier="oid:33962655"
+                       linktitle="82 images"
+                       linkrole="image-thumbnail"
+                       show="embed"/>
+                  <dao actuate="onrequest"
+                       audience="external"
+                       daotype="unknown"
+                       href="https://collections.library.yale.edu/catalog/33962655"
+                       identifier="oid:33962655"
+                       linktitle="82 images"
+                       linkrole="text-html"
+                       show="new"/>
+                  <descriptivenote>
+                     <p>"Dear Sis"</p>
+                  </descriptivenote>
+               </daoset>
             </did>
          </c>
          <c altrender="/repositories/12/archival_objects/1249159"

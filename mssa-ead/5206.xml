@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practices Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="44">44</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="2">2</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="464">464</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-13T03:02:51-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:35:27-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday October 13, 2026 at 03:02</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:35</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -7570,6 +7570,35 @@
                                          label="Mixed Materials"
                                          localtype="box">32</container>
                               <container id="aspace_ref407_c2" localtype="folder" parent="aspace_ref407_c1">5-9</container>
+                              <daoset altrender="/repositories/12/digital_objects/368957">
+                                 <dao actuate="onrequest"
+                                      audience="external"
+                                      daotype="unknown"
+                                      href="https://collections.library.yale.edu/manifests/33966866"
+                                      identifier="oid:33966866"
+                                      linktitle="420 images"
+                                      linkrole="text-json"
+                                      show="embed"/>
+                                 <dao actuate="onrequest"
+                                      audience="external"
+                                      daotype="unknown"
+                                      href="https://collections.library.yale.edu/iiif/2/33969274/full/!150,150/0/default.jpg"
+                                      identifier="oid:33966866"
+                                      linktitle="420 images"
+                                      linkrole="image-thumbnail"
+                                      show="embed"/>
+                                 <dao actuate="onrequest"
+                                      audience="external"
+                                      daotype="unknown"
+                                      href="https://collections.library.yale.edu/catalog/33966866"
+                                      identifier="oid:33966866"
+                                      linktitle="420 images"
+                                      linkrole="text-html"
+                                      show="new"/>
+                                 <descriptivenote>
+                                    <p>Chapters 18-22</p>
+                                 </descriptivenote>
+                              </daoset>
                            </did>
                         </c>
                         <c altrender="/repositories/12/archival_objects/2063366"

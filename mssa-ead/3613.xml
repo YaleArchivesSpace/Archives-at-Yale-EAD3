@@ -40,6 +40,9 @@
             <controlnote>
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="4">4</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="236">236</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -71,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-10T04:14:12-04:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:21:21-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday October 10, 2026 at 04:14</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:21</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -1813,6 +1816,35 @@
                              label="Mixed Materials"
                              localtype="box">1</container>
                   <container id="aspace_ref119_c2" localtype="folder" parent="aspace_ref119_c1">9</container>
+                  <daoset altrender="/repositories/12/digital_objects/368813">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/33951077"
+                          identifier="oid:33951077"
+                          linktitle="26 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/33951114/full/!150,150/0/default.jpg"
+                          identifier="oid:33951077"
+                          linktitle="26 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33951077"
+                          identifier="oid:33951077"
+                          linktitle="26 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Volume 8. Piedmont, Lombardy (including Turin, Milan, rice fields, Varedo, Monza)</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1207075"
@@ -1841,6 +1873,35 @@
                              label="Mixed Materials"
                              localtype="box">2</container>
                   <container id="aspace_ref121_c2" localtype="folder" parent="aspace_ref121_c1">11</container>
+                  <daoset altrender="/repositories/12/digital_objects/368815">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/33951115"
+                          identifier="oid:33951115"
+                          linktitle="32 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/33951158/full/!150,150/0/default.jpg"
+                          identifier="oid:33951115"
+                          linktitle="32 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33951115"
+                          identifier="oid:33951115"
+                          linktitle="32 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Volume 10. Italian troops #1, ambulances, rolling canteens, station canteens, rest houses, gift distribution</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1207077"
@@ -1855,6 +1916,35 @@
                              label="Mixed Materials"
                              localtype="box">2</container>
                   <container id="aspace_ref122_c2" localtype="folder" parent="aspace_ref122_c1">12</container>
+                  <daoset altrender="/repositories/12/digital_objects/368814">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/33951148"
+                          identifier="oid:33951148"
+                          linktitle="28 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/33951182/full/!150,150/0/default.jpg"
+                          identifier="oid:33951148"
+                          linktitle="28 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33951148"
+                          identifier="oid:33951148"
+                          linktitle="28 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Volume 11. Italian troops #2, ambulances, rolling canteens, station canteen, rest houses, gift distribution</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1207078"
@@ -1987,6 +2077,35 @@
                              id="aspace_ref131_c1"
                              label="Mixed Materials"
                              localtype="box">2</container>
+                  <daoset altrender="/repositories/12/digital_objects/368830">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/33951306"
+                          identifier="oid:33951306"
+                          linktitle="150 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/33951490/full/!150,150/0/default.jpg"
+                          identifier="oid:33951306"
+                          linktitle="150 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/33951306"
+                          identifier="oid:33951306"
+                          linktitle="150 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Card file</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1207086"

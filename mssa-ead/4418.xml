@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="460">460</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="3344">3,344</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="465">465</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="3800">3,800</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-17T03:04:07-05:00</eventdatetime>
+            <eventdatetime>2026-12-01T03:18:54-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday November 17, 2026 at 03:04</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:18</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -4236,6 +4236,35 @@
                                          label="Mixed Materials"
                                          localtype="box">11</container>
                               <container id="aspace_ref198_c2" localtype="folder" parent="aspace_ref198_c1">175</container>
+                              <daoset altrender="/repositories/12/digital_objects/368768">
+                                 <dao actuate="onrequest"
+                                      audience="external"
+                                      daotype="unknown"
+                                      href="https://collections.library.yale.edu/manifests/33943647"
+                                      identifier="oid:33943647"
+                                      linktitle="91 images"
+                                      linkrole="text-json"
+                                      show="embed"/>
+                                 <dao actuate="onrequest"
+                                      audience="external"
+                                      daotype="unknown"
+                                      href="https://collections.library.yale.edu/iiif/2/33943774/full/!150,150/0/default.jpg"
+                                      identifier="oid:33943647"
+                                      linktitle="91 images"
+                                      linkrole="image-thumbnail"
+                                      show="embed"/>
+                                 <dao actuate="onrequest"
+                                      audience="external"
+                                      daotype="unknown"
+                                      href="https://collections.library.yale.edu/catalog/33943647"
+                                      identifier="oid:33943647"
+                                      linktitle="91 images"
+                                      linkrole="text-html"
+                                      show="new"/>
+                                 <descriptivenote>
+                                    <p>Kyoto</p>
+                                 </descriptivenote>
+                              </daoset>
                            </did>
                         </c>
                         <c altrender="/repositories/12/archival_objects/1368385"
@@ -8876,6 +8905,35 @@
                                       id="aspace_ref445_c1"
                                       label="Mixed Materials"
                                       localtype="box">27</container>
+                           <daoset altrender="/repositories/12/digital_objects/368766">
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/manifests/33943657"
+                                   identifier="oid:33943657"
+                                   linktitle="11 images"
+                                   linkrole="text-json"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/iiif/2/33943668/full/!150,150/0/default.jpg"
+                                   identifier="oid:33943657"
+                                   linktitle="11 images"
+                                   linkrole="image-thumbnail"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/catalog/33943657"
+                                   identifier="oid:33943657"
+                                   linktitle="11 images"
+                                   linkrole="text-html"
+                                   show="new"/>
+                              <descriptivenote>
+                                 <p>Palaces, churches</p>
+                              </descriptivenote>
+                           </daoset>
                         </did>
                      </c>
                   </c>
@@ -11725,6 +11783,35 @@
                                 label="Mixed Materials"
                                 localtype="box">39</container>
                      <container id="aspace_ref587_c2" localtype="folder" parent="aspace_ref587_c1">62</container>
+                     <daoset altrender="/repositories/12/digital_objects/368794">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33943942"
+                             identifier="oid:33943942"
+                             linktitle="310 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33944200/full/!150,150/0/default.jpg"
+                             identifier="oid:33943942"
+                             linktitle="310 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33943942"
+                             identifier="oid:33943942"
+                             linktitle="310 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>File 9095B: General (miscellaneous) files</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1368772"
@@ -18227,6 +18314,35 @@
                               <p>Opera House Shed: section, floor plans, model</p>
                            </descriptivenote>
                         </daoset>
+                        <daoset altrender="/repositories/12/digital_objects/368765">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/manifests/33943954"
+                                identifier="oid:33943954"
+                                linktitle="12 images"
+                                linkrole="text-json"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/iiif/2/33943976/full/!150,150/0/default.jpg"
+                                identifier="oid:33943954"
+                                linktitle="12 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33943954"
+                                identifier="oid:33943954"
+                                linktitle="12 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Opera House Shed: section, floor plans, model</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                </c>
@@ -23720,6 +23836,35 @@
                                       id="aspace_ref3849_c1"
                                       label="Mixed Materials"
                                       localtype="box">106</container>
+                           <daoset altrender="/repositories/12/digital_objects/368772">
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/manifests/33943985"
+                                   identifier="oid:33943985"
+                                   linktitle="32 images"
+                                   linkrole="text-json"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/iiif/2/33944019/full/!150,150/0/default.jpg"
+                                   identifier="oid:33943985"
+                                   linktitle="32 images"
+                                   linkrole="image-thumbnail"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/catalog/33943985"
+                                   identifier="oid:33943985"
+                                   linktitle="32 images"
+                                   linkrole="text-html"
+                                   show="new"/>
+                              <descriptivenote>
+                                 <p>Sections, elevations, details, southeast corner and engineering building site plan</p>
+                              </descriptivenote>
+                           </daoset>
                         </did>
                      </c>
                   </c>
