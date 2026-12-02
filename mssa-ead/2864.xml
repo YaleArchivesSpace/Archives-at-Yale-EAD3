@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-18T03:00:19-05:00</eventdatetime>
+            <eventdatetime>2026-12-02T03:01:15-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 18, 2026 at 03:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December  2, 2026 at 03:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -19672,9 +19672,14 @@
                         <quantity>1</quantity>
                         <unittype>Audiocassette</unittype>
                      </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>00:16:43</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
                      <unitdatestructured altrender="1996" label="creation" unitdatetype="inclusive">
                         <datesingle standarddate="1996">1996</datesingle>
                      </unitdatestructured>
+                     <materialspec id="aspace_c42a0979d19fec55489ad86d3ee6f34e">Audio distortion, hiss, and hum are present.</materialspec>
                      <container altrender="/repositories/12/top_containers/117388 /locations/9"
                                 containerid="39002075168550"
                                 encodinganalog="audiocassette case"

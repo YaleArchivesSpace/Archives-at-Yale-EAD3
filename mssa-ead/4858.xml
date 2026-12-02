@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-01-31T05:36:45-05:00</eventdatetime>
+            <eventdatetime>2026-12-02T03:00:39-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday January 31, 2026 at 05:36</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December  2, 2026 at 03:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -4536,6 +4536,21 @@ Washington, DC</p>
                   <p>On Latin America tour with the Morrow family.</p>
                </scopecontent>
             </c>
+            <c altrender="/repositories/12/archival_objects/2004499"
+               id="ref369"
+               level="file">
+               <did>
+                  <unittitle> Latin American and Caribbean goodwill tour</unittitle>
+                  <unitdate label="creation" unitdatetype="inclusive">December 1927-February 1928</unitdate>
+                  <container altrender="/repositories/12/top_containers/196289 /locations/9"
+                             containerid="39002104593042"
+                             encodinganalog="archive letter"
+                             id="aspace_ref369_c1"
+                             label="Mixed Materials"
+                             localtype="box">10</container>
+                  <container id="aspace_ref369_c2" localtype="folder" parent="aspace_ref369_c1">4</container>
+               </did>
+            </c>
             <c altrender="/repositories/12/archival_objects/2004456"
                id="ref288"
                level="file">
@@ -5954,23 +5969,6 @@ Washington, DC</p>
                              label="Mixed Materials"
                              localtype="box">10</container>
                   <container id="aspace_ref372_c2" localtype="folder" parent="aspace_ref372_c1">3</container>
-               </did>
-            </c>
-            <c altrender="/repositories/12/archival_objects/2004499"
-               id="ref369"
-               level="file">
-               <did>
-                  <unittitle>In Puerto Rico</unittitle>
-                  <unitdatestructured altrender="Circa 1930" label="creation" unitdatetype="inclusive">
-                     <datesingle standarddate="1930">Circa 1930</datesingle>
-                  </unitdatestructured>
-                  <container altrender="/repositories/12/top_containers/196289 /locations/9"
-                             containerid="39002104593042"
-                             encodinganalog="archive letter"
-                             id="aspace_ref369_c1"
-                             label="Mixed Materials"
-                             localtype="box">10</container>
-                  <container id="aspace_ref369_c2" localtype="folder" parent="aspace_ref369_c1">4</container>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/2004500"
