@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2025-03-18T05:01:40-04:00</eventdatetime>
+            <eventdatetime>2026-12-03T03:00:47-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday March 18, 2025 at 05:01</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December  3, 2026 at 03:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -273,6 +273,11 @@
                   level="file">
                   <did>
                      <unittitle>Coffin, William Sloane, Jr. (release on file) and Saxonhouse, Gary R. (2 of 2)(see also 18, below)</unittitle>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Audiocassette</unittype>
+                     </physdescstructured>
+                     <unitdate label="creation" unitdatetype="inclusive">undated</unitdate>
                      <container altrender="/repositories/12/top_containers/92127 /locations/9"
                                 containerid="39002051943893"
                                 encodinganalog="card box (5d 3h 12w)"
@@ -280,7 +285,15 @@
                                 label="Mixed Materials"
                                 localtype="box">1</container>
                      <container id="aspace_ref18_c2" localtype="folder" parent="aspace_ref18_c1">7</container>
+                     <container id="aspace_ref18_c3"
+                                localtype="item_barcode"
+                                parent="aspace_ref18_c2">39002140887606</container>
                   </did>
+                  <accessrestrict id="aspace_bbb90556c293b73a102393ba60dbcd8d"
+                                  localtype="RestrictedFragileSpecColl">
+                     <head>Conditions Governing Access</head>
+                     <p>Audiovisual material: Restricted fragile. Reference copies may be requested. Consult Access Services for further information.</p>
+                  </accessrestrict>
                </c>
                <c altrender="/repositories/12/archival_objects/790263"
                   id="ref19"

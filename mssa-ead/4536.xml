@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-01T03:01:17-05:00</eventdatetime>
+            <eventdatetime>2026-12-03T03:00:51-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December  3, 2026 at 03:00</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -26051,6 +26051,9 @@
                              id="aspace_ref9511_c1"
                              label="Mixed Materials"
                              localtype="box">30</container>
+                  <container id="aspace_ref9511_c2"
+                             localtype="folder"
+                             parent="aspace_ref9511_c1">1-4</container>
                </did>
             </c>
             <c altrender="/repositories/12/archival_objects/1574255"
