@@ -37,7 +37,7 @@
          </publicationstmt>
          <notestmt>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="3">3</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="564">564</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="4">4</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="746">746</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -70,10 +70,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-03T03:01:59-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T04:11:42-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December  3, 2026 at 03:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 04:11</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -20606,6 +20606,35 @@ Gift of Norma Thompson, 2021 and 2023.</p>
                      <container id="aspace_7b0571dc563e6a094c53446c73bc0974_c2"
                                 localtype="folder"
                                 parent="aspace_7b0571dc563e6a094c53446c73bc0974_c1">18</container>
+                     <daoset altrender="/repositories/12/digital_objects/369610">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33991679"
+                             identifier="oid:33991679"
+                             linktitle="182 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33997744/full/!150,150/0/default.jpg"
+                             identifier="oid:33991679"
+                             linktitle="182 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33991679"
+                             identifier="oid:33991679"
+                             linktitle="182 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Mace &amp; Chain</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/2754686"
