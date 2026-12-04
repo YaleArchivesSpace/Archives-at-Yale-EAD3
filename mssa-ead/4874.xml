@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="34">34</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1428">1,428</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="35">35</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1522">1,522</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-09-11T03:09:50-04:00</eventdatetime>
+            <eventdatetime>2026-12-04T03:56:00-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday September 11, 2026 at 03:09</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 03:56</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2847,6 +2847,35 @@ Copyright status for other collection materials is unknown. Transmission or repr
                                    label="Mixed Materials"
                                    localtype="box">9</container>
                         <container id="aspace_ref126_c2" localtype="folder" parent="aspace_ref126_c1">140</container>
+                        <daoset altrender="/repositories/12/digital_objects/369587">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/manifests/33991164"
+                                identifier="oid:33991164"
+                                linktitle="94 images"
+                                linkrole="text-json"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/iiif/2/33995889/full/!150,150/0/default.jpg"
+                                identifier="oid:33991164"
+                                linktitle="94 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33991164"
+                                identifier="oid:33991164"
+                                linktitle="94 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Hallock-Greenwalt, Mary</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                   <c altrender="/repositories/12/archival_objects/2016912"

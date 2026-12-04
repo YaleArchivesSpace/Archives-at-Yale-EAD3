@@ -34,6 +34,11 @@
             <date>March 2020</date>
             <num>MS 2115</num>
          </publicationstmt>
+         <notestmt>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="2">2</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="30">30</num> digital files.</p>
+            </controlnote>
+         </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
       <maintenanceagency>
@@ -61,10 +66,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-05-30T03:20:18-04:00</eventdatetime>
+            <eventdatetime>2026-12-04T03:56:05-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday May 30, 2026 at 03:20</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 03:56</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2510,6 +2515,27 @@ Library.</p>
                      <container id="aspace_92673330a7f8970c4c42084810629d25_c2"
                                 localtype="folder"
                                 parent="aspace_92673330a7f8970c4c42084810629d25_c1">5</container>
+                     <daoset altrender="/repositories/12/digital_objects/369585">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33991939"
+                             linktitle="8 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33991939"
+                             identifier="oid:33991939"
+                             linktitle="8 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>?????????, ?????,?????????,????????? = Sh?nen wa Nani o Koroshitaka, Nihon no wakamono, shibarareta te no inori, konnichiwa ASEAN</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <scopecontent id="aspace_f3c1ecc8f792dc07c977bd77bdbe1c2c">
                      <head>Scope and Contents</head>
@@ -2541,6 +2567,27 @@ Library.</p>
                      <container id="aspace_afa1a2134c7164c37f0ed454c44134ae_c2"
                                 localtype="folder"
                                 parent="aspace_afa1a2134c7164c37f0ed454c44134ae_c1">6</container>
+                     <daoset altrender="/repositories/12/digital_objects/369588">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33991946"
+                             linktitle="22 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33991946"
+                             identifier="oid:33991946"
+                             linktitle="22 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>??????????? = eiga und? shishashitsu ni tsuite</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/3200630"

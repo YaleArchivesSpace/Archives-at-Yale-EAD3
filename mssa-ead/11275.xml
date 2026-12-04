@@ -39,6 +39,9 @@
             <controlnote>
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="2">2</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="47">47</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -70,10 +73,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-10-13T03:03:18-04:00</eventdatetime>
+            <eventdatetime>2026-12-04T03:57:05-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday October 13, 2026 at 03:03</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 03:57</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -7029,6 +7032,27 @@
                                    id="aspace_75c8ab19a3b4fab04f77117ea4834487_c1"
                                    label="Mixed Materials"
                                    localtype="box">65</container>
+                        <daoset altrender="/repositories/12/digital_objects/369589">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                identifier="oid:33991954"
+                                linktitle="35 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33991954"
+                                identifier="oid:33991954"
+                                linktitle="35 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Maps of Thomasville area, Boston Farm, Home Place, and Mitchell-Swift properties</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                   <c altrender="/repositories/12/archival_objects/3246068"
@@ -9333,6 +9357,27 @@
                                    id="aspace_caaf9974c83e4b7e9571913c39207646_c1"
                                    label="Mixed Materials"
                                    localtype="box">70</container>
+                        <daoset altrender="/repositories/12/digital_objects/369592">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                identifier="oid:33991958"
+                                linktitle="12 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33991958"
+                                identifier="oid:33991958"
+                                linktitle="12 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Property maps and land surveys</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                      <scopecontent id="aspace_a10f9a5ad100088bbaf504699dab0e47">
                         <head>Scope and Contents</head>

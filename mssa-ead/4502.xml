@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-04T03:12:07-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T03:43:30-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 03:12</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 03:43</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -13339,55 +13339,6 @@ Herndon case. After a brief turn as a surveyor of rural poverty in Georgia for t
                      <container id="aspace_ref656_c2" localtype="folder" parent="aspace_ref656_c1">744 - 745</container>
                   </did>
                </c>
-               <c altrender="/repositories/12/archival_objects/1511427"
-                  id="ref660"
-                  level="file">
-                  <did>
-                     <unittitle>President, Secretary</unittitle>
-                     <unitdatestructured altrender="1961-1999" label="creation" unitdatetype="inclusive">
-                        <daterange>
-                           <fromdate standarddate="1961">1961</fromdate>
-                           <todate standarddate="1999">1999</todate>
-                        </daterange>
-                     </unitdatestructured>
-                     <container altrender="/repositories/12/top_containers/163469 /locations/9"
-                                containerid="39002063410543"
-                                encodinganalog="archive legal"
-                                id="aspace_ref660_c1"
-                                label="Mixed Materials"
-                                localtype="box">62</container>
-                     <container id="aspace_ref660_c2" localtype="folder" parent="aspace_ref660_c1">749</container>
-                     <daoset altrender="/repositories/12/digital_objects/369560">
-                        <dao actuate="onrequest"
-                             audience="external"
-                             daotype="unknown"
-                             href="https://collections.library.yale.edu/manifests/33989878"
-                             identifier="oid:33989878"
-                             linktitle="170 images"
-                             linkrole="text-json"
-                             show="embed"/>
-                        <dao actuate="onrequest"
-                             audience="external"
-                             daotype="unknown"
-                             href="https://collections.library.yale.edu/iiif/2/33991611/full/!150,150/0/default.jpg"
-                             identifier="oid:33989878"
-                             linktitle="170 images"
-                             linkrole="image-thumbnail"
-                             show="embed"/>
-                        <dao actuate="onrequest"
-                             audience="external"
-                             daotype="unknown"
-                             href="https://collections.library.yale.edu/catalog/33989878"
-                             identifier="oid:33989878"
-                             linktitle="170 images"
-                             linkrole="text-html"
-                             show="new"/>
-                        <descriptivenote>
-                           <p>President, Secretary</p>
-                        </descriptivenote>
-                     </daoset>
-                  </did>
-               </c>
                <c altrender="/repositories/12/archival_objects/1511424"
                   id="ref657"
                   level="file">
@@ -13448,6 +13399,55 @@ Herndon case. After a brief turn as a surveyor of rural poverty in Georgia for t
                                 label="Mixed Materials"
                                 localtype="box">62</container>
                      <container id="aspace_ref659_c2" localtype="folder" parent="aspace_ref659_c1">748</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/1511427"
+                  id="ref660"
+                  level="file">
+                  <did>
+                     <unittitle>President, Secretary</unittitle>
+                     <unitdatestructured altrender="1961-1999" label="creation" unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1961">1961</fromdate>
+                           <todate standarddate="1999">1999</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/12/top_containers/163469 /locations/9"
+                                containerid="39002063410543"
+                                encodinganalog="archive legal"
+                                id="aspace_ref660_c1"
+                                label="Mixed Materials"
+                                localtype="box">62</container>
+                     <container id="aspace_ref660_c2" localtype="folder" parent="aspace_ref660_c1">749</container>
+                     <daoset altrender="/repositories/12/digital_objects/369560">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33989878"
+                             identifier="oid:33989878"
+                             linktitle="170 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/33991611/full/!150,150/0/default.jpg"
+                             identifier="oid:33989878"
+                             linktitle="170 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33989878"
+                             identifier="oid:33989878"
+                             linktitle="170 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>President, Secretary</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
             </c>
