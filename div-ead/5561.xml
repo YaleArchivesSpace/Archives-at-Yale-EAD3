@@ -38,7 +38,7 @@
                <p>Boxes: 1-4</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="13">13</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="3">3</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="94">94</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -68,10 +68,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-25T18:01:41-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T18:02:36-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 25, 2026 at 18:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:02</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -1693,6 +1693,27 @@
                   <container id="aspace_06dc04202c39652c826a93a83b5969a3_c2"
                              localtype="folder"
                              parent="aspace_06dc04202c39652c826a93a83b5969a3_c1">23</container>
+                  <daoset altrender="/repositories/4/digital_objects/369728">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:34010135"
+                          linktitle="40 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/34010135"
+                          identifier="oid:34010135"
+                          linktitle="40 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>The Bull*; Satan's Master*; The Trick*</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
                <scopecontent id="aspace_d094128eb55788b6d3d4dad4e5157295">
                   <head>Scope and Contents</head>
@@ -1847,6 +1868,27 @@
                   <container id="aspace_6a0bf125b657de7907260e8f66ae8367_c2"
                              localtype="folder"
                              parent="aspace_6a0bf125b657de7907260e8f66ae8367_c1">26</container>
+                  <daoset altrender="/repositories/4/digital_objects/369729">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:34010167"
+                          linktitle="41 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/34010167"
+                          identifier="oid:34010167"
+                          linktitle="41 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>The Poor Little Witch*; The Greatest Story Ever Told, The Death Cookie</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
                <scopecontent id="aspace_7d54328acaa8df710cbdc31c3c4ffc0a">
                   <head>Scope and Contents</head>

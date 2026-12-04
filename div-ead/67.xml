@@ -45,7 +45,7 @@
                <p>Box: OV-1</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="118">118</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="2">2</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="335">335</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -75,10 +75,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-25T18:05:40-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T18:06:22-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 25, 2026 at 18:05</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:06</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -4494,6 +4494,27 @@
                                       label="Mixed Materials"
                                       localtype="box">27</container>
                            <container id="aspace_ref412_c2" localtype="folder" parent="aspace_ref412_c1">227-228</container>
+                           <daoset altrender="/repositories/4/digital_objects/369782">
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                   identifier="oid:34010871"
+                                   linktitle="217 images"
+                                   linkrole="image-thumbnail"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/catalog/34010871"
+                                   identifier="oid:34010871"
+                                   linktitle="217 images"
+                                   linkrole="text-html"
+                                   show="new"/>
+                              <descriptivenote>
+                                 <p>Tunghai University</p>
+                              </descriptivenote>
+                           </daoset>
                         </did>
                         <scopecontent id="aspace_d65f8c565ea9786babc5d360c8d4cfc2">
                            <head>Scope and Contents</head>

@@ -44,7 +44,7 @@
                <p>Boxes: OV1-OV3</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="74">74</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="3923">3,923</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="75">75</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="3938">3,938</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-25T18:00:12-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T18:02:01-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 25, 2026 at 18:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:02</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -5942,6 +5942,35 @@
                                 label="Mixed Materials"
                                 localtype="box">15</container>
                      <container id="aspace_ref293_c2" localtype="folder" parent="aspace_ref293_c1">275</container>
+                     <daoset altrender="/repositories/4/digital_objects/369706">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/34009598"
+                             identifier="oid:34009598"
+                             linktitle="15 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/34009604/full/!150,150/0/default.jpg"
+                             identifier="oid:34009598"
+                             linktitle="15 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34009598"
+                             identifier="oid:34009598"
+                             linktitle="15 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Cheng, Ching-Yi</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/84170"

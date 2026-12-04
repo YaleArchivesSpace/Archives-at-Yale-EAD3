@@ -40,7 +40,7 @@
                <p>Boxes: 195, 234</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="12">12</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1123">1,123</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="14">14</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1234">1,234</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -63,10 +63,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-25T18:01:18-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T18:04:11-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 25, 2026 at 18:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:04</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -25737,6 +25737,27 @@ Certificate of incorporation, by-laws of Agricultural Missions Foundation, Inc.,
                      <container id="aspace_263f9fa94329de7fb073131273b39249_c2"
                                 localtype="folder"
                                 parent="aspace_263f9fa94329de7fb073131273b39249_c1">10</container>
+                     <daoset altrender="/repositories/4/digital_objects/369731">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:34010383"
+                             linktitle="4 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34010383"
+                             identifier="oid:34010383"
+                             linktitle="4 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Assyrian Church Fund</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <scopecontent id="aspace_ea493d004b637d45673d5e1b5c55d08d">
                      <head>Scope and Contents</head>
@@ -40003,6 +40024,35 @@ Certificate of incorporation, by-laws of Agricultural Missions Foundation, Inc.,
                         <container id="aspace_93847ae18109e4ad9aec1a93fb89ac04_c2"
                                    localtype="folder"
                                    parent="aspace_93847ae18109e4ad9aec1a93fb89ac04_c1">10</container>
+                        <daoset altrender="/repositories/4/digital_objects/369766">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/manifests/34010204"
+                                identifier="oid:34010204"
+                                linktitle="107 images"
+                                linkrole="text-json"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/iiif/2/34010935/full/!150,150/0/default.jpg"
+                                identifier="oid:34010204"
+                                linktitle="107 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/34010204"
+                                identifier="oid:34010204"
+                                linktitle="107 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Work in Korea: Station reports - Pyeng Yang Station</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                   <c altrender="/repositories/4/archival_objects/4035760"

@@ -40,7 +40,7 @@
                <p>Boxes: 1-49, 49A-182</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="2">2</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="191">191</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="4">4</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="461">461</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -70,10 +70,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-25T18:02:53-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T18:05:46-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 25, 2026 at 18:02</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:05</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -19372,6 +19372,27 @@ From its foundation, the Christian Conference of Asia has focused on mission, le
                         <container id="aspace_2e468dc55d07060e014374f54e39801e_c2"
                                    localtype="folder"
                                    parent="aspace_2e468dc55d07060e014374f54e39801e_c1">26</container>
+                        <daoset altrender="/repositories/4/digital_objects/369752">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                identifier="oid:34010110"
+                                linktitle="82 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/34010110"
+                                identifier="oid:34010110"
+                                linktitle="82 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Vietnam reports from Don Luce</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                </c>
@@ -55538,6 +55559,27 @@ Administrative files include partner agency correspondence and reports, Urban Ru
                            <container id="aspace_d88dab6877f5cd930c8938ffc7f7ba64_c2"
                                       localtype="folder"
                                       parent="aspace_d88dab6877f5cd930c8938ffc7f7ba64_c1">10</container>
+                           <daoset altrender="/repositories/4/digital_objects/369778">
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                   identifier="oid:34010768"
+                                   linktitle="188 images"
+                                   linkrole="image-thumbnail"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/catalog/34010768"
+                                   identifier="oid:34010768"
+                                   linktitle="188 images"
+                                   linkrole="text-html"
+                                   show="new"/>
+                              <descriptivenote>
+                                 <p>Asian Indigenous Peoples Pact (AIPP)</p>
+                              </descriptivenote>
+                           </daoset>
                         </did>
                      </c>
                      <c altrender="/repositories/4/archival_objects/2318494"

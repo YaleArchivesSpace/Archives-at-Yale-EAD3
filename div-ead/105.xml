@@ -41,6 +41,9 @@
             <controlnote localtype="offsite">
                <p>Boxes: 1-2</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="236">236</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -69,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-25T18:02:05-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T18:05:40-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 25, 2026 at 18:02</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:05</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -617,6 +620,27 @@
                              label="Mixed Materials"
                              localtype="box">2</container>
                   <container id="aspace_ref18_c2" localtype="folder" parent="aspace_ref18_c1">22</container>
+                  <daoset altrender="/repositories/4/digital_objects/369776">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:34009982"
+                          linktitle="236 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/34009982"
+                          identifier="oid:34009982"
+                          linktitle="236 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Diary/ memoir of Lois Young</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
          </c>

@@ -36,6 +36,9 @@
             <controlnote localtype="offsite">
                <p>Boxes: 1-Box 8</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="55">55</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -64,10 +67,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-25T18:03:41-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T18:05:29-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 25, 2026 at 18:03</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:05</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -923,6 +926,35 @@
                   <container id="aspace_75dc39ec64f22deb40d877c07433f5ad_c2"
                              localtype="folder"
                              parent="aspace_75dc39ec64f22deb40d877c07433f5ad_c1">2</container>
+                  <daoset altrender="/repositories/4/digital_objects/369768">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/34010820"
+                          identifier="oid:34010820"
+                          linktitle="55 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/34012616/full/!150,150/0/default.jpg"
+                          identifier="oid:34010820"
+                          linktitle="55 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/34010820"
+                          identifier="oid:34010820"
+                          linktitle="55 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>"William Hurlin: The Weaver Boy" - autobiographical writing by Rev. William Hurlin</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
                <scopecontent id="aspace_884dd2deaf5c1369990fa42b0206b50c">
                   <head>Scope and Contents</head>

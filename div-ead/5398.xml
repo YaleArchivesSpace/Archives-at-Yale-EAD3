@@ -44,7 +44,7 @@
                <p>Boxes: OV-d-OV2</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="3">3</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="440">440</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="6">6</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="988">988</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-25T18:04:47-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T18:06:35-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 25, 2026 at 18:04</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:06</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -492,6 +492,27 @@
                                    label="Mixed Materials"
                                    localtype="box">2</container>
                         <container id="aspace_ref29_c2" localtype="folder" parent="aspace_ref29_c1">6</container>
+                        <daoset altrender="/repositories/4/digital_objects/369780">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                identifier="oid:34011158"
+                                linktitle="219 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/34011158"
+                                identifier="oid:34011158"
+                                linktitle="219 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Long term plans / future plans, including speech of John Bradley, discussion notes, survey , re. Nepalization of INF: A/01/03/02</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                   <c altrender="/repositories/4/archival_objects/2150493"
@@ -892,6 +913,27 @@
                                    label="Mixed Materials"
                                    localtype="box">4</container>
                         <container id="aspace_ref54_c2" localtype="folder" parent="aspace_ref54_c1">3</container>
+                        <daoset altrender="/repositories/4/digital_objects/369784">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                identifier="oid:34011229"
+                                linktitle="189 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/34011229"
+                                identifier="oid:34011229"
+                                linktitle="189 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>International Nepal Fellowship: A/03/01/03</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                   <c altrender="/repositories/4/archival_objects/2150509"
@@ -2691,6 +2733,27 @@
                                 label="Mixed Materials"
                                 localtype="box">19</container>
                      <container id="aspace_ref158_c2" localtype="folder" parent="aspace_ref158_c1">2</container>
+                     <daoset altrender="/repositories/4/digital_objects/369779">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:34011285"
+                             linktitle="140 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34011285"
+                             identifier="oid:34011285"
+                             linktitle="140 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>BCHP Annual Reports, Other Studies: A/10/01/03</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/2150293"

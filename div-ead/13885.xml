@@ -37,7 +37,7 @@
                <p>Boxes: 1-16, 16A-82</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="7">7</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="859">859</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="10">10</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1200">1,200</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -60,10 +60,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-25T18:02:12-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T18:06:27-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November 25, 2026 at 18:02</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:06</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -3102,6 +3102,27 @@ scholarships for Asian women in medical training. The Board voted to dissolve in
                            <container id="aspace_4a2d8dbd672bd8b3aa5fe2bb9fe902a5_c2"
                                       localtype="folder"
                                       parent="aspace_4a2d8dbd672bd8b3aa5fe2bb9fe902a5_c1">9</container>
+                           <daoset altrender="/repositories/4/digital_objects/369783">
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                                   identifier="oid:34010374"
+                                   linktitle="197 images"
+                                   linkrole="image-thumbnail"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/catalog/34010374"
+                                   identifier="oid:34010374"
+                                   linktitle="197 images"
+                                   linkrole="text-html"
+                                   show="new"/>
+                              <descriptivenote>
+                                 <p>Cal Bagh Review; Chand Bagh Chronicle</p>
+                              </descriptivenote>
+                           </daoset>
                         </did>
                         <scopecontent id="aspace_5723b2e1ad5ddec3e8be1f59ebf2a274">
                            <head>Scope and Contents</head>
@@ -7586,6 +7607,35 @@ scholarships for Asian women in medical training. The Board voted to dissolve in
                         <container id="aspace_3244ed451432cda8560355f1ceca82f2_c2"
                                    localtype="folder"
                                    parent="aspace_3244ed451432cda8560355f1ceca82f2_c1">11</container>
+                        <daoset altrender="/repositories/4/digital_objects/369758">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/manifests/34010510"
+                                identifier="oid:34010510"
+                                linktitle="57 images"
+                                linkrole="text-json"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/iiif/2/34011691/full/!150,150/0/default.jpg"
+                                identifier="oid:34010510"
+                                linktitle="57 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/34010510"
+                                identifier="oid:34010510"
+                                linktitle="57 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Central Turkey College [Merkezi Türkiye Koleji]</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                      <scopecontent id="aspace_dcd504072484499bf30017529ce34f22">
                         <head>Scope and Contents</head>
@@ -11153,6 +11203,35 @@ scholarships for Asian women in medical training. The Board voted to dissolve in
                         <container id="aspace_3bbd86cf7a8cf2f890b4bb676d8b912a_c2"
                                    localtype="folder"
                                    parent="aspace_3bbd86cf7a8cf2f890b4bb676d8b912a_c1">18</container>
+                        <daoset altrender="/repositories/4/digital_objects/369765">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/manifests/34010552"
+                                identifier="oid:34010552"
+                                linktitle="87 images"
+                                linkrole="text-json"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/iiif/2/34011707/full/!150,150/0/default.jpg"
+                                identifier="oid:34010552"
+                                linktitle="87 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/34010552"
+                                identifier="oid:34010552"
+                                linktitle="87 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Azariah Smith Memorial Hospital</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                      <scopecontent id="aspace_5a187d242837320fc991b326abe63c15">
                         <head>Scope and Contents</head>
