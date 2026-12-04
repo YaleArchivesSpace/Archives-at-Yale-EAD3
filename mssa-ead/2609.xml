@@ -40,6 +40,9 @@
             <controlnote>
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="3">3</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="352">352</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -71,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-05-15T03:06:44-04:00</eventdatetime>
+            <eventdatetime>2026-12-04T04:36:40-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday May 15, 2026 at 03:06</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 04:36</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -4136,6 +4139,35 @@ See also: <ref actuate="onrequest" show="replace" target="ref268">Series III. Pr
                                 label="Mixed Materials"
                                 localtype="box">17</container>
                      <container id="aspace_ref228_c2" localtype="folder" parent="aspace_ref228_c1">162</container>
+                     <daoset altrender="/repositories/12/digital_objects/369624">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33992748"
+                             identifier="oid:33992748"
+                             linktitle="34 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/34004023/full/!150,150/0/default.jpg"
+                             identifier="oid:33992748"
+                             linktitle="34 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33992748"
+                             identifier="oid:33992748"
+                             linktitle="34 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Specialist Committee on Student Mental Health</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/810835"
@@ -4363,6 +4395,35 @@ See also: <ref actuate="onrequest" show="replace" target="ref268">Series III. Pr
                                 label="Mixed Materials"
                                 localtype="box">18</container>
                      <container id="aspace_ref241_c2" localtype="folder" parent="aspace_ref241_c1">3</container>
+                     <daoset altrender="/repositories/12/digital_objects/369635">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/33992843"
+                             identifier="oid:33992843"
+                             linktitle="306 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/34004250/full/!150,150/0/default.jpg"
+                             identifier="oid:33992843"
+                             linktitle="306 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33992843"
+                             identifier="oid:33992843"
+                             linktitle="306 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Research materials, United States</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/810847"
@@ -4483,6 +4544,35 @@ See also: <ref actuate="onrequest" show="replace" target="ref268">Series III. Pr
                                    label="Mixed Materials"
                                    localtype="box">18</container>
                         <container id="aspace_ref248_c2" localtype="folder" parent="aspace_ref248_c1">9</container>
+                        <daoset altrender="/repositories/12/digital_objects/369620">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/manifests/33992851"
+                                identifier="oid:33992851"
+                                linktitle="12 images"
+                                linkrole="text-json"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/iiif/2/34004001/full/!150,150/0/default.jpg"
+                                identifier="oid:33992851"
+                                linktitle="12 images"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/33992851"
+                                identifier="oid:33992851"
+                                linktitle="12 images"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>University of Vermont</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                   </c>
                   <c altrender="/repositories/12/archival_objects/810854"
