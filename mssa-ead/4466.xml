@@ -41,7 +41,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="12">12</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="762">762</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="15">15</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="960">960</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-01T03:21:28-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T03:10:01-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:21</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 03:10</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -16283,6 +16283,27 @@ See also: <ref actuate="onrequest" show="replace" target="ref1408">box 37, folde
                                 label="Mixed Materials"
                                 localtype="box">20</container>
                      <container id="aspace_ref846_c2" localtype="folder" parent="aspace_ref846_c1">80</container>
+                     <daoset altrender="/repositories/12/digital_objects/369541">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33989037"
+                             linktitle="62 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33989037"
+                             identifier="oid:33989037"
+                             linktitle="62 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>"After Fortas"</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1457105"
@@ -17121,6 +17142,27 @@ See also: <ref actuate="onrequest" show="replace" target="ref1408">box 37, folde
                                 label="Mixed Materials"
                                 localtype="box">21</container>
                      <container id="aspace_ref886_c2" localtype="folder" parent="aspace_ref886_c1">94</container>
+                     <daoset altrender="/repositories/12/digital_objects/369533">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33989045"
+                             linktitle="22 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33989045"
+                             identifier="oid:33989045"
+                             linktitle="22 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>"The War-Making Power"</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1457145"
@@ -43676,6 +43718,27 @@ and <title render="italic">
                      <container id="aspace_ref2256_c2"
                                 localtype="folder"
                                 parent="aspace_ref2256_c1">3</container>
+                     <daoset altrender="/repositories/12/digital_objects/369552">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:33989178"
+                             linktitle="114 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/33989178"
+                             identifier="oid:33989178"
+                             linktitle="114 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>"Prestige and Security of the Allied Forces" (mimeo)</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1458489"

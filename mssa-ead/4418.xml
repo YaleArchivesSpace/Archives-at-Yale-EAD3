@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-01T03:18:54-05:00</eventdatetime>
+            <eventdatetime>2026-12-04T03:00:59-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  1, 2026 at 03:18</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 03:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -39240,6 +39240,35 @@
                                    id="aspace_ref4586_c1"
                                    label="Mixed Materials"
                                    localtype="box">229</container>
+                        <daoset altrender="/repositories/12/digital_objects/177791">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/manifests/32218721"
+                                identifier="oid:32218721"
+                                linktitle="57 images"
+                                linkrole="text-json"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/iiif/2/32218722/full/!150,150/0/default.jpg"
+                                identifier="oid:32218721"
+                                linktitle="Image 1"
+                                linkrole="image-thumbnail"
+                                show="embed"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://collections.library.yale.edu/catalog/32218721"
+                                identifier="oid:32218721"
+                                linktitle="Image 1"
+                                linkrole="text-html"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>Working and miscellaneous drawings</p>
+                           </descriptivenote>
+                        </daoset>
                      </did>
                      <altformavail id="aspace_4940946e3373ad157e5d874a3c234dbb">
                         <head>Existence and Location of Copies</head>
@@ -55641,35 +55670,6 @@
                                       id="aspace_ref5324_c1"
                                       label="Mixed Materials"
                                       localtype="box">427</container>
-                           <daoset altrender="/repositories/12/digital_objects/177791">
-                              <dao actuate="onrequest"
-                                   audience="external"
-                                   daotype="unknown"
-                                   href="https://collections.library.yale.edu/manifests/32218721"
-                                   identifier="oid:32218721"
-                                   linktitle="57 images"
-                                   linkrole="text-json"
-                                   show="embed"/>
-                              <dao actuate="onrequest"
-                                   audience="external"
-                                   daotype="unknown"
-                                   href="https://collections.library.yale.edu/iiif/2/32218722/full/!150,150/0/default.jpg"
-                                   identifier="oid:32218721"
-                                   linktitle="Image 1"
-                                   linkrole="image-thumbnail"
-                                   show="embed"/>
-                              <dao actuate="onrequest"
-                                   audience="external"
-                                   daotype="unknown"
-                                   href="https://collections.library.yale.edu/catalog/32218721"
-                                   identifier="oid:32218721"
-                                   linktitle="Image 1"
-                                   linkrole="text-html"
-                                   show="new"/>
-                              <descriptivenote>
-                                 <p>Contract III: Architectural mylars and sepia revisions</p>
-                              </descriptivenote>
-                           </daoset>
                         </did>
                      </c>
                      <c altrender="/repositories/12/archival_objects/1370725"
