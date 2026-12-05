@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-04T03:04:08-05:00</eventdatetime>
+            <eventdatetime>2026-12-05T03:07:45-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 03:04</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December  5, 2026 at 03:07</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -177,6 +177,10 @@
          <head>Conditions Governing Use</head>
          <p>Copyright status for collection materials is unknown. Transmission or reproduction of materials protected by U.S. Copyright Law (Title 17, U.S.C.) beyond that allowed by fair use requires the written permission of the copyright owners. Works not in the public domain cannot be commercially exploited without permission of the copyright owners. Responsibility for any use rests exclusively with the user.</p>
       </userestrict>
+      <separatedmaterial id="aspace_b2a082f1226b50e77d91c7d498991b0a">
+         <head>Separated Materials</head>
+         <p>The Soundscriber recording discs, previously in Series 4, Box, 18, Folder 81, were confirmed to be blank and were discarded in 2026. There is no longer a folder 81 in box 18.</p>
+      </separatedmaterial>
       <controlaccess>
          <subject identifier="http://id.loc.gov/authorities/subjects/sh2008105989"
                   source="lcsh">
@@ -4691,20 +4695,6 @@
                                 label="Mixed Materials"
                                 localtype="box">18</container>
                      <container id="aspace_ref271_c2" localtype="folder" parent="aspace_ref271_c1">179</container>
-                  </did>
-               </c>
-               <c altrender="/repositories/12/archival_objects/1240830"
-                  id="ref272"
-                  level="file">
-                  <did>
-                     <unittitle>Fifty "Soundscriber" Recording Discs</unittitle>
-                     <container altrender="/repositories/12/top_containers/140967 /locations/9"
-                                containerid="39002042262734"
-                                encodinganalog="archive half legal"
-                                id="aspace_ref272_c1"
-                                label="Mixed Materials"
-                                localtype="box">18</container>
-                     <container id="aspace_ref272_c2" localtype="folder" parent="aspace_ref272_c1">180</container>
                   </did>
                </c>
                <c altrender="/repositories/12/archival_objects/1240831"
