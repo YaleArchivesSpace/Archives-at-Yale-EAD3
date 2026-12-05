@@ -70,10 +70,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-30T23:02:04-05:00</eventdatetime>
+            <eventdatetime>2026-12-05T00:03:44-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday November 30, 2026 at 23:02</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December  5, 2026 at 00:03</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -145,7 +145,7 @@
          <head>Conditions Governing Access</head>
          <p>Collection is open for research.</p>
          <p>Box 57 (computer files): Restricted fragile material. Original computer files may not be accessed due to their fragility. Researchers must consult access copies instead of the originals. Contact Access Services for more information.</p>
-         <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+         <p>Boxes 51-52, 55-56, 58, 60, 62, 64-65, 67, 70, 73-79, 87-88, 99, 101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
       </accessrestrict>
       <acqinfo id="aspace_5bf2bad8d63b7bc679ab191bd34c50f4">
          <head>Immediate Source of Acquisition</head>
@@ -520,7 +520,7 @@
                      <accessrestrict id="aspace_87571a879298920de37c349f9ae91de9"
                                      localtype="InProcessSpecColl">
                         <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                        <p>Box 55: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                      </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054262"
@@ -537,7 +537,7 @@
                      <accessrestrict id="aspace_4d8dae380d73d57c0fec4c65ae8dc914"
                                      localtype="InProcessSpecColl">
                         <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                        <p>Box 56: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                      </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054263"
@@ -1936,7 +1936,7 @@
                         id="aspace_01e92384fb9d8618934819a39c3d3eac"
                         level="file">
                         <did>
-                           <unittitle>Incoming (bound volume)</unittitle>
+                           <unittitle>Incoming (Bound volume)</unittitle>
                            <unitdatestructured altrender="1838–1864" label="creation" unitdatetype="inclusive">
                               <daterange>
                                  <fromdate standarddate="1838">1838</fromdate>
@@ -1951,30 +1951,27 @@
                         <accessrestrict id="aspace_d7f54ebb7b2d27ff78962e458085bc9d"
                                         localtype="InProcessSpecColl">
                            <head>Conditions Governing Access</head>
-                           <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                           <p>Box 58: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                         </accessrestrict>
                      </c>
                      <c altrender="/repositories/11/archival_objects/4054265"
                         id="aspace_460a8d3371b9abf8d25228f439f6214c"
                         level="file">
                         <did>
-                           <unittitle>Outgoing copies (bound volume)</unittitle>
+                           <unittitle>Outgoing copies (Bound volume)</unittitle>
                            <unitdatestructured altrender="1850–1856" label="creation" unitdatetype="inclusive">
                               <daterange>
                                  <fromdate standarddate="1850">1850</fromdate>
                                  <todate standarddate="1856">1856</todate>
                               </daterange>
                            </unitdatestructured>
-                           <container altrender="/repositories/11/top_containers/484794"
+                           <container altrender="/repositories/11/top_containers/484794 /locations/7165"
+                                      containerid="39002140994121"
+                                      encodinganalog="Custom"
                                       id="aspace_460a8d3371b9abf8d25228f439f6214c_c1"
                                       label="Mixed Materials"
                                       localtype="box">59</container>
                         </did>
-                        <accessrestrict id="aspace_0da1ffe0e6a02766473f06375af67cd3"
-                                        localtype="InProcessSpecColl">
-                           <head>Conditions Governing Access</head>
-                           <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                        </accessrestrict>
                      </c>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054018"
@@ -2046,7 +2043,7 @@
                      id="aspace_db3c732ee28c6e91e8eb040723cee8e8"
                      level="file">
                      <did>
-                        <unittitle>Secretary outgoing copies (bound volume)</unittitle>
+                        <unittitle>Secretary outgoing copies (Bound volume)</unittitle>
                         <unitdatestructured altrender="1843–1852" label="creation" unitdatetype="inclusive">
                            <daterange>
                               <fromdate standarddate="1843">1843</fromdate>
@@ -2061,7 +2058,7 @@
                      <accessrestrict id="aspace_7ee3096ab99be3a5dc5488455c6ec484"
                                      localtype="InProcessSpecColl">
                         <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                        <p>Box 60: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                      </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054022"
@@ -3631,16 +3628,13 @@
                            <todate standarddate="1925">1925</todate>
                         </daterange>
                      </unitdatestructured>
-                     <container altrender="/repositories/11/top_containers/484804"
+                     <container altrender="/repositories/11/top_containers/484804 /locations/7165"
+                                containerid="39002140994113"
+                                encodinganalog="Custom"
                                 id="aspace_ac29569e9cb0dc5dc2732890bac9159e_c1"
                                 label="Mixed Materials"
                                 localtype="box">66</container>
                   </did>
-                  <accessrestrict id="aspace_7203c8d60f98b8ba45573ccc2a064625"
-                                  localtype="InProcessSpecColl">
-                     <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                  </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4053764"
                   id="aspace_b195ae1ac4bdd6d3b61bd56bc7d6279d"
@@ -3695,7 +3689,7 @@
                      id="aspace_2a8b799af204c3f7b54982730f5d1744"
                      level="file">
                      <did>
-                        <unittitle>Record of proceedings (bound volume)</unittitle>
+                        <unittitle>Record of proceedings (Bound volume)</unittitle>
                         <unitdatestructured altrender="1847–1884" label="creation" unitdatetype="inclusive">
                            <daterange>
                               <fromdate standarddate="1847">1847</fromdate>
@@ -3710,7 +3704,7 @@
                      <accessrestrict id="aspace_bd499b8c116a481eb2b1b09d9b938836"
                                      localtype="InProcessSpecColl">
                         <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                        <p>Box 62: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                      </accessrestrict>
                   </c>
                </c>
@@ -4416,7 +4410,7 @@
                   <accessrestrict id="aspace_9250744a65110431c9f1f866d26c22b3"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 64: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4053772"
@@ -4474,7 +4468,7 @@
                   <accessrestrict id="aspace_632938929acbdc3bb44b86e519d4cc7f"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 65: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                   <c altrender="/repositories/11/archival_objects/4054044"
                      id="aspace_8f3695a40af292b158b9ca3abaae1bd1"
@@ -4536,7 +4530,7 @@
                   <accessrestrict id="aspace_f848e133d4fd63dd75ff76a4caca3bdc"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 67: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4056320"
@@ -4663,7 +4657,7 @@
                   <accessrestrict id="aspace_51780a9d3e761fb4d90fa6334daf08a7"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 70: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                   <scopecontent id="aspace_991308a365d3553e070714f7c25c675e">
                      <head>Scope and Contents</head>
@@ -4722,7 +4716,7 @@
                   <accessrestrict id="aspace_b687626049f9b0937f62bb7e8192cc68"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 73: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4053784"
@@ -4741,7 +4735,7 @@
                   <accessrestrict id="aspace_7115b42e850740baa2ba3f64cb947131"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 51: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4053785"
@@ -4760,7 +4754,7 @@
                   <accessrestrict id="aspace_5bd7a42161aad4eaf013893373c03984"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 74: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4054879"
@@ -4778,7 +4772,7 @@
                   <accessrestrict id="aspace_989a457b3f8324767022b83b9f915a56"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 75: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4054880"
@@ -4796,7 +4790,7 @@
                   <accessrestrict id="aspace_cca536817e1293e70ad911820da11f92"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 76: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4054881"
@@ -4814,7 +4808,7 @@
                   <accessrestrict id="aspace_a68c9fe3f5512686fa73916ddce8939c"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 77: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4054882"
@@ -4832,7 +4826,7 @@
                   <accessrestrict id="aspace_1dff2e5db839a2317874344f4a6855b8"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 78: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4054883"
@@ -4849,7 +4843,7 @@
                   <accessrestrict id="aspace_8f9e4fec847a760ae84d1bd6be937c93"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 79: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4054890"
@@ -4867,7 +4861,7 @@
                   <accessrestrict id="aspace_848cf4f47c7e8af049da81129604cac5"
                                   localtype="InProcessSpecColl">
                      <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                     <p>Box 99: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                   </accessrestrict>
                </c>
             </c>
@@ -4900,16 +4894,13 @@
                               <todate standarddate="1871">1871</todate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484829"
+                        <container altrender="/repositories/11/top_containers/484829 /locations/7165"
+                                   containerid="39002140994162"
+                                   encodinganalog="Custom"
                                    id="aspace_d30193701766499234fd4829c9bb3cc0_c1"
                                    label="Mixed Materials"
                                    localtype="box">80</container>
                      </did>
-                     <accessrestrict id="aspace_7bf0b425bed9623a42919972533eaca6"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054046"
                      id="aspace_61d9a3a39a638a9adfdd08ebfe27bb4e"
@@ -4922,16 +4913,13 @@
                               <todate standarddate="1897">1897</todate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484830"
+                        <container altrender="/repositories/11/top_containers/484830 /locations/7165"
+                                   containerid="39002140994139"
+                                   encodinganalog="Custom"
                                    id="aspace_61d9a3a39a638a9adfdd08ebfe27bb4e_c1"
                                    label="Mixed Materials"
                                    localtype="box">81</container>
                      </did>
-                     <accessrestrict id="aspace_404cd408307c9c5b629005f0b36af100"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054047"
                      id="aspace_47eb77def812eba2b593099b45ba5ffd"
@@ -4944,16 +4932,13 @@
                               <todate standarddate="1912">1912</todate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484831"
+                        <container altrender="/repositories/11/top_containers/484831 /locations/7165"
+                                   containerid="39002140994147"
+                                   encodinganalog="Custom"
                                    id="aspace_47eb77def812eba2b593099b45ba5ffd_c1"
                                    label="Mixed Materials"
                                    localtype="box">82</container>
                      </did>
-                     <accessrestrict id="aspace_1b0bba36fd263fc1f53a1fc7bbaf0b1b"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054048"
                      id="aspace_232db707bf087531a93c4ed23dbfd090"
@@ -4966,16 +4951,13 @@
                               <todate standarddate="1924">1924</todate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484832"
+                        <container altrender="/repositories/11/top_containers/484832 /locations/7165"
+                                   containerid="39002140994105"
+                                   encodinganalog="Custom"
                                    id="aspace_232db707bf087531a93c4ed23dbfd090_c1"
                                    label="Mixed Materials"
                                    localtype="box">83</container>
                      </did>
-                     <accessrestrict id="aspace_1cbb317a75c308426f0c769ce1830620"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054049"
                      id="aspace_6b478cddbb20bfd48a3eb3144bf9254e"
@@ -4988,16 +4970,13 @@
                               <todate standarddate="1936">1936</todate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484833"
+                        <container altrender="/repositories/11/top_containers/484833 /locations/7165"
+                                   containerid="39002140994220"
+                                   encodinganalog="Custom"
                                    id="aspace_6b478cddbb20bfd48a3eb3144bf9254e_c1"
                                    label="Mixed Materials"
                                    localtype="box">84</container>
                      </did>
-                     <accessrestrict id="aspace_573a54741491588a3f5f354292af745f"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054050"
                      id="aspace_91c0822ca7cdf5f15e8e935a09f46bfc"
@@ -5010,16 +4989,13 @@
                               <todate standarddate="1905">1905</todate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484834"
+                        <container altrender="/repositories/11/top_containers/484834 /locations/7165"
+                                   containerid="39002140994196"
+                                   encodinganalog="Custom"
                                    id="aspace_91c0822ca7cdf5f15e8e935a09f46bfc_c1"
                                    label="Mixed Materials"
                                    localtype="box">85</container>
                      </did>
-                     <accessrestrict id="aspace_17b5db424b4bce70d76536fe5abe0115"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054051"
                      id="aspace_09b298e0898b04a24dadd86927d3560d"
@@ -5032,16 +5008,13 @@
                               <todate standarddate="1908">1908</todate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484835"
+                        <container altrender="/repositories/11/top_containers/484835 /locations/7165"
+                                   containerid="39002140994204"
+                                   encodinganalog="Custom"
                                    id="aspace_09b298e0898b04a24dadd86927d3560d_c1"
                                    label="Mixed Materials"
                                    localtype="box">86</container>
                      </did>
-                     <accessrestrict id="aspace_0491a6f4588966ab283829740e658070"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054052"
                      id="aspace_e71ebc7c4b332fe4e1d8f5419033f08b"
@@ -5064,7 +5037,7 @@
                      <accessrestrict id="aspace_8aa57918d1f797788b34ed947d72878e"
                                      localtype="InProcessSpecColl">
                         <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                        <p>Box 87: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                      </accessrestrict>
                   </c>
                </c>
@@ -10187,16 +10160,13 @@
                               <fromdate standarddate="1850">1850</fromdate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484849"
+                        <container altrender="/repositories/11/top_containers/484849 /locations/7165"
+                                   containerid="39002140994188"
+                                   encodinganalog="Custom"
                                    id="aspace_c65bb59353329791764b2225c534790c_c1"
                                    label="Mixed Materials"
                                    localtype="box">69</container>
                      </did>
-                     <accessrestrict id="aspace_261a8ab10242a17be9ad80537a4a081e"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054187"
                      id="aspace_d4e71da357b7c85258226cff3165f859"
@@ -10264,7 +10234,7 @@
                      <accessrestrict id="aspace_74a71e2604283313c75fce501a9dfd6a"
                                      localtype="InProcessSpecColl">
                         <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                        <p>Box 88: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                      </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054190"
@@ -10659,16 +10629,13 @@
                            <todate standarddate="1874">1874</todate>
                         </daterange>
                      </unitdatestructured>
-                     <container altrender="/repositories/11/top_containers/484854"
+                     <container altrender="/repositories/11/top_containers/484854 /locations/7165"
+                                containerid="39002140994212"
+                                encodinganalog="Custom"
                                 id="aspace_de6c2ddf60dcab93348e1fc13609beeb_c1"
                                 label="Mixed Materials"
                                 localtype="box">89</container>
                   </did>
-                  <accessrestrict id="aspace_070063c0ec04207175b1bdc05038a1d1"
-                                  localtype="InProcessSpecColl">
-                     <head>Conditions Governing Access</head>
-                     <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                  </accessrestrict>
                </c>
                <c altrender="/repositories/11/archival_objects/4053935"
                   id="aspace_cd220d1a7cecbbe8bdc0457956490f17"
@@ -12289,7 +12256,7 @@
                   id="aspace_21285d276403430e1819602e2c379ce0"
                   level="file">
                   <did>
-                     <unittitle>Record of meetings (bound volumes)</unittitle>
+                     <unittitle>Record of meetings (Bound volumes)</unittitle>
                   </did>
                   <c altrender="/repositories/11/archival_objects/4054259"
                      id="aspace_351fbe66dbd42ba1870b0aeb5041bd26"
@@ -12310,7 +12277,7 @@
                      <accessrestrict id="aspace_f805c7ea67c62b57283d7bdbc8cd47ce"
                                      localtype="InProcessSpecColl">
                         <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
+                        <p>Box 52: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
                      </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054260"
@@ -12323,16 +12290,13 @@
                               <todate standarddate="1905">1905</todate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484878"
+                        <container altrender="/repositories/11/top_containers/484878 /locations/7165"
+                                   containerid="39002140994170"
+                                   encodinganalog="Custom"
                                    id="aspace_1e7c0a70920472bd4649875d9f696054_c1"
                                    label="Mixed Materials"
                                    localtype="box">53</container>
                      </did>
-                     <accessrestrict id="aspace_8ff5f973475cae5ca3a6f6502d7d14da"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                   <c altrender="/repositories/11/archival_objects/4054261"
                      id="aspace_e1bff201db043868b8054f3e29080d33"
@@ -12344,16 +12308,13 @@
                               <todate standarddate="1908">1908</todate>
                            </daterange>
                         </unitdatestructured>
-                        <container altrender="/repositories/11/top_containers/484879"
+                        <container altrender="/repositories/11/top_containers/484879 /locations/7165"
+                                   containerid="39002140994154"
+                                   encodinganalog="Custom"
                                    id="aspace_e1bff201db043868b8054f3e29080d33_c1"
                                    label="Mixed Materials"
                                    localtype="box">54</container>
                      </did>
-                     <accessrestrict id="aspace_485ff72d20556274c9ab70ef21acddcc"
-                                     localtype="InProcessSpecColl">
-                        <head>Conditions Governing Access</head>
-                        <p>Boxes 51-60, 62, 64-67, 69-70, 73-89, 98-101: In-process material pending conservation treatment and housing. For further information, consult Access Services.</p>
-                     </accessrestrict>
                   </c>
                </c>
                <c altrender="/repositories/11/archival_objects/4053949"

@@ -68,10 +68,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-02-18T23:03:03-05:00</eventdatetime>
+            <eventdatetime>2026-12-05T00:00:14-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday February 18, 2026 at 23:03</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December  5, 2026 at 00:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -7598,6 +7598,22 @@
                                 containerid="39002099196413"
                                 encodinganalog="archive legal"
                                 id="aspace_f015f488c29ad782971e465f64f5e658_c1"
+                                label="Mixed Materials"
+                                localtype="box">29</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/11/archival_objects/4075738"
+                  id="aspace_4ee7fe267ba44815a5bd6223572b79f4"
+                  level="file">
+                  <did>
+                     <unittitle>Shapiro, Alan </unittitle>
+                     <unitdatestructured label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="1997-04-25">1997 April 25</datesingle>
+                     </unitdatestructured>
+                     <container altrender="/repositories/11/top_containers/382229 /locations/9"
+                                containerid="39002099196413"
+                                encodinganalog="archive legal"
+                                id="aspace_4ee7fe267ba44815a5bd6223572b79f4_c1"
                                 label="Mixed Materials"
                                 localtype="box">29</container>
                   </did>
