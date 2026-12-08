@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-03T18:01:44-05:00</eventdatetime>
+            <eventdatetime>2026-12-08T18:00:40-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December  3, 2026 at 18:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 18:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -1417,12 +1417,47 @@
                      level="file">
                      <did>
                         <unittitle>Thomson, Alan</unittitle>
-                        <container altrender="/repositories/4/top_containers/5559 /locations/9"
-                                   containerid="39002061137692"
-                                   id="aspace_b83724202acb6c4e7ed810a98ecae8d4_c1"
-                                   label="Mixed Materials"
-                                   localtype="box">11</container>
                      </did>
+                     <c altrender="/repositories/4/archival_objects/4077283"
+                        id="aspace_91286c804a92d4aa07f26ab5f38efbd6"
+                        level="file">
+                        <did>
+                           <unittitle>New Haven</unittitle>
+                           <unitdatestructured altrender="1975 June 15" label="creation" unitdatetype="inclusive">
+                              <datesingle standarddate="1975-06-15">1975 June 15</datesingle>
+                           </unitdatestructured>
+                           <container altrender="/repositories/4/top_containers/5559 /locations/9"
+                                      containerid="39002061137692"
+                                      id="aspace_91286c804a92d4aa07f26ab5f38efbd6_c1"
+                                      label="Mixed Materials"
+                                      localtype="box">11</container>
+                           <container id="aspace_91286c804a92d4aa07f26ab5f38efbd6_c2"
+                                      localtype="folder"
+                                      parent="aspace_91286c804a92d4aa07f26ab5f38efbd6_c1">67</container>
+                           <container id="aspace_91286c804a92d4aa07f26ab5f38efbd6_c3"
+                                      localtype="item"
+                                      parent="aspace_91286c804a92d4aa07f26ab5f38efbd6_c2">39002144682045</container>
+                        </did>
+                     </c>
+                     <c altrender="/repositories/4/archival_objects/4077284"
+                        id="aspace_5784aca7852b299ccde8ceae84a7c84b"
+                        level="file">
+                        <did>
+                           <unittitle>Brief on CIM/C. Martin Wilbur</unittitle>
+                           <unitdate label="creation" unitdatetype="inclusive">1975 June 25</unitdate>
+                           <container altrender="/repositories/4/top_containers/5559 /locations/9"
+                                      containerid="39002061137692"
+                                      id="aspace_5784aca7852b299ccde8ceae84a7c84b_c1"
+                                      label="Mixed Materials"
+                                      localtype="box">11</container>
+                           <container id="aspace_5784aca7852b299ccde8ceae84a7c84b_c2"
+                                      localtype="folder"
+                                      parent="aspace_5784aca7852b299ccde8ceae84a7c84b_c1">67</container>
+                           <container id="aspace_5784aca7852b299ccde8ceae84a7c84b_c3"
+                                      localtype="item"
+                                      parent="aspace_5784aca7852b299ccde8ceae84a7c84b_c2">39002144682052</container>
+                        </did>
+                     </c>
                   </c>
                   <c altrender="/repositories/4/archival_objects/46824"
                      id="ref83"
