@@ -73,10 +73,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-06T20:00:12-05:00</eventdatetime>
+            <eventdatetime>2026-12-07T20:00:29-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday November  6, 2026 at 20:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Monday December  7, 2026 at 20:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -15375,11 +15375,11 @@
                   </daoset>
                </did>
                <scopecontent id="aspace_5e51d9b3ea98bb47c4f45e890d63ae47">
-                  <head>Interview Location</head>
-                  <p>Interview with Yale Composition Seminar in New Haven, CT</p>
+                  <head>Scope and Contents</head>
+                  <p>Composition seminar presented at the Yale School of Music in New Haven, CT</p>
                </scopecontent>
                <controlaccess>
-                  <persname relator="ive">
+                  <persname relator="pre">
                      <part localtype="agent_person">Coleman, Valerie, 1970-</part>
                   </persname>
                </controlaccess>
@@ -69672,6 +69672,11 @@
                <did>
                   <unittitle>Threadgill, Henry</unittitle>
                   <unitid>OHV 487 a-e</unitid>
+                  <origination label="Creator">
+                     <persname relator="ivr" source="local">
+                        <part localtype="agent_person">Bendian, Gregg</part>
+                     </persname>
+                  </origination>
                   <unitdatestructured altrender="2016 January 22"
                                       label="creation"
                                       unitdatetype="inclusive">
@@ -69704,10 +69709,11 @@
                   <head>Interview Location</head>
                   <p>New York, NY</p>
                </scopecontent>
-               <odd id="aspace_161089eaebc21a1a1931d1cc9e564f9f">
-                  <head>Interviewer</head>
-                  <p>Gregg Bendian</p>
-               </odd>
+               <controlaccess>
+                  <persname relator="ive">
+                     <part localtype="agent_person">Threadgill, Henry (19440215)</part>
+                  </persname>
+               </controlaccess>
             </c>
          </c>
          <c altrender="/repositories/7/archival_objects/3184049"
