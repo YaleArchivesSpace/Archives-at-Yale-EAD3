@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-08T04:48:57-05:00</eventdatetime>
+            <eventdatetime>2026-12-08T06:28:36-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 04:48</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 06:28</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -61136,58 +61136,6 @@ http://yalepress.yale.edu/yupbooks/about.asp</p>
                              parent="aspace_51093f8fd917409b909b6eaafb599aa3_c1">13</container>
                </did>
             </c>
-            <c altrender="/repositories/12/archival_objects/3143242"
-               id="aspace_7530477e0793c5d3f3b88564f6cd5296"
-               level="file">
-               <did>
-                  <unittitle>Livingston Biddle</unittitle>
-                  <unitdatestructured altrender="1977–1978" label="creation" unitdatetype="inclusive">
-                     <daterange>
-                        <fromdate standarddate="1977">1977</fromdate>
-                        <todate standarddate="1978">1978</todate>
-                     </daterange>
-                  </unitdatestructured>
-                  <container altrender="/repositories/12/top_containers/362126 /locations/9"
-                             containerid="39002046512456"
-                             encodinganalog="Paige 15"
-                             id="aspace_7530477e0793c5d3f3b88564f6cd5296_c1"
-                             label="Mixed Materials"
-                             localtype="box">55</container>
-                  <container id="aspace_7530477e0793c5d3f3b88564f6cd5296_c2"
-                             localtype="folder"
-                             parent="aspace_7530477e0793c5d3f3b88564f6cd5296_c1">17</container>
-               </did>
-               <altformavail id="aspace_a13e1f0e1fd40a9b2166c6023023e130">
-                  <head>Existence and Location of Copies</head>
-                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
-               </altformavail>
-            </c>
-            <c altrender="/repositories/12/archival_objects/3143243"
-               id="aspace_1d96f0a7095d77aac865c06062a08543"
-               level="file">
-               <did>
-                  <unittitle>Correspondence with George Billieas and others re: Farrand Revision</unittitle>
-                  <unitdatestructured altrender="1977–1978" label="creation" unitdatetype="inclusive">
-                     <daterange>
-                        <fromdate standarddate="1977">1977</fromdate>
-                        <todate standarddate="1978">1978</todate>
-                     </daterange>
-                  </unitdatestructured>
-                  <container altrender="/repositories/12/top_containers/362126 /locations/9"
-                             containerid="39002046512456"
-                             encodinganalog="Paige 15"
-                             id="aspace_1d96f0a7095d77aac865c06062a08543_c1"
-                             label="Mixed Materials"
-                             localtype="box">55</container>
-                  <container id="aspace_1d96f0a7095d77aac865c06062a08543_c2"
-                             localtype="folder"
-                             parent="aspace_1d96f0a7095d77aac865c06062a08543_c1">18</container>
-               </did>
-               <altformavail id="aspace_d339c35c7960fe75896abc1c7811fb65">
-                  <head>Existence and Location of Copies</head>
-                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
-               </altformavail>
-            </c>
             <c altrender="/repositories/12/archival_objects/3143239"
                id="aspace_5959b4861b1e8915f67d31105d209cb6"
                level="file">
@@ -61253,6 +61201,58 @@ http://yalepress.yale.edu/yupbooks/about.asp</p>
                              localtype="folder"
                              parent="aspace_b20fb620854e87ff2354910ca4b6a872_c1">16</container>
                </did>
+            </c>
+            <c altrender="/repositories/12/archival_objects/3143242"
+               id="aspace_7530477e0793c5d3f3b88564f6cd5296"
+               level="file">
+               <did>
+                  <unittitle>Livingston Biddle</unittitle>
+                  <unitdatestructured altrender="1977–1978" label="creation" unitdatetype="inclusive">
+                     <daterange>
+                        <fromdate standarddate="1977">1977</fromdate>
+                        <todate standarddate="1978">1978</todate>
+                     </daterange>
+                  </unitdatestructured>
+                  <container altrender="/repositories/12/top_containers/362126 /locations/9"
+                             containerid="39002046512456"
+                             encodinganalog="Paige 15"
+                             id="aspace_7530477e0793c5d3f3b88564f6cd5296_c1"
+                             label="Mixed Materials"
+                             localtype="box">55</container>
+                  <container id="aspace_7530477e0793c5d3f3b88564f6cd5296_c2"
+                             localtype="folder"
+                             parent="aspace_7530477e0793c5d3f3b88564f6cd5296_c1">17</container>
+               </did>
+               <altformavail id="aspace_a13e1f0e1fd40a9b2166c6023023e130">
+                  <head>Existence and Location of Copies</head>
+                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
+               </altformavail>
+            </c>
+            <c altrender="/repositories/12/archival_objects/3143243"
+               id="aspace_1d96f0a7095d77aac865c06062a08543"
+               level="file">
+               <did>
+                  <unittitle>Correspondence with George Billieas and others re: Farrand Revision</unittitle>
+                  <unitdatestructured altrender="1977–1978" label="creation" unitdatetype="inclusive">
+                     <daterange>
+                        <fromdate standarddate="1977">1977</fromdate>
+                        <todate standarddate="1978">1978</todate>
+                     </daterange>
+                  </unitdatestructured>
+                  <container altrender="/repositories/12/top_containers/362126 /locations/9"
+                             containerid="39002046512456"
+                             encodinganalog="Paige 15"
+                             id="aspace_1d96f0a7095d77aac865c06062a08543_c1"
+                             label="Mixed Materials"
+                             localtype="box">55</container>
+                  <container id="aspace_1d96f0a7095d77aac865c06062a08543_c2"
+                             localtype="folder"
+                             parent="aspace_1d96f0a7095d77aac865c06062a08543_c1">18</container>
+               </did>
+               <altformavail id="aspace_d339c35c7960fe75896abc1c7811fb65">
+                  <head>Existence and Location of Copies</head>
+                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
+               </altformavail>
             </c>
             <c altrender="/repositories/12/archival_objects/3143244"
                id="aspace_411aa5542dec7e2ab07467f15cede5fe"
@@ -77335,31 +77335,6 @@ http://yalepress.yale.edu/yupbooks/about.asp</p>
                              parent="aspace_d86f3bc0e7902e6587439c55107d2c29_c1">37</container>
                </did>
             </c>
-            <c altrender="/repositories/12/archival_objects/3144017"
-               id="aspace_53a615251ccc065981fdaf6952fd633b"
-               level="file">
-               <did>
-                  <unittitle>Lull - "Remarkable Ground Sloth"</unittitle>
-                  <unitdatestructured altrender="1929" label="creation" unitdatetype="inclusive">
-                     <daterange>
-                        <fromdate standarddate="1929">1929</fromdate>
-                     </daterange>
-                  </unitdatestructured>
-                  <container altrender="/repositories/12/top_containers/362147 /locations/9"
-                             containerid="39002046512654"
-                             encodinganalog="Paige 15"
-                             id="aspace_53a615251ccc065981fdaf6952fd633b_c1"
-                             label="Mixed Materials"
-                             localtype="box">75</container>
-                  <container id="aspace_53a615251ccc065981fdaf6952fd633b_c2"
-                             localtype="folder"
-                             parent="aspace_53a615251ccc065981fdaf6952fd633b_c1">10</container>
-               </did>
-               <altformavail id="aspace_53ac77901971b2169b228e0b4af0b56d">
-                  <head>Existence and Location of Copies</head>
-                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
-               </altformavail>
-            </c>
             <c altrender="/repositories/12/archival_objects/3143999"
                id="aspace_3465169e4cb2176e57bff28baddb3d4e"
                level="file">
@@ -77738,6 +77713,31 @@ http://yalepress.yale.edu/yupbooks/about.asp</p>
                              localtype="folder"
                              parent="aspace_a64c64b0d6b1872a03d68c3efef6f65e_c1">9</container>
                </did>
+            </c>
+            <c altrender="/repositories/12/archival_objects/3144017"
+               id="aspace_53a615251ccc065981fdaf6952fd633b"
+               level="file">
+               <did>
+                  <unittitle>Lull - "Remarkable Ground Sloth"</unittitle>
+                  <unitdatestructured altrender="1929" label="creation" unitdatetype="inclusive">
+                     <daterange>
+                        <fromdate standarddate="1929">1929</fromdate>
+                     </daterange>
+                  </unitdatestructured>
+                  <container altrender="/repositories/12/top_containers/362147 /locations/9"
+                             containerid="39002046512654"
+                             encodinganalog="Paige 15"
+                             id="aspace_53a615251ccc065981fdaf6952fd633b_c1"
+                             label="Mixed Materials"
+                             localtype="box">75</container>
+                  <container id="aspace_53a615251ccc065981fdaf6952fd633b_c2"
+                             localtype="folder"
+                             parent="aspace_53a615251ccc065981fdaf6952fd633b_c1">10</container>
+               </did>
+               <altformavail id="aspace_53ac77901971b2169b228e0b4af0b56d">
+                  <head>Existence and Location of Copies</head>
+                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
+               </altformavail>
             </c>
             <c altrender="/repositories/12/archival_objects/3144018"
                id="aspace_de82abfe11acc1dd68ff734cef70756a"
@@ -85537,27 +85537,6 @@ http://yalepress.yale.edu/yupbooks/about.asp</p>
                              parent="aspace_3bec73fae46b1a1c49697bf7702641cd_c1">27</container>
                </did>
             </c>
-            <c altrender="/repositories/12/archival_objects/3144400"
-               id="aspace_4ce98fa40f952a91b891c088750140c8"
-               level="file">
-               <did>
-                  <unittitle>Troxell- Sister Helen</unittitle>
-                  <unitdate label="creation" unitdatetype="inclusive">Undated</unitdate>
-                  <container altrender="/repositories/12/top_containers/362157 /locations/9"
-                             containerid="39002046512753"
-                             encodinganalog="Paige 15"
-                             id="aspace_4ce98fa40f952a91b891c088750140c8_c1"
-                             label="Mixed Materials"
-                             localtype="box">85</container>
-                  <container id="aspace_4ce98fa40f952a91b891c088750140c8_c2"
-                             localtype="folder"
-                             parent="aspace_4ce98fa40f952a91b891c088750140c8_c1">29</container>
-               </did>
-               <altformavail id="aspace_85420fbd66eb60c6033ace4b3d0eb0fa">
-                  <head>Existence and Location of Copies</head>
-                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
-               </altformavail>
-            </c>
             <c altrender="/repositories/12/archival_objects/3144399"
                id="aspace_55fd8de226dcbcf489276568b77b3556"
                level="file">
@@ -85578,6 +85557,27 @@ http://yalepress.yale.edu/yupbooks/about.asp</p>
                              localtype="folder"
                              parent="aspace_55fd8de226dcbcf489276568b77b3556_c1">28</container>
                </did>
+            </c>
+            <c altrender="/repositories/12/archival_objects/3144400"
+               id="aspace_4ce98fa40f952a91b891c088750140c8"
+               level="file">
+               <did>
+                  <unittitle>Troxell- Sister Helen</unittitle>
+                  <unitdate label="creation" unitdatetype="inclusive">Undated</unitdate>
+                  <container altrender="/repositories/12/top_containers/362157 /locations/9"
+                             containerid="39002046512753"
+                             encodinganalog="Paige 15"
+                             id="aspace_4ce98fa40f952a91b891c088750140c8_c1"
+                             label="Mixed Materials"
+                             localtype="box">85</container>
+                  <container id="aspace_4ce98fa40f952a91b891c088750140c8_c2"
+                             localtype="folder"
+                             parent="aspace_4ce98fa40f952a91b891c088750140c8_c1">29</container>
+               </did>
+               <altformavail id="aspace_85420fbd66eb60c6033ace4b3d0eb0fa">
+                  <head>Existence and Location of Copies</head>
+                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
+               </altformavail>
             </c>
             <c altrender="/repositories/12/archival_objects/3144401"
                id="aspace_3f10bccf60c10506516c1fa9098b4d19"
@@ -87643,31 +87643,6 @@ http://yalepress.yale.edu/yupbooks/about.asp</p>
                              parent="aspace_a304fb8f5cbcc25a7ec0f801465ae934_c1">24</container>
                </did>
             </c>
-            <c altrender="/repositories/12/archival_objects/3144518"
-               id="aspace_ce5cbb307072539ddb49ca0a11b61d4c"
-               level="file">
-               <did>
-                  <unittitle>Margaret Walker-For My People</unittitle>
-                  <unitdatestructured altrender="1942" label="creation" unitdatetype="inclusive">
-                     <daterange>
-                        <fromdate standarddate="1942">1942</fromdate>
-                     </daterange>
-                  </unitdatestructured>
-                  <container altrender="/repositories/12/top_containers/362160 /locations/9"
-                             containerid="39002046512787"
-                             encodinganalog="Paige 15"
-                             id="aspace_ce5cbb307072539ddb49ca0a11b61d4c_c1"
-                             label="Mixed Materials"
-                             localtype="box">88</container>
-                  <container id="aspace_ce5cbb307072539ddb49ca0a11b61d4c_c2"
-                             localtype="folder"
-                             parent="aspace_ce5cbb307072539ddb49ca0a11b61d4c_c1">44</container>
-               </did>
-               <altformavail id="aspace_21a7cb30584f8cf11f47a0ed0846f2bc">
-                  <head>Existence and Location of Copies</head>
-                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
-               </altformavail>
-            </c>
             <c altrender="/repositories/12/archival_objects/3144499"
                id="aspace_4f59958c2030c6541af18c0d7c81853b"
                level="file">
@@ -88069,6 +88044,31 @@ http://yalepress.yale.edu/yupbooks/about.asp</p>
                              localtype="folder"
                              parent="aspace_ad1295b2ab233fa465eb30195d7a53cd_c1">43</container>
                </did>
+            </c>
+            <c altrender="/repositories/12/archival_objects/3144518"
+               id="aspace_ce5cbb307072539ddb49ca0a11b61d4c"
+               level="file">
+               <did>
+                  <unittitle>Margaret Walker-For My People</unittitle>
+                  <unitdatestructured altrender="1942" label="creation" unitdatetype="inclusive">
+                     <daterange>
+                        <fromdate standarddate="1942">1942</fromdate>
+                     </daterange>
+                  </unitdatestructured>
+                  <container altrender="/repositories/12/top_containers/362160 /locations/9"
+                             containerid="39002046512787"
+                             encodinganalog="Paige 15"
+                             id="aspace_ce5cbb307072539ddb49ca0a11b61d4c_c1"
+                             label="Mixed Materials"
+                             localtype="box">88</container>
+                  <container id="aspace_ce5cbb307072539ddb49ca0a11b61d4c_c2"
+                             localtype="folder"
+                             parent="aspace_ce5cbb307072539ddb49ca0a11b61d4c_c1">44</container>
+               </did>
+               <altformavail id="aspace_21a7cb30584f8cf11f47a0ed0846f2bc">
+                  <head>Existence and Location of Copies</head>
+                  <p>A copy of this material is available in digital form and may be requested from the library.</p>
+               </altformavail>
             </c>
             <c altrender="/repositories/12/archival_objects/3144519"
                id="aspace_499533463cc0d15ec460ea6b1b57efc8"

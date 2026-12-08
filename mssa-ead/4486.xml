@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-08T04:40:59-05:00</eventdatetime>
+            <eventdatetime>2026-12-08T06:05:29-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 04:40</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 06:05</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -19102,6 +19102,28 @@
                      <p>A copy of this material is available in digital form and may be requested from the library.</p>
                   </altformavail>
                </c>
+               <c altrender="/repositories/12/archival_objects/2746247"
+                  id="aspace_7d150043fd41aad2ddbe1e0e6b14a083"
+                  level="file">
+                  <did>
+                     <unittitle>No. 88 (2 of 3: Hamilton, Carl William (-1967): Treasurer, Tyler Trust Assoc.</unittitle>
+                     <unitdatestructured altrender="1912-13" label="creation" unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1912">1912</fromdate>
+                           <todate standarddate="1913">1913</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/12/top_containers/160954 /locations/9"
+                                containerid="39002051971779"
+                                encodinganalog="archive legal"
+                                id="aspace_7d150043fd41aad2ddbe1e0e6b14a083_c1"
+                                label="Mixed Materials"
+                                localtype="box">33</container>
+                     <container id="aspace_7d150043fd41aad2ddbe1e0e6b14a083_c2"
+                                localtype="folder"
+                                parent="aspace_7d150043fd41aad2ddbe1e0e6b14a083_c1">9</container>
+                  </did>
+               </c>
                <c altrender="/repositories/12/archival_objects/2746248"
                   id="aspace_35d3dbbf18ccd170bea3e4ec63f19898"
                   level="file">
@@ -19127,28 +19149,6 @@
                      <head>Existence and Location of Copies</head>
                      <p>A copy of this material is available in digital form and may be requested from the library.</p>
                   </altformavail>
-               </c>
-               <c altrender="/repositories/12/archival_objects/2746247"
-                  id="aspace_7d150043fd41aad2ddbe1e0e6b14a083"
-                  level="file">
-                  <did>
-                     <unittitle>No. 88 (2 of 3: Hamilton, Carl William (-1967): Treasurer, Tyler Trust Assoc.</unittitle>
-                     <unitdatestructured altrender="1912-13" label="creation" unitdatetype="inclusive">
-                        <daterange>
-                           <fromdate standarddate="1912">1912</fromdate>
-                           <todate standarddate="1913">1913</todate>
-                        </daterange>
-                     </unitdatestructured>
-                     <container altrender="/repositories/12/top_containers/160954 /locations/9"
-                                containerid="39002051971779"
-                                encodinganalog="archive legal"
-                                id="aspace_7d150043fd41aad2ddbe1e0e6b14a083_c1"
-                                label="Mixed Materials"
-                                localtype="box">33</container>
-                     <container id="aspace_7d150043fd41aad2ddbe1e0e6b14a083_c2"
-                                localtype="folder"
-                                parent="aspace_7d150043fd41aad2ddbe1e0e6b14a083_c1">9</container>
-                  </did>
                </c>
             </c>
             <c altrender="/repositories/12/archival_objects/1482348"

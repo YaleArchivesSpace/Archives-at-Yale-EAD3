@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-01-29T03:02:02-05:00</eventdatetime>
+            <eventdatetime>2026-12-08T06:45:29-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday January 29, 2026 at 03:02</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 06:45</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -105,11 +105,6 @@
          </unitdatestructured>
          <abstract id="aspace_83bceb5817797dc7da60ecb7c6edf1f1">The materials consist of audio recordings and transcripts of oral histories conducted by New Haven Oral History Project staff with New Haven, Connecticut, citizens.</abstract>
          <materialspec id="aspace_ac646b095881fc311ef79627060a54a1">Original digital audio recordings were created by a number of different interviewers.  The original audio produced varied in size, file format, and file naming conventions.  Many recordings were split into multiple parts by the original digital recording devices (logical files). Processed master files were created by merging the separate parts and normalizing into standard file formats. In some cases, naming conventions of the originals may have resulted in processed masters and use copies that were created in the incorrect order.  When available, refer to the transcript for guidance in determing order of the recordings. Transcripts refer to the original audio files when providing contextual notes (e.g. [END TAPE 1]).</materialspec>
-         <origination label="Creator">
-            <corpname source="local">
-               <part localtype="agent_corporate_entity">New Haven Oral History Project (New Haven, Conn.)</part>
-            </corpname>
-         </origination>
       </did>
       <odd id="aspace_bbfa2d093d6e1d216bc09d28872bfb13">
          <head>General note</head>
@@ -163,9 +158,6 @@
          <persname rules="aacr">
             <part localtype="agent_person">Horowitz, Andy (Andrew Deutsch)</part>
          </persname>
-         <corpname source="local">
-            <part localtype="agent_corporate_entity">New Haven Oral History Project (New Haven, Conn.)</part>
-         </corpname>
       </controlaccess>
       <dsc>
          <c altrender="/repositories/12/archival_objects/1002494"
@@ -745,9 +737,7 @@
                   </did>
                   <altformavail id="aspace_9331fd735d2b77a66159b450e4d2419c">
                      <head>Existence and Location of Copies</head>
-                     <p>A copy of this material is available in digital form from Manuscripts and Archives. Contact Manuscripts and Archives at <ref actuate="onrequest"
-                             href="mailto:beinecke.library@yale.edu?subject=Digital Copy Request: [Preservica] ru_1055_2008-a-001_Barnett_John_transcript"
-                             show="new">beinecke.library@yale.edu</ref> to request access to the digital copy.</p>
+                     <p>A copy of this material is available in digital form and may be requested from the library.</p>
                   </altformavail>
                </c>
             </c>
@@ -3703,9 +3693,7 @@
                   </did>
                   <altformavail id="aspace_8d90b618824af696eda8d32b97a176f8">
                      <head>Existence and Location of Copies</head>
-                     <p>A copy of this material is available in digital form from Manuscripts and Archives. Contact Manuscripts and Archives at <ref actuate="onrequest"
-                             href="mailto:beinecke.library@yale.edu?subject=Digital Copy Request: [Preservica] ru_1055_2008-a-001_Flanagan_John_transcript"
-                             show="new">beinecke.library@yale.edu</ref> to request access to the digital copy.</p>
+                     <p>A copy of this material is available in digital form and may be requested from the library.</p>
                   </altformavail>
                </c>
             </c>
@@ -4364,9 +4352,7 @@
                   </did>
                   <altformavail id="aspace_e44962e836618eb7dbbea94f2ea641f9">
                      <head>Existence and Location of Copies</head>
-                     <p>A copy of this material is available in digital form from Manuscripts and Archives. Contact Manuscripts and Archives at <ref actuate="onrequest"
-                             href="mailto:beinecke.library@yale.edu?subject=Digital Copy Request: [Preservica] ru_1055_2008-a-001_Gordon_Angus_transcript"
-                             show="new">beinecke.library@yale.edu</ref> to request access to the digital copy.</p>
+                     <p>A copy of this material is available in digital form and may be requested from the library.</p>
                   </altformavail>
                </c>
             </c>
