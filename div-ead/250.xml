@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-12T18:00:16-05:00</eventdatetime>
+            <eventdatetime>2026-12-09T18:01:11-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday November 12, 2026 at 18:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December  9, 2026 at 18:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -28149,6 +28149,27 @@
                                 id="aspace_ref1757_c1"
                                 label="Mixed Materials"
                                 localtype="box">Ov13</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4073221"
+                  id="aspace_645434562cca85dbf5e2127f3db7d351"
+                  level="file">
+                  <did>
+                     <unittitle>Editions of works published</unittitle>
+                     <unitdatestructured label="creation" unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1907">1907</fromdate>
+                           <todate standarddate="1911">1911</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/486070 /locations/2"
+                                containerid="39002112327474"
+                                id="aspace_645434562cca85dbf5e2127f3db7d351_c1"
+                                label="Mixed Materials"
+                                localtype="box">524A</container>
+                     <container id="aspace_645434562cca85dbf5e2127f3db7d351_c2"
+                                localtype="folder"
+                                parent="aspace_645434562cca85dbf5e2127f3db7d351_c1">2</container>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/81750"
