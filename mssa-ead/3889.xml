@@ -73,10 +73,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-08T04:08:38-05:00</eventdatetime>
+            <eventdatetime>2026-12-09T03:00:11-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 04:08</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December  9, 2026 at 03:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -5312,6 +5312,23 @@
                   <container id="aspace_ref263_c2" localtype="folder" parent="aspace_ref263_c1">50</container>
                </did>
             </c>
+            <c altrender="/repositories/12/archival_objects/4077313"
+               id="aspace_ad4fd24f61318addb91dc8a2e5200a91"
+               level="file">
+               <did>
+                  <unittitle>Negatives</unittitle>
+                  <unitdate label="creation" unitdatetype="inclusive">n.d.</unitdate>
+                  <container altrender="/repositories/12/top_containers/141972 /locations/9"
+                             containerid="39002046548286"
+                             encodinganalog="archive half letter"
+                             id="aspace_ad4fd24f61318addb91dc8a2e5200a91_c1"
+                             label="Mixed Materials"
+                             localtype="box">17</container>
+                  <container id="aspace_ad4fd24f61318addb91dc8a2e5200a91_c2"
+                             localtype="folder"
+                             parent="aspace_ad4fd24f61318addb91dc8a2e5200a91_c1">51-52</container>
+               </did>
+            </c>
             <c altrender="/repositories/12/archival_objects/1249515"
                id="ref264"
                level="file">
@@ -5326,7 +5343,7 @@
                              id="aspace_ref264_c1"
                              label="Mixed Materials"
                              localtype="box">17</container>
-                  <container id="aspace_ref264_c2" localtype="folder" parent="aspace_ref264_c1">51 -53</container>
+                  <container id="aspace_ref264_c2" localtype="folder" parent="aspace_ref264_c1">53</container>
                </did>
             </c>
          </c>
