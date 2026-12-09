@@ -68,10 +68,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2025-01-09T00:38:02-05:00</eventdatetime>
+            <eventdatetime>2026-12-08T23:01:43-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday January  9, 2025 at 00:38</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 23:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -20497,6 +20497,14 @@
                   level="file">
                   <did>
                      <unittitle>Francis Edwards; London</unittitle>
+                     <unitdatestructured altrender="undated and 1976"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1950">1950</fromdate>
+                           <todate standarddate="1976">1976</todate>
+                        </daterange>
+                     </unitdatestructured>
                      <container altrender="/repositories/11/top_containers/248762 /locations/9"
                                 containerid="39002091309881"
                                 id="aspace_5e51a84b01f3c989444d4c7fb36c7017_c1"
@@ -20513,9 +20521,12 @@
                level="file">
                <did>
                   <unittitle>X346 E263</unittitle>
-                  <unitdatestructured altrender="1937-undated" label="creation" unitdatetype="inclusive">
+                  <unitdatestructured altrender="1937-circa 1969, undated"
+                                      label="creation"
+                                      unitdatetype="inclusive">
                      <daterange>
                         <fromdate standarddate="1937">1937</fromdate>
+                        <todate standarddate="1969">1969</todate>
                      </daterange>
                   </unitdatestructured>
                   <physdesc id="aspace_9986440d6b0bdb5755919f6f434fbe51">nos. 14-122, 99 catalogs</physdesc>
@@ -20525,45 +20536,298 @@
                   level="file">
                   <did>
                      <unittitle>H. W. Edwards, LTD; Ashmore Green, England</unittitle>
-                     <container altrender="/repositories/11/top_containers/248762 /locations/9"
-                                containerid="39002091309881"
-                                id="aspace_a5428e4602a90bc27832ec693f3c97ae_c1"
-                                label="Mixed Materials"
-                                localtype="box">484</container>
-                     <container id="aspace_a5428e4602a90bc27832ec693f3c97ae_c2"
-                                localtype="folder"
-                                parent="aspace_a5428e4602a90bc27832ec693f3c97ae_c1">3212-3215</container>
                   </did>
-               </c>
-               <c altrender="/repositories/11/archival_objects/2341829"
-                  id="aspace_680c147982d230140a348cd682b76057"
-                  level="file">
-                  <did>
-                     <unittitle>H. W. Edwards, LTD; Ashmore Green, England</unittitle>
-                     <container altrender="/repositories/11/top_containers/248763 /locations/9"
-                                containerid="39002091309899"
-                                id="aspace_680c147982d230140a348cd682b76057_c1"
-                                label="Mixed Materials"
-                                localtype="box">485</container>
-                     <container id="aspace_680c147982d230140a348cd682b76057_c2"
-                                localtype="folder"
-                                parent="aspace_680c147982d230140a348cd682b76057_c1">3216-3221</container>
-                  </did>
-               </c>
-               <c altrender="/repositories/11/archival_objects/2341830"
-                  id="aspace_6312f5a2fac9cfedd89bd8f34a016283"
-                  level="file">
-                  <did>
-                     <unittitle>H. W. Edwards, LTD; Ashmore Green, England</unittitle>
-                     <container altrender="/repositories/11/top_containers/248764 /locations/9"
-                                containerid="39002091309907"
-                                id="aspace_6312f5a2fac9cfedd89bd8f34a016283_c1"
-                                label="Mixed Materials"
-                                localtype="box">486</container>
-                     <container id="aspace_6312f5a2fac9cfedd89bd8f34a016283_c2"
-                                localtype="folder"
-                                parent="aspace_6312f5a2fac9cfedd89bd8f34a016283_c1">3222-3224</container>
-                  </did>
+                  <c altrender="/repositories/11/archival_objects/4077293"
+                     id="aspace_f9aaec0b6b99e77951ce3a7c156e9162"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 14-26</unittitle>
+                        <unitdatestructured label="creation" unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1937">1937</fromdate>
+                              <todate standarddate="1946">1946</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248762 /locations/9"
+                                   containerid="39002091309881"
+                                   id="aspace_f9aaec0b6b99e77951ce3a7c156e9162_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">484</container>
+                        <container id="aspace_f9aaec0b6b99e77951ce3a7c156e9162_c2"
+                                   localtype="folder"
+                                   parent="aspace_f9aaec0b6b99e77951ce3a7c156e9162_c1">3212</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077294"
+                     id="aspace_533f353405a66c83ac9dfa4e8b8d167e"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 27-32</unittitle>
+                        <unitdatestructured label="creation" unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1946">1946</fromdate>
+                              <todate standarddate="1948">1948</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248762 /locations/9"
+                                   containerid="39002091309881"
+                                   id="aspace_533f353405a66c83ac9dfa4e8b8d167e_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">484</container>
+                        <container id="aspace_533f353405a66c83ac9dfa4e8b8d167e_c2"
+                                   localtype="folder"
+                                   parent="aspace_533f353405a66c83ac9dfa4e8b8d167e_c1">3213</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077295"
+                     id="aspace_7dcaebaea9aab68f0a6cd93d4cf9dd22"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 33-40</unittitle>
+                        <unitdatestructured label="creation" unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1948">1948</fromdate>
+                              <todate standarddate="1950">1950</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248762 /locations/9"
+                                   containerid="39002091309881"
+                                   id="aspace_7dcaebaea9aab68f0a6cd93d4cf9dd22_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">484</container>
+                        <container id="aspace_7dcaebaea9aab68f0a6cd93d4cf9dd22_c2"
+                                   localtype="folder"
+                                   parent="aspace_7dcaebaea9aab68f0a6cd93d4cf9dd22_c1">3214</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077296"
+                     id="aspace_55cd464367c32cbbd6284835203f8cf6"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 43-53</unittitle>
+                        <unitdatestructured label="creation" unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1951">1951</fromdate>
+                              <todate standarddate="1953">1953</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248762 /locations/9"
+                                   containerid="39002091309881"
+                                   id="aspace_55cd464367c32cbbd6284835203f8cf6_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">484</container>
+                        <container id="aspace_55cd464367c32cbbd6284835203f8cf6_c2"
+                                   localtype="folder"
+                                   parent="aspace_55cd464367c32cbbd6284835203f8cf6_c1">3215</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077297"
+                     id="aspace_b357e5f89e82f9204cdc0a04d6563877"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 54-65</unittitle>
+                        <unitdatestructured altrender="circa 1953-1955"
+                                            label="creation"
+                                            unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1953">1953</fromdate>
+                              <todate standarddate="1955">1955</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248763 /locations/9"
+                                   containerid="39002091309899"
+                                   id="aspace_b357e5f89e82f9204cdc0a04d6563877_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">485</container>
+                        <container id="aspace_b357e5f89e82f9204cdc0a04d6563877_c2"
+                                   localtype="folder"
+                                   parent="aspace_b357e5f89e82f9204cdc0a04d6563877_c1">3216</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077298"
+                     id="aspace_b971cf11458319877f73dd6a988e0c7f"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 66-73</unittitle>
+                        <unitdatestructured altrender="circa 1954-1956"
+                                            label="creation"
+                                            unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1954">1954</fromdate>
+                              <todate standarddate="1956">1956</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248763 /locations/9"
+                                   containerid="39002091309899"
+                                   id="aspace_b971cf11458319877f73dd6a988e0c7f_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">485</container>
+                        <container id="aspace_b971cf11458319877f73dd6a988e0c7f_c2"
+                                   localtype="folder"
+                                   parent="aspace_b971cf11458319877f73dd6a988e0c7f_c1">3217</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077299"
+                     id="aspace_88970f51ad6aeaa1156cef457d610d63"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 74-78</unittitle>
+                        <unitdatestructured altrender="circa 1954-1957"
+                                            label="creation"
+                                            unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1954">1954</fromdate>
+                              <todate standarddate="1957">1957</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248763 /locations/9"
+                                   containerid="39002091309899"
+                                   id="aspace_88970f51ad6aeaa1156cef457d610d63_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">485</container>
+                        <container id="aspace_88970f51ad6aeaa1156cef457d610d63_c2"
+                                   localtype="folder"
+                                   parent="aspace_88970f51ad6aeaa1156cef457d610d63_c1">3218</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077300"
+                     id="aspace_1dbb1472407a4d819079001724c551d7"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 79-84, 88-89, 93</unittitle>
+                        <unitdatestructured altrender="circa 1957-1959"
+                                            label="creation"
+                                            unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1957">1957</fromdate>
+                              <todate standarddate="1959">1959</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248763 /locations/9"
+                                   containerid="39002091309899"
+                                   id="aspace_1dbb1472407a4d819079001724c551d7_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">485</container>
+                        <container id="aspace_1dbb1472407a4d819079001724c551d7_c2"
+                                   localtype="folder"
+                                   parent="aspace_1dbb1472407a4d819079001724c551d7_c1">3219</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077301"
+                     id="aspace_33eecad3940e8d0895e8d6bbbe5b5825"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 94-101</unittitle>
+                        <unitdatestructured altrender="circa 1959-1960"
+                                            label="creation"
+                                            unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1959">1959</fromdate>
+                              <todate standarddate="1960">1960</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248763 /locations/9"
+                                   containerid="39002091309899"
+                                   id="aspace_33eecad3940e8d0895e8d6bbbe5b5825_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">485</container>
+                        <container id="aspace_33eecad3940e8d0895e8d6bbbe5b5825_c2"
+                                   localtype="folder"
+                                   parent="aspace_33eecad3940e8d0895e8d6bbbe5b5825_c1">3220</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077302"
+                     id="aspace_242a758edb89f3e7da6df66e9d9dd5aa"
+                     level="file">
+                     <did>
+                        <unittitle>no. 102-no. 103</unittitle>
+                        <unitdatestructured altrender="circa 1960-1962"
+                                            label="creation"
+                                            unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1960">1960</fromdate>
+                              <todate standarddate="1962">1962</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248763 /locations/9"
+                                   containerid="39002091309899"
+                                   id="aspace_242a758edb89f3e7da6df66e9d9dd5aa_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">485</container>
+                        <container id="aspace_242a758edb89f3e7da6df66e9d9dd5aa_c2"
+                                   localtype="folder"
+                                   parent="aspace_242a758edb89f3e7da6df66e9d9dd5aa_c1">3221</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077303"
+                     id="aspace_5e5e4ea3d51582ea435ef230d738ab73"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 104-107</unittitle>
+                        <unitdatestructured altrender="circa 1962-1963"
+                                            label="creation"
+                                            unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1962">1962</fromdate>
+                              <todate standarddate="1963">1963</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248764 /locations/9"
+                                   containerid="39002091309907"
+                                   id="aspace_5e5e4ea3d51582ea435ef230d738ab73_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">486</container>
+                        <container id="aspace_5e5e4ea3d51582ea435ef230d738ab73_c2"
+                                   localtype="folder"
+                                   parent="aspace_5e5e4ea3d51582ea435ef230d738ab73_c1">3222</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077304"
+                     id="aspace_d77e418a266353e4f80e58d35d98d255"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 108, 110, 112-114</unittitle>
+                        <unitdatestructured altrender="circa 1963-1964"
+                                            label="creation"
+                                            unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1964">1964</fromdate>
+                              <todate standarddate="1966">1966</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248764 /locations/9"
+                                   containerid="39002091309907"
+                                   id="aspace_d77e418a266353e4f80e58d35d98d255_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">486</container>
+                        <container id="aspace_d77e418a266353e4f80e58d35d98d255_c2"
+                                   localtype="folder"
+                                   parent="aspace_d77e418a266353e4f80e58d35d98d255_c1">3223</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/11/archival_objects/4077305"
+                     id="aspace_f186915fbec05f1cb73790a5289d214c"
+                     level="file">
+                     <did>
+                        <unittitle>nos. 115-122</unittitle>
+                        <unitdatestructured altrender="circa 1967-1969"
+                                            label="creation"
+                                            unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1967">1967</fromdate>
+                              <todate standarddate="1969">1969</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/11/top_containers/248764 /locations/9"
+                                   containerid="39002091309907"
+                                   id="aspace_f186915fbec05f1cb73790a5289d214c_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">486</container>
+                        <container id="aspace_f186915fbec05f1cb73790a5289d214c_c2"
+                                   localtype="folder"
+                                   parent="aspace_f186915fbec05f1cb73790a5289d214c_c1">3224</container>
+                     </did>
+                  </c>
                </c>
             </c>
             <c altrender="/repositories/11/archival_objects/2339634"
