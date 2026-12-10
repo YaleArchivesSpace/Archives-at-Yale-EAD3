@@ -39,7 +39,7 @@
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
             <controlnote localtype="onsite">
-               <p>Boxes: OV-1-OVd1-#14, OVd1-#16, OVd1-#17, OVd1-#18, OVd1-#13, OVd1-#10, OVd1-#11, OVd1-#12-OV2, OVd2-OV4, OVd4-#19, OVd4-#20, OVd4-#23, OVd4-#26, OVd4-#24, OVd4-#25-MCd8, OV8-MCd9, OV9-OV11, OV13, OVd15-#1, OVd15-#2, OVd15-#3, OVd15-#4, OVd15-#5, OVd15-#6, OVd15-#7, OVd15-#8, OVd15-#9, OVd15-#21, OVd15-#22, OVd15-#15, 21-22, 33-36, 39-41, 44, 46, 49-52, 63</p>
+               <p>Boxes: OV-1-OVd1-#14, OVd1-#16, OVd1-#17, OVd1-#18, OVd1-#13, OVd1-#10, OVd1-#11, OVd1-#12-OV2, OVd2-OV4, OVd4-#19, OVd4-#20, OVd4-#23, OVd4-#26, OVd4-#24, OVd4-#25-MCd8, OV8-MCd9, OV9-OV11, OV13-OVd15-#1, OVd15-#2, OVd15-#3, OVd15-#4, OVd15-#5, OVd15-#6, OVd15-#7, OVd15-#8, OVd15-#9, OVd15-#21, OVd15-#22, OVd15-#15, 21-22, 33-36, 39-41, 44, 46, 49-52, 63</p>
             </controlnote>
             <controlnote localtype="offsite">
                <p>Boxes: 1-20, 23-32, 37-38, 42-43, 45, 47-48, 53-62, 64-70</p>
@@ -75,10 +75,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-09T18:00:29-05:00</eventdatetime>
+            <eventdatetime>2026-12-10T18:02:49-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December  9, 2026 at 18:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 10, 2026 at 18:02</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -13241,6 +13241,40 @@ Includes explanatory note in English written by Augustus Walker, missionary of t
                              label="Mixed Materials"
                              localtype="box">70</container>
                </did>
+            </c>
+            <c altrender="/repositories/4/archival_objects/4078579"
+               id="aspace_21f6ef54b46bf3b78e0030fffab5be75"
+               level="file">
+               <did>
+                  <unittitle>Two metal knives</unittitle>
+                  <unitdate label="creation" unitdatetype="inclusive">undated</unitdate>
+                  <container altrender="/repositories/4/top_containers/486520 /locations/2"
+                             containerid="39002112327482"
+                             id="aspace_21f6ef54b46bf3b78e0030fffab5be75_c1"
+                             label="Mixed Materials"
+                             localtype="box">OV14</container>
+               </did>
+               <scopecontent id="aspace_d0094a18c86ca09bc67a7483b68c79e0">
+                  <head>Scope and Contents</head>
+                  <p>These knives would appear to be ceremonial objects, one with a wrapped rattan handle and red fiber decoration and the other with a woven rattan handle.</p>
+               </scopecontent>
+            </c>
+            <c altrender="/repositories/4/archival_objects/4078580"
+               id="aspace_1da06bf3b3c0c032f4be9751a39fdba8"
+               level="file">
+               <did>
+                  <unittitle>Bamboo cane</unittitle>
+                  <unitdate label="creation" unitdatetype="inclusive">undated</unitdate>
+                  <container altrender="/repositories/4/top_containers/486520 /locations/2"
+                             containerid="39002112327482"
+                             id="aspace_1da06bf3b3c0c032f4be9751a39fdba8_c1"
+                             label="Mixed Materials"
+                             localtype="box">OV14</container>
+               </did>
+               <scopecontent id="aspace_823ddbf8808960ccf81f9369b98e30ec">
+                  <head>Scope and Contents</head>
+                  <p>The head of the cane is a hopia root from a tree near Mrs. Judson's grave.  The cane belonged to Alvah Hovey.</p>
+               </scopecontent>
             </c>
          </c>
       </dsc>
