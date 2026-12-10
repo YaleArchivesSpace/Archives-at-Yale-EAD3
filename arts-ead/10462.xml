@@ -41,6 +41,9 @@
             <controlnote localtype="offsite">
                <p>Boxes: 1-13</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="6">6</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -69,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-08-25T19:16:03-04:00</eventdatetime>
+            <eventdatetime>2026-12-09T19:00:11-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday August 25, 2026 at 19:16</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December  9, 2026 at 19:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2064,6 +2067,27 @@
                              id="aspace_s2b11.d0e3240_c1"
                              label="Mixed Materials"
                              localtype="box">11</container>
+                  <daoset altrender="/repositories/5/digital_objects/370043">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:34019565"
+                          linktitle="6 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/34019565"
+                          identifier="oid:34019565"
+                          linktitle="6 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Afro-Mexican</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/5/archival_objects/2448518"
