@@ -2971,4 +2971,5 @@ EAD | EAD ID | Identifier | Title | Other versions
  [mssa.ru.1209.xml](14057.xml) | mssa.ru.1209 | RU 1209 | Calhoun College, Yale University, records of the Master | 
  [mssa.ru.1210.xml](14088.xml) | mssa.ru.1210 | RU 1210 | Yale Symphony Orchestra, records | 
  [mssa.ru.1218.xml](14132.xml) | mssa.ru.1218 | RU 1218 | Vietnamese Students Association at Yale (ViSA) records | 
+ [mssa.ru.1222.xml](14157.xml) | mssa.ru.1222 | RU 1222 | "Yale College Voices" podcast archive | 
 

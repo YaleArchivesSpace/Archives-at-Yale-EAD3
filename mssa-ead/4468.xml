@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-08T04:38:17-05:00</eventdatetime>
+            <eventdatetime>2026-12-10T03:00:48-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 04:38</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 10, 2026 at 03:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -68243,6 +68243,10 @@ See also: <ref actuate="onrequest" show="replace" target="ref79">Series I, box 6
                   level="file">
                   <did>
                      <unittitle>[baboon walking on leash; experimental primate with impaired mobility]</unittitle>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Film Reel</unittype>
+                     </physdescstructured>
                      <unitdatestructured altrender="1936" label="creation" unitdatetype="inclusive">
                         <daterange>
                            <fromdate standarddate="1936">1936</fromdate>
@@ -68259,7 +68263,15 @@ See also: <ref actuate="onrequest" show="replace" target="ref79">Series I, box 6
                                 label="Mixed Materials"
                                 localtype="reel">318</container>
                      <container id="aspace_ref3414_c2" localtype="reel" parent="aspace_ref3414_c1">3</container>
+                     <container id="aspace_ref3414_c3"
+                                localtype="item_barcode"
+                                parent="aspace_ref3414_c2">39002140887614</container>
                   </did>
+                  <accessrestrict id="aspace_d5c3382fccf262a35f6ce8a8b70dac17"
+                                  localtype="RestrictedFragileSpecColl">
+                     <head>Conditions Governing Access</head>
+                     <p>Audiovisual material: Restricted fragile. Reference copies may be requested. Consult Access Services for further information.</p>
+                  </accessrestrict>
                </c>
                <c altrender="/repositories/12/archival_objects/1466042"
                   id="ref3415"

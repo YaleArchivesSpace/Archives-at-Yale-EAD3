@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-05T03:07:22-05:00</eventdatetime>
+            <eventdatetime>2026-12-10T03:00:23-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December  5, 2026 at 03:07</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 10, 2026 at 03:00</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -324,6 +324,11 @@
                              label="Mixed Materials"
                              localtype="box">6</container>
                </did>
+               <accessrestrict id="aspace_19772f121f962568a013c6a39683592f"
+                               localtype="RestrictedFragileSpecColl">
+                  <head>Conditions Governing Access</head>
+                  <p>Audiovisual material: Restricted fragile. Reference copies may be requested. Consult Access Services for further information.</p>
+               </accessrestrict>
             </c>
             <c altrender="/repositories/12/archival_objects/1073149"
                id="ref19"
@@ -363,16 +368,10 @@
                         <todate standarddate="1926">1926</todate>
                      </daterange>
                   </unitdatestructured>
-                  <container altrender="/repositories/12/top_containers/122585 /locations/9"
-                             containerid="39002063506571"
-                             encodinganalog="film can (7d 1h 7w)"
-                             id="aspace_ref21_c1"
-                             label="Mixed Materials"
-                             localtype="box">6</container>
                   <container altrender="/repositories/12/top_containers/122587 /locations/9"
                              containerid="39002063506589"
                              encodinganalog="film can (7d 1h 7w)"
-                             id="aspace_ref21_c2"
+                             id="aspace_ref21_c1"
                              label="Mixed Materials"
                              localtype="box">7</container>
                </did>

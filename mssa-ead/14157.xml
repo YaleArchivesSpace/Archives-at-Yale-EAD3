@@ -1,0 +1,1883 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://raw.githubusercontent.com/YaleArchivesSpace/EAD3-to-PDF-UA/master/ead3-yale.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="https://raw.githubusercontent.com/SAA-SDT/EAD3/master/ead3.rng"
+      type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<ead xmlns="http://ead3.archivists.org/schema/">
+   <control countryencoding="iso3166-1"
+            dateencoding="iso8601"
+            langencoding="iso639-2b"
+            relatedencoding="marc"
+            repositoryencoding="iso15511"
+            scriptencoding="iso15924">
+      <recordid instanceurl="https://hdl.handle.net/10079/fa/mssa.ru.1222">mssa.ru.1222</recordid>
+      <filedesc>
+         <titlestmt>
+            <titleproper>Guide to the "Yale College Voices" podcast archive </titleproper>
+            <titleproper localtype="filing">"Yale College Voices" podcast archive</titleproper>
+            <author>compiled by Michael Lotstein </author>
+         </titlestmt>
+         <publicationstmt>
+            <publisher>Manuscripts and Archives</publisher>
+            <address>
+               <addressline>Yale University Library</addressline>
+               <addressline>P.O. Box 208240</addressline>
+               <addressline>New Haven, CT 06520-8240</addressline>
+               <addressline localtype="telephone">(203) 432-1735</addressline>
+               <addressline localtype="fax">(203) 432-7441</addressline>
+               <addressline localtype="email">beinecke.library@yale.edu</addressline>
+               <addressline>
+                  <ref href="http://www.library.yale.edu/mssa/"
+                       linktitle="http://www.library.yale.edu/mssa/"
+                       show="new">http://www.library.yale.edu/mssa/</ref>
+               </addressline>
+            </address>
+            <date>November 2026</date>
+            <num>RU 1222</num>
+         </publicationstmt>
+         <notestmt>
+            <controlnote>
+               <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
+            </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="2">2</num> published digital objects.</p>
+            </controlnote>
+         </notestmt>
+      </filedesc>
+      <maintenancestatus value="derived"/>
+      <maintenanceagency>
+         <agencycode>US-CtY</agencycode>
+         <agencyname>Manuscripts and Archives</agencyname>
+      </maintenanceagency>
+      <languagedeclaration>
+         <language langcode="eng">English</language>
+         <script scriptcode="Latn">Latin</script>
+      </languagedeclaration>
+      <conventiondeclaration>
+         <abbr>dacs</abbr>
+         <citation>Describing Archives: A Content Standard</citation>
+      </conventiondeclaration>
+      <rightsdeclaration>
+         <abbr>CC0</abbr>
+         <citation href="https://creativecommons.org/publicdomain/zero/1.0/"/>
+         <descriptivenote>
+            <p>Finding aid description and metadata in Archives at Yale are licensed under a CC0 1.0 Universal (CC0 1.0) Public Domain Dedication. This means that anyone may copy, modify, and distribute this descriptive metadata without restriction or permission. The CC0 license is explained in full on the Creative Commons website: <ref href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal (CC0 1.0) Public Domain Dedication</ref>. More information is available on our <ref href="https://archives.yale.edu/help">Help page</ref>.</p>
+         </descriptivenote>
+      </rightsdeclaration>
+      <localcontrol localtype="findaidstatus">
+         <term>in_progress</term>
+      </localcontrol>
+      <maintenancehistory>
+         <maintenanceevent>
+            <eventtype value="derived"/>
+            <eventdatetime>2026-12-10T03:01:47-05:00</eventdatetime>
+            <agenttype value="machine"/>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 10, 2026 at 03:01</eventdescription>
+         </maintenanceevent>
+      </maintenancehistory>
+   </control>
+   <archdesc altrender="/repositories/12/resources/14157" level="collection">
+      <did>
+         <unittitle>"Yale College Voices" podcast archive</unittitle>
+         <unitid>RU 1222</unitid>
+         <repository>
+            <corpname>
+               <part>Manuscripts and Archives</part>
+            </corpname>
+         </repository>
+         <langmaterial>
+            <languageset>
+               <language langcode="eng">English</language>
+               <script scriptcode="Latn">Latin</script>
+            </languageset>
+         </langmaterial>
+         <physdescstructured coverage="whole" physdescstructuredtype="otherphysdescstructuredtype">
+            <quantity>248 </quantity>
+            <unittype>Gigabytes</unittype>
+         </physdescstructured>
+         <unitdatestructured altrender="2023-2025" label="creation" unitdatetype="inclusive">
+            <daterange>
+               <fromdate standarddate="2023">2023</fromdate>
+               <todate standarddate="2025">2025</todate>
+            </daterange>
+         </unitdatestructured>
+         <abstract id="aspace_8af985ff98bacaf7123c50c67aebc764">The "Yale College Voices" podcast archive consists of audio and video files of interviews from the podcast "Yale College Voices.  The podcast was produced by the Yale College Dean's Office to spotlight the work of Yale College Dean's Office staff members and the faculty.</abstract>
+      </did>
+      <prefercite id="aspace_de9de2a8754bf39285086c385888b5e8">
+         <head>Preferred Citation</head>
+         <p>"Yale College Voices" podcast archive (RU 1222). Manuscripts and Archives. Yale University Library.</p>
+      </prefercite>
+      <odd id="aspace_56d25ed9692c6fa24498b6dcbf708e4c">
+         <head>General</head>
+         <p>Forms part of Record Group 9-H (YRG 9-H), Audio-visual materials and memorabilia documenting Yale College activities.</p>
+      </odd>
+      <scopecontent id="aspace_103396c8ec529e0642d16b844a5aa681">
+         <head>Scope and Contents</head>
+         <p>The "Yale College Voices" podcast archive consists of audio and video files of interviews from the podcast "Yale College Voices.  The podcast was produced by the Yale College Dean's Office to spotlight the work of Yale College Dean's Office staff members and the faculty.</p>
+      </scopecontent>
+      <accessrestrict id="aspace_74739843656570d6ee97a062030ac1f1">
+         <head>Conditions Governing Access</head>
+         <p>The materials are open for research.</p>
+         <p>Original audiovisual materials, as well as preservation and duplicating masters, may not be played. Researchers must consult use copies, or if none exist must pay for a use copy, which is retained by the repository.</p>
+      </accessrestrict>
+      <controlaccess>
+         <subject identifier="http://id.loc.gov/authorities/subjects/sh85141090"
+                  source="lcsh">
+            <part localtype="topical">Universities and colleges</part>
+            <part localtype="topical">Administration</part>
+         </subject>
+         <genreform identifier="http://vocab.getty.edu/aat/300026392" source="aat">
+            <part localtype="genre_form">Interviews</part>
+         </genreform>
+         <subject source="local">
+            <part localtype="topical">Yale University</part>
+            <part localtype="topical">Faculty</part>
+         </subject>
+      </controlaccess>
+      <dsc>
+         <c altrender="/repositories/12/archival_objects/4070590"
+            id="aspace_66773e6fd09a5afc797bf4c4332282fc"
+            level="series">
+            <did>
+               <unittitle>"Yale College Voices" podcasts </unittitle>
+               <unitid>Accession 2027-A-0022</unitid>
+               <unitdatestructured altrender="2023-2025" label="creation" unitdatetype="inclusive">
+                  <daterange>
+                     <fromdate standarddate="2023">2023</fromdate>
+                     <todate standarddate="2025">2025</todate>
+                  </daterange>
+               </unitdatestructured>
+            </did>
+            <c altrender="/repositories/12/archival_objects/4070591"
+               id="aspace_1e091bdc2b201dcfddf1bf2d0b7ef304"
+               level="file">
+               <did>
+                  <unittitle>Season 1 </unittitle>
+               </did>
+               <c altrender="/repositories/12/archival_objects/4070592"
+                  id="aspace_3dea211a92af03b1a27c400b6a4cbcc7"
+                  level="file">
+                  <did>
+                     <unittitle>Abreu, Daisy </unittitle>
+                     <unitdatestructured altrender="2024 February 6"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-02-06">2024 February 6</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070593"
+                     id="aspace_0f22bbcb9049640a0dc34cba6167db1f"
+                     level="file">
+                     <did>
+                        <unittitle>Abreu, Daisy-Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>86.4</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:02:53</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                        <daoset altrender="/repositories/12/digital_objects/369989">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://d9jk7wjtjpu5g.cloudfront.net/public/images/audio-default.png"
+                                identifier="aviary_186065"
+                                linktitle="[Aviary] YaleCollegeVoicesDaisy.u.mp3"
+                                linkrole="image-thumbnail"
+                                show="new"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://yalemssa.aviaryplatform.com/r/qj77s7mb9t"
+                                identifier="aviary_186065"
+                                linktitle="[Aviary] YaleCollegeVoicesDaisy.u.mp3"
+                                linkrole="video-streaming"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>[Aviary] YaleCollegeVoicesDaisy.u.mp3</p>
+                           </descriptivenote>
+                        </daoset>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070594"
+                     id="aspace_428d6e919c15c8e97d022a3ee3dc3244"
+                     level="file">
+                     <did>
+                        <unittitle>Abreu, Daisy -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>2.57</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:03:06</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                        <daoset altrender="/repositories/12/digital_objects/369990">
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://d9jk7wjtjpu5g.cloudfront.net/public/images/audio-default.png"
+                                identifier="aviary_186066"
+                                linktitle="[Aviary] YCVDaisyvideo edit 2.u.mp4"
+                                linkrole="image-thumbnail"
+                                show="new"/>
+                           <dao actuate="onrequest"
+                                audience="external"
+                                daotype="unknown"
+                                href="https://yalemssa.aviaryplatform.com/r/df6k070667"
+                                identifier="aviary_186066"
+                                linktitle="[Aviary] YCVDaisyvideo edit 2.u.mp4"
+                                linkrole="video-streaming"
+                                show="new"/>
+                           <descriptivenote>
+                              <p>[Aviary] YCVDaisyvideo edit 2.u.mp4</p>
+                           </descriptivenote>
+                        </daoset>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070595"
+                  id="aspace_d7fa8d3f8ee3b9582123327ea8b8f69b"
+                  level="file">
+                  <did>
+                     <unittitle>Bakes, Julia and Robinson, Brian </unittitle>
+                     <unitdatestructured altrender="2024 March 1" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-03-01">2024 March 1</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070596"
+                     id="aspace_78d922e3b75854cb7648a1a8acc9c8fa"
+                     level="file">
+                     <did>
+                        <unittitle>Bakes, Julia and Robinson, Brian -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>85.9</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:02:30</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070597"
+                     id="aspace_2419b01995ad62469925a177fbeaf78b"
+                     level="file">
+                     <did>
+                        <unittitle>Bakes, Julia and Robinson, Brian -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>2.54</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:02:29</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070598"
+                  id="aspace_88c4b0893511b288a5d8a6eacc53d240"
+                  level="file">
+                  <did>
+                     <unittitle>Coia, Corinne and Blas, Vanessa </unittitle>
+                     <unitdatestructured altrender="2024 February 22 "
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-02-24">2024 February 22 </datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070600"
+                     id="aspace_4186da70ad7f22fef54eff80e01d59af"
+                     level="file">
+                     <did>
+                        <unittitle>Coia, Corinne and Blas, Vanessa -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>111</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:20:55</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070601"
+                     id="aspace_b615d80943bcc936b92652ad6bcf2fb0"
+                     level="file">
+                     <did>
+                        <unittitle>Coia, Corinne and Blas, Vanessa -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>3.30</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:21:07</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070602"
+                  id="aspace_f344203b6ccad42f678eec76bcd779d0"
+                  level="file">
+                  <did>
+                     <unittitle>Cohen, Samuel </unittitle>
+                     <unitdatestructured altrender="2024 February 26"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-02-26">2024 February 26</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070603"
+                     id="aspace_e86b1b46bbab413491609abeea1b8080"
+                     level="file">
+                     <did>
+                        <unittitle>Cohen, Samuel -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>93.5</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:08:02</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070604"
+                     id="aspace_8fe738ddfd65e0c3b141d3a22c54f4cf"
+                     level="file">
+                     <did>
+                        <unittitle>Cohen, Samuel -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>9.67 </quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:08:21</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070607"
+                  id="aspace_9deebace227a4c7d1187a03bb455329b"
+                  level="file">
+                  <did>
+                     <unittitle>Figueira, Marisa </unittitle>
+                     <unitdatestructured altrender="2024 February 22"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-02-22">2024 February 22</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070609"
+                     id="aspace_8105fcf741c14056c7ea220243135422"
+                     level="file">
+                     <did>
+                        <unittitle>Figueira, Marisa -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>95.1</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:09:14</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070610"
+                     id="aspace_83d9baada104f56a1649175ec7718524"
+                     level="file">
+                     <did>
+                        <unittitle>Figueira, Marisa -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.86</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:09:34</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070611"
+                  id="aspace_8a01a5b1934882f3c5ab8e8a9cb7a14f"
+                  level="file">
+                  <did>
+                     <unittitle>Fisher, Mya </unittitle>
+                     <unitdatestructured altrender="2024 January 10"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-01-10">2024 January 10</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070612"
+                     id="aspace_9b2eeeaef697aff050a980d592445147"
+                     level="file">
+                     <did>
+                        <unittitle>Fisher, Mya -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>110 </quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:20:01</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070613"
+                     id="aspace_1ca7261f00c2af1d9bc4f9943e4b70a9"
+                     level="file">
+                     <did>
+                        <unittitle>Fisher, Mya -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>6.77</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:20:25</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070614"
+                  id="aspace_5e5bec7064b66fa6fb0f6dbdb22acb35"
+                  level="file">
+                  <did>
+                     <unittitle>Gonzalez, Sergio</unittitle>
+                     <unitdatestructured altrender="2024 January 10 "
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-01-10">2024 January 10 </datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070615"
+                     id="aspace_39ba87b1453ccebf676725f7ac493c60"
+                     level="file">
+                     <did>
+                        <unittitle>Gonzalez, Sergio-Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>92.6</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:07:25</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070616"
+                     id="aspace_5f7a90828bf2b617580bdb762f42dae2"
+                     level="file">
+                     <did>
+                        <unittitle>Gonzalez, Sergio-Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>4.57</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:07:47</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070623"
+                  id="aspace_b9c8b85786973cba8abb661fee5cd2b8"
+                  level="file">
+                  <did>
+                     <unittitle>Lafargue, Ferentz</unittitle>
+                     <unitdatestructured altrender="2024 March 1 " label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-03-01">2024 March 1 </datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070624"
+                     id="aspace_c86529ece6f086d46a44f94ef0591164"
+                     level="file">
+                     <did>
+                        <unittitle>Lafargue, Ferentz-Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>104</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:15:22</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070625"
+                     id="aspace_0bead62fceee5fc8092aacf992f760d8"
+                     level="file">
+                     <did>
+                        <unittitle>Lafargue, Ferentz-Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.09</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:15:23</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070626"
+                  id="aspace_e8f89326807c8eb8879cae8c3e1cebad"
+                  level="file">
+                  <did>
+                     <unittitle>Lobo, Earle </unittitle>
+                     <unitdatestructured altrender="2024 March 1" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-03-01">2024 March 1</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070627"
+                     id="aspace_3d449254bcbea5a5cb44600f684a14b6"
+                     level="file">
+                     <did>
+                        <unittitle>Lobo, Earle -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>108 </quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:18:52</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070628"
+                     id="aspace_f3cedc31ca7020a110c582d1852a0f3f"
+                     level="file">
+                     <did>
+                        <unittitle>Lobo, Earle -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>3.22</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:19:10</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070629"
+                  id="aspace_7cec242a14deecdd3abb8552093a7f27"
+                  level="file">
+                  <did>
+                     <unittitle>McJunkins, Kristin </unittitle>
+                     <unitdatestructured altrender="2024 March 6" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-03-06">2024 March 6</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070632"
+                     id="aspace_ea212ce7a9d13e873ce073cb2f71f784"
+                     level="file">
+                     <did>
+                        <unittitle>McJunkins, Kristin -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>92.5</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:07:22</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070633"
+                     id="aspace_83312a41e4592cb54e72fb8e23ff42cd"
+                     level="file">
+                     <did>
+                        <unittitle>McJunkins, Kristin -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.70</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:07:40</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070634"
+                  id="aspace_c42096362809adcb9138cd035c54bca7"
+                  level="file">
+                  <did>
+                     <unittitle>Sharif-Hyder, Anita </unittitle>
+                     <unitdatestructured altrender="2024 March 4" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-03-04">2024 March 4</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070635"
+                     id="aspace_ac54e9400e723d79255d445a04031083"
+                     level="file">
+                     <did>
+                        <unittitle>Sharif-Hyder, Anita -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>84.3</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:01:22</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070636"
+                     id="aspace_df425e6dc0dc04242094396a0408cd64"
+                     level="file">
+                     <did>
+                        <unittitle>Sharif-Hyder, Anita -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.18</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:01:28</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070638"
+                  id="aspace_f6940ae9037fa8d3e5c6ec3069ac2513"
+                  level="file">
+                  <did>
+                     <unittitle>Youssef, Susan </unittitle>
+                     <unitdatestructured altrender="2023 November 14"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2023-11-14">2023 November 14</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070639"
+                     id="aspace_90f0eb9c4a747c5c589a20b5a7d333e7"
+                     level="file">
+                     <did>
+                        <unittitle>Youssef, Susan -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>100 </quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:13:00</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+            </c>
+            <c altrender="/repositories/12/archival_objects/4070663"
+               id="aspace_5eda0c35041e4f29804c24cde3cffd1e"
+               level="file">
+               <did>
+                  <unittitle>Season 2</unittitle>
+               </did>
+               <c altrender="/repositories/12/archival_objects/4070664"
+                  id="aspace_aff5de99e01039121de4088f339b3a82"
+                  level="file">
+                  <did>
+                     <unittitle>Allen, Charmayne</unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>8.01</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:35:02</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 June 19" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-06-19">2024 June 19</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070665"
+                  id="aspace_f42602a8f8a3b66d7e7b05dd1f8f7298"
+                  level="file">
+                  <did>
+                     <unittitle>Belizaire, Ricky </unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>5.88</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:13:07</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 May 14" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-05-14">2024 May 14</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070666"
+                  id="aspace_28c9f5433810ce9dd3eb94fa1f31a682"
+                  level="file">
+                  <did>
+                     <unittitle>Bhagat, Kripa </unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>7.00</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:23:02</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 May 19" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-05-19">2024 May 19</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070667"
+                  id="aspace_3869759bec45e6839c02835c294204d4"
+                  level="file">
+                  <did>
+                     <unittitle>Ellis, Aubrey</unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>5.96</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:10:48</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 June 17" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-06-17">2024 June 17</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070668"
+                  id="aspace_1d6529b1669f0fb5f27971182960b501"
+                  level="file">
+                  <did>
+                     <unittitle>Feimster, Crystal </unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>7.79</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:15:39</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 May 14" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-05-14">2024 May 14</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070669"
+                  id="aspace_2609a84c04cb83e277852743e8bf471f"
+                  level="file">
+                  <did>
+                     <unittitle>Forsyth, Andrew </unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>7.54</quantity>
+                        <unittype>Computer Files (.dwg)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:13:12</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 May 14" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-05-14">2024 May 14</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070670"
+                  id="aspace_2d8b4c3f93457fa4fa09cc7b04ea9362"
+                  level="file">
+                  <did>
+                     <unittitle>Lewis, Pericles </unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>9.62</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>00:57:41</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 May 14" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-05-14">2024 May 14</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070671"
+                  id="aspace_7cae01807721eb46a9693366e526a2a8"
+                  level="file">
+                  <did>
+                     <unittitle>Makomenaw, Matthew </unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>6.31</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:18:30</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 May 29" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-05-29">2024 May 29</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070672"
+                  id="aspace_1e2dc2d1f70855a9478dac5255675a1d"
+                  level="file">
+                  <did>
+                     <unittitle>Munno, Jacquie </unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>7.12</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:24:27</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 May 14" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-05-14">2024 May 14</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070673"
+                  id="aspace_e3a710ba34fc353b5e2f22d11e739836"
+                  level="file">
+                  <did>
+                     <unittitle>Near, Thomas </unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>7.99</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:34:48</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 June 19" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2024-06-19">2024 June 19</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070674"
+                  id="aspace_aa4511932d16c8b8b118a6c8e3f434bd"
+                  level="file">
+                  <did>
+                     <unittitle>Silverman, Joel </unittitle>
+                     <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Computer File (.mp4)</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                        <quantity>7.12</quantity>
+                        <unittype>Gigabytes</unittype>
+                     </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>01:24:29</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
+                     <unitdatestructured altrender="2024 October 1"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-10-01">2024 October 1</datesingle>
+                     </unitdatestructured>
+                  </did>
+               </c>
+            </c>
+            <c altrender="/repositories/12/archival_objects/4070675"
+               id="aspace_dd736c5b6430d44eb5ca9f2545607993"
+               level="file">
+               <did>
+                  <unittitle>Season 3</unittitle>
+               </did>
+               <c altrender="/repositories/12/archival_objects/4070677"
+                  id="aspace_740e610df95218155ecd75720a4e66ed"
+                  level="file">
+                  <did>
+                     <unittitle>Bethel, Timeica </unittitle>
+                     <unitdatestructured altrender="2025 March 16" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2025-03-16">2025 March 16</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070678"
+                     id="aspace_69fbd12c0308d43a159bbcb6b11f42e2"
+                     level="file">
+                     <did>
+                        <unittitle>Bethel, Timeica -Audio</unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>87.3</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:03:22</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070679"
+                     id="aspace_a3a4eab8524d253751ff2e22814dfa76"
+                     level="file">
+                     <did>
+                        <unittitle>Bethel, Timeica -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.34</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:03:22</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070680"
+                  id="aspace_6ea31973cee4dfb052b7bf9259c31a82"
+                  level="file">
+                  <did>
+                     <unittitle>Dames, Jeanine </unittitle>
+                     <unitdatestructured altrender="2024 December 19"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-12-19">2024 December 19</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070681"
+                     id="aspace_7b372fba245945c4405bc191957c15ef"
+                     level="file">
+                     <did>
+                        <unittitle>Dames, Jeanine -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>117</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:03:37</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070683"
+                     id="aspace_0c371c139263f363d836163693ad7f5e"
+                     level="file">
+                     <did>
+                        <unittitle>Dames, Jeanine -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.36</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:03:37</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070684"
+                  id="aspace_545ad6e39797f26f074ad915789ad2e0"
+                  level="file">
+                  <did>
+                     <unittitle>Fahmeed-Hyder, D.S. </unittitle>
+                     <unitdatestructured altrender="2025 April 4" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2025-04-04">2025 April 4</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070685"
+                     id="aspace_0f9357fa6dd21d855befd71c34348acb"
+                     level="file">
+                     <did>
+                        <unittitle>Fahmeed-Hyder, D.S. -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>106</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:17:05</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070686"
+                     id="aspace_a2fbb83e402895f654f5f5e5d48f50d5"
+                     level="file">
+                     <did>
+                        <unittitle>Fahmeed-Hyder, D.S. -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>6.48</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:17:05</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070688"
+                  id="aspace_e178c9dfebf17e53de945e06e0dc52c9"
+                  level="file">
+                  <did>
+                     <unittitle>Ferraiuolo, John </unittitle>
+                     <unitdatestructured altrender="2025 August 18"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2025-08-18">2025 August 18</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070689"
+                     id="aspace_ed4c9fc6924faca71ad755b8e16766a4"
+                     level="file">
+                     <did>
+                        <unittitle>Ferraiuolo, John -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>94</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:08:06</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070690"
+                     id="aspace_806e68896562eeee2d0e67066b483cc7"
+                     level="file">
+                     <did>
+                        <unittitle>Ferraiuolo, John -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.74</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:08:06</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070691"
+                  id="aspace_0553acf1b78fc4cfc8108dc3193151e4"
+                  level="file">
+                  <did>
+                     <unittitle>Gambardella, Samantha </unittitle>
+                     <unitdatestructured altrender="2024 November 6"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-11-06">2024 November 6</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070692"
+                     id="aspace_b68ada677a41c8a51c37d2d57d5512ee"
+                     level="file">
+                     <did>
+                        <unittitle>Gambardella, Samantha -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>93.2</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:07:50</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070693"
+                     id="aspace_ce5599075078fc70f17eb3912e88e789"
+                     level="file">
+                     <did>
+                        <unittitle>Gambardella, Samantha -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.70</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:07:43</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070695"
+                  id="aspace_03ff70693d3c37328818e7d1d10b0082"
+                  level="file">
+                  <did>
+                     <unittitle>Gonzalez, Anjelica </unittitle>
+                     <unitdatestructured altrender="2024 November 21"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-11-21">2024 November 21</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070696"
+                     id="aspace_869e262ada6754a8605408449d7b8ae8"
+                     level="file">
+                     <did>
+                        <unittitle>Gonzalez, Anjelica -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>176</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:36:21</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070697"
+                     id="aspace_7f72353450c73ab0a75ee87a3c4e8c7c"
+                     level="file">
+                     <did>
+                        <unittitle>Gonzalez, Anjelica -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>8.12</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:36:22</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070698"
+                  id="aspace_ac8c9ee0fef0b57ee026387929e96f14"
+                  level="file">
+                  <did>
+                     <unittitle>Rose, Emma </unittitle>
+                     <unitdatestructured altrender="2024 November 4"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-11-04">2024 November 4</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070699"
+                     id="aspace_7b9ce1750ba83d340ebf36e78a9b5cac"
+                     level="file">
+                     <did>
+                        <unittitle>Rose, Emma -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>97</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:10:37</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4070700"
+                     id="aspace_018361f8802a487b2867309a1f930585"
+                     level="file">
+                     <did>
+                        <unittitle>Rose, Emma -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.95</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:10:35</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4070701"
+                  id="aspace_97f9830e6fa6b33f947fbe335b1fa366"
+                  level="file">
+                  <did>
+                     <unittitle>Sodi, Risa </unittitle>
+                     <unitdatestructured altrender="2025 April 4" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="2025-04-04">2025 April 4</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4070702"
+                     id="aspace_dd6491dd170d55cc858d575fd590caf1"
+                     level="file">
+                     <did>
+                        <unittitle>Sodi, Risa -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>123</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:29:44</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071050"
+                     id="aspace_4d8dd3a87704cc0f9d21e764124b3946"
+                     level="file">
+                     <did>
+                        <unittitle>Sodi, Risa -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>7.56</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:29:45</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4071051"
+                  id="aspace_ea5de7190ad548618e6cafdefd1f4baf"
+                  level="file">
+                  <did>
+                     <unittitle>Wallace-Juedes, Wendell </unittitle>
+                     <unitdatestructured altrender="2024 September 12"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-09-12">2024 September 12</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4071052"
+                     id="aspace_b62a7aab04efaf569eee6cabecc4c8f5"
+                     level="file">
+                     <did>
+                        <unittitle>Wallace-Juedes, Wendell -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>114</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:23:06</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071128"
+                     id="aspace_e6f5f907f956f0f5d284d9deb7a32ac1"
+                     level="file">
+                     <did>
+                        <unittitle>Wallace-Juedes, Wendell -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>7.01</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:23:06</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4071129"
+                  id="aspace_5857992d47271a01545ec4f6d969fddd"
+                  level="file">
+                  <did>
+                     <unittitle>Van Ha, Fafa and Huynh, Ryan </unittitle>
+                     <unitdatestructured altrender="2024 September 12"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2024-09-12">2024 September 12</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4071130"
+                     id="aspace_ffa4536939d3c3b8fae1959b22815e75"
+                     level="file">
+                     <did>
+                        <unittitle>Van Ha, Fafa and Huynh, Ryan -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>120</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:27:28</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071131"
+                     id="aspace_926ef14a01b348d7db398742b7c2d706"
+                     level="file">
+                     <did>
+                        <unittitle>Van Ha, Fafa and Huynh, Ryan -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>7.38</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:27:34</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+            </c>
+            <c altrender="/repositories/12/archival_objects/4071132"
+               id="aspace_74c4ce345dd46b30741e82bfef8cb07d"
+               level="file">
+               <did>
+                  <unittitle>Season 4</unittitle>
+               </did>
+               <c altrender="/repositories/12/archival_objects/4071135"
+                  id="aspace_88c343e59075fc807185b5e3148b0fda"
+                  level="file">
+                  <did>
+                     <unittitle>Davila, Carolina </unittitle>
+                     <unitdatestructured altrender="2025 November 25"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2025-11-25">2025 November 25</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4071137"
+                     id="aspace_ae2924ac58c84997dd037cfaf663a9ee"
+                     level="file">
+                     <did>
+                        <unittitle>Davila, Carolina -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>112 </quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:20:54</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071138"
+                     id="aspace_ade9797bb582d0e93c554c5ba8322eaf"
+                     level="file">
+                     <did>
+                        <unittitle>Davila, Carolina -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>6.82</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:20:54</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4071139"
+                  id="aspace_46c8017d568b4525d825e8ce2e26b9da"
+                  level="file">
+                  <did>
+                     <unittitle>Fine, Rachel </unittitle>
+                     <unitdatestructured altrender="2025 September 25"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2025-09-25">2025 September 25</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4071140"
+                     id="aspace_5750065907cd30d2d4545afcb1097aa6"
+                     level="file">
+                     <did>
+                        <unittitle>Fine, Rachel -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>116</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:24:09</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071141"
+                     id="aspace_c915b097a04df0100c44da56d32e341e"
+                     level="file">
+                     <did>
+                        <unittitle>Fine, Rachel -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>7.09</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:24:08</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4071142"
+                  id="aspace_8e4810bf07c8c2447082594bae293f78"
+                  level="file">
+                  <did>
+                     <unittitle>Howard, Burgwell </unittitle>
+                     <unitdatestructured altrender="2025 October 28"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2025-10-28">2025 October 28</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4071143"
+                     id="aspace_8e8d2b8dce9af7ae7f7c9c7aeb07200f"
+                     level="file">
+                     <did>
+                        <unittitle>Howard, Burgwell -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>102</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:14:10</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071144"
+                     id="aspace_e10d651ebee41eea2a0339958242c57e"
+                     level="file">
+                     <did>
+                        <unittitle>Howard, Burgwell -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>6.25</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:14:10</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4071145"
+                  id="aspace_ec634fbc44026fa25e118c282de3afff"
+                  level="file">
+                  <did>
+                     <unittitle>Schirmeister, Pam </unittitle>
+                     <unitdatestructured altrender="2025 December 15"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2025-12-15">2025 December 15</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4071146"
+                     id="aspace_f21caf2047376992c3ccf2e9603b97af"
+                     level="file">
+                     <did>
+                        <unittitle>Schirmeister, Pam -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>84.8</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:01:14</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071147"
+                     id="aspace_c0e3a11ddce1636bac2fdbb7c5a1c801"
+                     level="file">
+                     <did>
+                        <unittitle>Schirmeister, Pam -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>5.18</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:01:13</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4071148"
+                  id="aspace_833c4e2b3f9ae945a3e6fc08c58b3924"
+                  level="file">
+                  <did>
+                     <unittitle>Suttor, Matthew </unittitle>
+                     <unitdatestructured altrender="2025 December 14"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2025-12-14">2025 December 14</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4071149"
+                     id="aspace_521a1ef545dc6cad47623e4c7f5bc170"
+                     level="file">
+                     <did>
+                        <unittitle>Suttor, Matthew -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>98.2</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:11:13</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071150"
+                     id="aspace_910974a79859f7cc4e129bf33b88b4a6"
+                     level="file">
+                     <did>
+                        <unittitle>Suttor, Matthew -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>6.00</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:11:13</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4071151"
+                  id="aspace_f86e02670ea670816b1a3dddb6d6a9ff"
+                  level="file">
+                  <did>
+                     <unittitle>Willard, Stanley </unittitle>
+                     <unitdatestructured altrender="2025 December 1"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2025-12-01">2025 December 1</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4071152"
+                     id="aspace_9f3bf876a5f90852cd5f93b89fe703f6"
+                     level="file">
+                     <did>
+                        <unittitle>Willard, Stanley -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>104</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:15:51</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071153"
+                     id="aspace_6986531fa8940a582c70a14cca7d58f9"
+                     level="file">
+                     <did>
+                        <unittitle>Willard, Stanley -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>6.39</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:15:51</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+               <c altrender="/repositories/12/archival_objects/4071154"
+                  id="aspace_49aba28b3f3d7ebfab586874cbd7343d"
+                  level="file">
+                  <did>
+                     <unittitle>Yee, Joliana </unittitle>
+                     <unitdatestructured altrender="2025 October 8"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <datesingle standarddate="2025-10-08">2025 October 8</datesingle>
+                     </unitdatestructured>
+                  </did>
+                  <c altrender="/repositories/12/archival_objects/4071155"
+                     id="aspace_5af24e7ca5746bf661a47ca803f52759"
+                     level="file">
+                     <did>
+                        <unittitle>Yee, Joliana -Audio </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp3)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>110</quantity>
+                           <unittype>Megabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:20:09</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/12/archival_objects/4071156"
+                     id="aspace_6a68455b9daa67d4e4e73c81c04b7fc9"
+                     level="file">
+                     <did>
+                        <unittitle>Yee, Joliana -Video </unittitle>
+                        <physdescstructured coverage="part" physdescstructuredtype="spaceoccupied">
+                           <quantity>1</quantity>
+                           <unittype>Computer File (.mp4)</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="part" physdescstructuredtype="otherphysdescstructuredtype">
+                           <quantity>6.76</quantity>
+                           <unittype>Gigabytes</unittype>
+                        </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:20:09</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
+                     </did>
+                  </c>
+               </c>
+            </c>
+         </c>
+      </dsc>
+   </archdesc>
+</ead>
