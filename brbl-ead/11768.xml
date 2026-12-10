@@ -42,7 +42,7 @@
                <p>Boxes: 158 (Oversize), 277-279 (Oversize), 286 (Oversize), 370 (Oversize), 373</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="10">10</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="115">115</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="12">12</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="214">214</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -72,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-01-26T23:03:18-05:00</eventdatetime>
+            <eventdatetime>2026-12-09T23:01:03-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday January 26, 2026 at 23:03</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December  9, 2026 at 23:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -11086,6 +11086,27 @@ Bophuthatswana, 1980</p>
                              id="aspace_c906e6870cbed29bb4fc5db2f5b7653c_c1"
                              label="Mixed Materials"
                              localtype="box">283 </container>
+                  <daoset altrender="/repositories/11/digital_objects/370042">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:34019469"
+                          linktitle="95 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/34019469"
+                          identifier="oid:34019469"
+                          linktitle="95 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>"Coromandel/Edgardale/Edgars Various and Sydney Press", contacts, prints, negatives and printed materials</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
                <bioghist id="aspace_1bfe93b2f805f88f21ce9bb03120d67a">
                   <head>Biographical / Historical</head>
@@ -23762,6 +23783,27 @@ Bophuthatswana, 1980</p>
                              id="aspace_947bba4c2b1045b68b6a80131c01bc2c_c1"
                              label="Mixed Materials"
                              localtype="box">164</container>
+                  <daoset altrender="/repositories/11/digital_objects/370038">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                          identifier="oid:34019572"
+                          linktitle="4 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/34019572"
+                          identifier="oid:34019572"
+                          linktitle="4 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Slides: Boksburg</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/11/archival_objects/3300595"

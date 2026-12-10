@@ -44,6 +44,9 @@
             <controlnote localtype="onsite">
                <p>Box: Roll 10</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="360">360</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -72,10 +75,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2025-03-18T00:04:20-04:00</eventdatetime>
+            <eventdatetime>2026-12-09T23:01:16-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday March 18, 2025 at 00:04</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December  9, 2026 at 23:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2479,6 +2482,35 @@
                   <container id="aspace_9eecc60e6c5d2de53f29e5bf4e15be35_c2"
                              localtype="folder"
                              parent="aspace_9eecc60e6c5d2de53f29e5bf4e15be35_c1">102-103</container>
+                  <daoset altrender="/repositories/11/digital_objects/370045">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/34019108"
+                          identifier="oid:34019108"
+                          linktitle="360 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/34019109/full/!150,150/0/default.jpg"
+                          identifier="oid:34019108"
+                          linktitle="360 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/34019108"
+                          identifier="oid:34019108"
+                          linktitle="360 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Ruger, Anna, European Tour Diaries</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/11/archival_objects/2639356"
