@@ -41,7 +41,7 @@
                <p>Boxes: 1-4</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="6">6</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="244">244</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="8">8</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="296">296</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-06-05T18:04:04-04:00</eventdatetime>
+            <eventdatetime>2026-12-11T18:02:52-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday June  5, 2026 at 18:04</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 11, 2026 at 18:02</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2530,6 +2530,27 @@
                                 label="Mixed Materials"
                                 localtype="box">3</container>
                      <container id="aspace_ref164_c2" localtype="folder" parent="aspace_ref164_c1">51</container>
+                     <daoset altrender="/repositories/4/digital_objects/370221">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:34020724"
+                             linktitle="18 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34020724"
+                             identifier="oid:34020724"
+                             linktitle="18 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>"The Decline and Possible Future of a Great Race: the Ch'iang People" by William B. Djang</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/43268"
@@ -2544,6 +2565,27 @@
                                 label="Mixed Materials"
                                 localtype="box">3</container>
                      <container id="aspace_ref165_c2" localtype="folder" parent="aspace_ref165_c1">51</container>
+                     <daoset altrender="/repositories/4/digital_objects/370222">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:34020723"
+                             linktitle="34 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34020723"
+                             identifier="oid:34020723"
+                             linktitle="34 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>"Ethnobotany of the Gia-rung Tribe" by S.Y. Hu</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/43269"

@@ -42,7 +42,7 @@
                <p>Boxes: 1-15, 444</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="34">34</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="2174">2,174</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="35">35</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="2241">2,241</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -72,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-10T18:01:16-05:00</eventdatetime>
+            <eventdatetime>2026-12-11T18:02:04-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 10, 2026 at 18:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 11, 2026 at 18:02</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -544,6 +544,35 @@
                                 label="Mixed Materials"
                                 localtype="box">1</container>
                      <container id="aspace_ref27_c2" localtype="folder" parent="aspace_ref27_c1">14</container>
+                     <daoset altrender="/repositories/4/digital_objects/370216">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/34019999"
+                             identifier="oid:34019999"
+                             linktitle="67 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/34020043/full/!150,150/0/default.jpg"
+                             identifier="oid:34019999"
+                             linktitle="67 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34019999"
+                             identifier="oid:34019999"
+                             linktitle="67 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Hubbard, Ward and Arline</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/31937"
