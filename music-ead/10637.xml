@@ -44,6 +44,9 @@
             <controlnote localtype="onsite">
                <p>Box: 56</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="36">36</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -75,10 +78,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-09-17T20:02:08-04:00</eventdatetime>
+            <eventdatetime>2026-12-10T20:00:27-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace v3.3.1-yale-prod-07012026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday September 17, 2026 at 20:02</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 10, 2026 at 20:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -107350,6 +107353,27 @@
                                 label="Mixed Materials"
                                 localtype="box">84</container>
                      <container id="aspace_G10985_c2" localtype="folder" parent="aspace_G10985_c1">785</container>
+                     <daoset altrender="/repositories/6/digital_objects/370188">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:34019720"
+                             linktitle="36 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34019720"
+                             identifier="oid:34019720"
+                             linktitle="36 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>[Set for theater or chamber orchestra] Theater orchestra set, version for chamber ensemble by Oliver Knussen (1973).</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <odd id="aspace_3c21af2eee07ea4aca7c6131ed613341">
                      <head>General</head>
