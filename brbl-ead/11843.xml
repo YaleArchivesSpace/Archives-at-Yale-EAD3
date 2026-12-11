@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-04T23:53:51-05:00</eventdatetime>
+            <eventdatetime>2026-12-11T02:23:25-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 23:53</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 11, 2026 at 02:23</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -10642,7 +10642,12 @@
                      level="item">
                      <did>
                         <unittitle>"Atalanta's Challenge"</unittitle>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>00:04:08</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
                         <unitdate label="creation" unitdatetype="inclusive">undated</unitdate>
+                        <materialspec id="aspace_08c9cf9b00eb4aaa36119608849b7dee">Dropouts in the audio are present. Static, clicks and pops are present. Distortion is present.</materialspec>
                         <container altrender="/repositories/11/top_containers/390497 /locations/9"
                                    containerid="39002140871196"
                                    encodinganalog="Paige 15"
