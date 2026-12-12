@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-09T03:00:28-05:00</eventdatetime>
+            <eventdatetime>2026-12-12T03:00:42-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December  9, 2026 at 03:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December 12, 2026 at 03:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -23995,35 +23995,6 @@
                                       id="aspace_ref3858_c1"
                                       label="Mixed Materials"
                                       localtype="box">118</container>
-                           <daoset altrender="/repositories/12/digital_objects/369956">
-                              <dao actuate="onrequest"
-                                   audience="external"
-                                   daotype="unknown"
-                                   href="https://collections.library.yale.edu/manifests/34017315"
-                                   identifier="oid:34017315"
-                                   linktitle="32 images"
-                                   linkrole="text-json"
-                                   show="embed"/>
-                              <dao actuate="onrequest"
-                                   audience="external"
-                                   daotype="unknown"
-                                   href="https://collections.library.yale.edu/iiif/2/34017316/full/!150,150/0/default.jpg"
-                                   identifier="oid:34017315"
-                                   linktitle="32 images"
-                                   linkrole="image-thumbnail"
-                                   show="embed"/>
-                              <dao actuate="onrequest"
-                                   audience="external"
-                                   daotype="unknown"
-                                   href="https://collections.library.yale.edu/catalog/34017315"
-                                   identifier="oid:34017315"
-                                   linktitle="32 images"
-                                   linkrole="text-html"
-                                   show="new"/>
-                              <descriptivenote>
-                                 <p>Laboratory Office Building</p>
-                              </descriptivenote>
-                           </daoset>
                         </did>
                      </c>
                      <c altrender="/repositories/12/archival_objects/1369325"
@@ -34239,6 +34210,35 @@
                                 id="aspace_ref4344_c1"
                                 label="Mixed Materials"
                                 localtype="box">188</container>
+                     <daoset altrender="/repositories/12/digital_objects/369956">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/34017315"
+                             identifier="oid:34017315"
+                             linktitle="32 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/34017316/full/!150,150/0/default.jpg"
+                             identifier="oid:34017315"
+                             linktitle="Bulletin 1"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34017315"
+                             identifier="oid:34017315"
+                             linktitle="Bulletin 1"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>Drawings</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <otherfindaid id="aspace_84346de384312f79ad74cf8511ba6e64">
                      <head>Other Finding Aids</head>
