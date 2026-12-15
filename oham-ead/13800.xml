@@ -33,7 +33,7 @@
          </publicationstmt>
          <notestmt>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="37">37</num> published digital objects.</p>
+               <p>This collection contains <num localtype="objects" altrender="38">38</num> published digital objects.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -63,10 +63,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-30T20:00:41-05:00</eventdatetime>
+            <eventdatetime>2026-12-14T20:00:37-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday November 30, 2026 at 20:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Monday December 14, 2026 at 20:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -321,6 +321,69 @@
                <controlaccess>
                   <persname relator="ive">
                      <part localtype="agent_person">Anthony, Ron, (Guitarist)</part>
+                  </persname>
+               </controlaccess>
+            </c>
+         </c>
+         <c altrender="/repositories/7/archival_objects/4075632"
+            id="aspace_d81412f9f68862edfca8535700566436"
+            level="series">
+            <did>
+               <unittitle>B'Racz, Istvan</unittitle>
+            </did>
+            <c altrender="/repositories/7/archival_objects/4075635"
+               id="aspace_3c3feb5b297dd431652e268e4c3a8b65"
+               level="item">
+               <did>
+                  <unittitle>B'Racz, Istvan</unittitle>
+                  <unitid>NHM 38 a</unitid>
+                  <origination label="Creator">
+                     <persname relator="ivr">
+                        <part localtype="agent_person">Vees, Jack (1955-)</part>
+                     </persname>
+                  </origination>
+                  <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                     <quantity>1</quantity>
+                     <unittype>Computer File</unittype>
+                  </physdescstructured>
+                  <physdesc localtype="container_summary">1 gigabyte</physdesc>
+                  <unitdatestructured altrender="2026 November 16"
+                                      label="creation"
+                                      unitdatetype="inclusive">
+                     <datesingle standarddate="2026-11-16">2026 November 16</datesingle>
+                  </unitdatestructured>
+                  <physdesc id="aspace_fc2dddbfc5375b61d835b61a4dae23a0">Approximate running time: 105 mins</physdesc>
+                  <daoset altrender="/repositories/7/digital_objects/370402">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://yalemusiclib.aviaryplatform.com/r/c24qj7b678"
+                          identifier="aviary_186799"
+                          linkrole="video-streaming"
+                          show="new"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://d9jk7wjtjpu5g.cloudfront.net/collection_resource_files/thumbnails/000/329/024/original/open-uri20261214-379202-gwz5kh?1797280064"
+                          identifier="aviary_186799"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <descriptivenote>
+                        <p>[Aviary] NHM 38 a.mp3</p>
+                     </descriptivenote>
+                  </daoset>
+               </did>
+               <scopecontent id="aspace_aa6e63e322bcf2d0bb43de757247bb1c">
+                  <head>Interview location</head>
+                  <p>Hamden, CT</p>
+               </scopecontent>
+               <phystech id="aspace_ed5159ac5d08023758924839bbdfb991">
+                  <head>Physical Characteristics and Technical Requirements</head>
+                  <p>.wav file</p>
+               </phystech>
+               <controlaccess>
+                  <persname relator="ive" source="local_beinecke">
+                     <part localtype="agent_person">B'Racz, Istvan, 1965-</part>
                   </persname>
                </controlaccess>
             </c>
