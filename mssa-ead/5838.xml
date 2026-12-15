@@ -15,7 +15,7 @@
          <titlestmt>
             <titleproper>Guide to the Charles Hill Papers </titleproper>
             <titleproper localtype="filing">Hill (Charles) Papers</titleproper>
-            <author>Compiled by Staff of Manuscripts and Archives.</author>
+            <author>Compiled by Staff of Manuscripts and Archives, revised by Gladys García (2026). </author>
          </titlestmt>
          <publicationstmt>
             <publisher>Manuscripts and Archives</publisher>
@@ -70,10 +70,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-11T03:01:31-05:00</eventdatetime>
+            <eventdatetime>2026-12-15T03:01:31-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 11, 2026 at 03:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December 15, 2026 at 03:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -93,10 +93,10 @@
             </descriptivenote>
          </langmaterial>
          <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-            <quantity>40.25</quantity>
+            <quantity>70.35</quantity>
             <unittype>Linear Feet</unittype>
          </physdescstructured>
-         <physdesc localtype="container_summary">101 boxes</physdesc>
+         <physdesc localtype="container_summary">70.35 linear feet (172 boxes), 11,641,000 bytes (11.64 megabytes), and 1,899 computer files. </physdesc>
          <unitdatestructured altrender="1764-2021" label="creation" unitdatetype="inclusive">
             <daterange>
                <fromdate standarddate="1764">1764</fromdate>
@@ -124,6 +124,10 @@
          <head>Conditions Governing Access</head>
          <p>Series I through Series VI are open for research.</p>
          <p>Series VII consists of restricted files. Correspondence and subject files related to Henry Kissinger and George Shultz are closed to researchers until five years after the date of Kissinger's and Shultz's deaths, respectively. The administrative files (containing information on the Brady-Johnson program in Grand Strategy, academic appointments, and other departmental issues) are restricted until 1 January 2051 by Yale University policy. Contact Public Services for information on requesting access to restricted university records. Hill's personal notebooks and desk diaries contain student names and grades and are restricted until 2093 as established by Yale Corporation regulations http://web.library.yale.edu/mssa/collections/research-use-of-yale-university-archives.</p>
+         <p>Series Accession 2021-M-0027: Additional materials contains restricted files. Boxes 63, 66-67: Correspondence and subject files related to Henry Kissinger are closed to researchers until 29 November 2028.  Box 68: Original computer files may not be accessed due to their fragility. Researchers must consult access copies instead of
+the originals. Contains memoranda of conversations with Henry Kissinger, United Nations Secretary General Boutros Boutros
+Ghali, and other world leaders are closed until 16 February 2041. 
+Box 69:The administrative files (containing information on the Brady-Johnson program in Grand Strategy, academic appointments, and other departmental issues) are restricted until 1 January 2051 by Yale University policy.</p>
       </accessrestrict>
       <acqinfo id="aspace_087e143f522a96d8b3736020ef3e9734">
          <head>Immediate Source of Acquisition</head>
@@ -36074,6 +36078,33 @@ Gift of Norma Thompson, 2021 and 2023.</p>
                   </did>
                </c>
             </c>
+         </c>
+         <c altrender="/repositories/12/archival_objects/4060077"
+            id="aspace_b527d32e23c3be31e6c274fe38b18e3c"
+            level="series">
+            <did>
+               <unittitle>Series Accession 2021-M-0027: Additional materials</unittitle>
+               <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                  <quantity>30.1</quantity>
+                  <unittype>Linear Feet</unittype>
+               </physdescstructured>
+               <physdesc localtype="container_summary">71 boxes</physdesc>
+               <unitdatestructured altrender="1943-2021"
+                                   certainty="approximate"
+                                   label="creation"
+                                   unitdatetype="inclusive">
+                  <daterange>
+                     <fromdate standarddate="1943">1943</fromdate>
+                     <todate standarddate="2021">2021</todate>
+                  </daterange>
+               </unitdatestructured>
+               <unitdatestructured certainty="approximate" label="creation" unitdatetype="bulk">
+                  <daterange>
+                     <fromdate standarddate="2015">2015</fromdate>
+                     <todate standarddate="2021">2021</todate>
+                  </daterange>
+               </unitdatestructured>
+            </did>
          </c>
       </dsc>
    </archdesc>
