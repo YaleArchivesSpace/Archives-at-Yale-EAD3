@@ -72,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-15T03:00:12-05:00</eventdatetime>
+            <eventdatetime>2026-12-16T03:04:03-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December 15, 2026 at 03:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 16, 2026 at 03:04</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2505,19 +2505,21 @@
                         <dao actuate="onrequest"
                              audience="external"
                              daotype="unknown"
-                             href="https://yalemssa.aviaryplatform.com/r/mk6542mm80"
+                             href="https://d9jk7wjtjpu5g.cloudfront.net/collection_resource_files/thumbnails/000/328/909/original/open-uri20261210-131665-p7buhq_1796957312.jpg?1796957313"
                              identifier="aviary_186061"
-                             linkrole="video-streaming"
+                             linktitle="[Aviary] Interview - William Kambas 2026 August 20"
+                             linkrole="image-thumbnail"
                              show="new"/>
                         <dao actuate="onrequest"
                              audience="external"
                              daotype="unknown"
-                             href="https://d9jk7wjtjpu5g.cloudfront.net/collection_resource_files/thumbnails/000/328/909/original/open-uri20261210-131665-p7buhq_1796957312.jpg?1796957313"
+                             href="https://yalemssa.aviaryplatform.com/r/mk6542mm80"
                              identifier="aviary_186061"
-                             linkrole="image-thumbnail"
-                             show="embed"/>
+                             linktitle="[Aviary] Interview - William Kambas 2026 August 20"
+                             linkrole="video-streaming"
+                             show="new"/>
                         <descriptivenote>
-                           <p>[Aviary] Kambas William2026.08.20Interview.u.mp4</p>
+                           <p>[Aviary] Interview - William Kambas 2026 August 20</p>
                         </descriptivenote>
                      </daoset>
                   </did>
