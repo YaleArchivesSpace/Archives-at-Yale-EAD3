@@ -40,6 +40,9 @@
             <controlnote>
                <p>This encoded finding aid is compliant with the Yale EAD Best Practice Guidelines, Version 1.0.</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -71,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-12T03:01:59-05:00</eventdatetime>
+            <eventdatetime>2026-12-17T03:01:52-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December 12, 2026 at 03:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 17, 2026 at 03:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -277,7 +280,12 @@
                         <quantity>1</quantity>
                         <unittype>Audiocassette</unittype>
                      </physdescstructured>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>00:42:17</quantity>
+                        <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                     </physdescstructured>
                      <unitdate label="creation" unitdatetype="inclusive">undated</unitdate>
+                     <materialspec id="aspace_fc8f6683329ddb2b5c7329265fa4806e">Audio distortion, hiss, and hum are present.</materialspec>
                      <container altrender="/repositories/12/top_containers/92127 /locations/9"
                                 containerid="39002051943893"
                                 encodinganalog="card box (5d 3h 12w)"
@@ -288,6 +296,27 @@
                      <container id="aspace_ref18_c3"
                                 localtype="item_barcode"
                                 parent="aspace_ref18_c2">39002140887606</container>
+                     <daoset altrender="/repositories/12/digital_objects/370494">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://d9jk7wjtjpu5g.cloudfront.net/public/images/audio-default.png"
+                             identifier="aviary_186902"
+                             linktitle="[Aviary] ru0098s1993-a-057b001a.u.mp3"
+                             linkrole="image-thumbnail"
+                             show="new"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://yalemssa.aviaryplatform.com/r/kp7tm74722"
+                             identifier="aviary_186902"
+                             linktitle="[Aviary] ru0098s1993-a-057b001a.u.mp3"
+                             linkrole="video-streaming"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>[Aviary] ru0098s1993-a-057b001a.u.mp3</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <accessrestrict id="aspace_bbb90556c293b73a102393ba60dbcd8d"
                                   localtype="RestrictedFragileSpecColl">

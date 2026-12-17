@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2025-03-18T03:42:24-04:00</eventdatetime>
+            <eventdatetime>2026-12-17T03:01:45-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday March 18, 2025 at 03:42</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 17, 2026 at 03:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -9808,11 +9808,12 @@ See also: <ref actuate="onrequest" show="replace" target="ref88">
                            <todate standarddate="1977">1977</todate>
                         </daterange>
                      </unitdatestructured>
-                     <container altrender="/repositories/12/top_containers/156150 /locations/9"
-                                containerid="39002042607086"
+                     <container altrender="/repositories/12/top_containers/486530"
+                                encodinganalog="Custom box [flat, 30' wide]"
                                 id="aspace_ref711_c1"
                                 label="Mixed Materials"
-                                localtype="box">51</container>
+                                localtype="box">51A</container>
+                     <container id="aspace_ref711_c2" localtype="folder" parent="aspace_ref711_c1">1-3</container>
                   </did>
                   <scopecontent id="aspace_750c0b79689c885de88b15effaa2922b">
                      <head>Scope and Contents</head>
