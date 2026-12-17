@@ -69,10 +69,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2025-12-06T23:57:38-05:00</eventdatetime>
+            <eventdatetime>2026-12-16T23:02:20-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December  6, 2025 at 23:57</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 16, 2026 at 23:02</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -1729,6 +1729,65 @@
                <did>
                   <unittitle>POETRY</unittitle>
                </did>
+               <c altrender="/repositories/11/archival_objects/3444316"
+                  id="aspace_89803b9ff0fb7a9f122b1b6dbadc39f6"
+                  level="file">
+                  <did>
+                     <unittitle>
+                        <title>
+                           <part>The Lunar Baedeker</part>
+                        </title>
+                     </unittitle>
+                     <unitdatestructured altrender="1923" label="creation" unitdatetype="inclusive">
+                        <datesingle standarddate="1923">1923</datesingle>
+                     </unitdatestructured>
+                     <container altrender="/repositories/11/top_containers/79530 /locations/9"
+                                containerid="39002091430067"
+                                id="aspace_89803b9ff0fb7a9f122b1b6dbadc39f6_c1"
+                                label="Mixed Materials"
+                                localtype="box">5</container>
+                     <container id="aspace_89803b9ff0fb7a9f122b1b6dbadc39f6_c2"
+                                localtype="folder"
+                                parent="aspace_89803b9ff0fb7a9f122b1b6dbadc39f6_c1">149A</container>
+                     <daoset altrender="/repositories/11/digital_objects/211477">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/32459104"
+                             identifier="oid:32459104"
+                             linktitle="58 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/32459105/full/!150,150/0/default.jpg"
+                             identifier="oid:32459104"
+                             linktitle="[Front wrapper recto]"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/32459104"
+                             identifier="oid:32459104"
+                             linktitle="[Front wrapper recto]"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>The Lunar Baedeker</p>
+                        </descriptivenote>
+                     </daoset>
+                  </did>
+                  <acqinfo id="aspace_b0c1f30b913443fc506c85a10858a095">
+                     <head>Immediate Source of Acquisition</head>
+                     <p>Gift of Jonathan Bayer, 2009.</p>
+                  </acqinfo>
+                  <scopecontent id="aspace_18ef6780c1eef73ca7151f20cf738e8f">
+                     <head>Scope and Contents</head>
+                     <p>Printed version with manuscript corrections.</p>
+                  </scopecontent>
+               </c>
                <c altrender="/repositories/11/archival_objects/674933"
                   id="ref49"
                   level="subseries">
@@ -4392,65 +4451,6 @@
                         </daoset>
                      </did>
                   </c>
-               </c>
-               <c altrender="/repositories/11/archival_objects/3444316"
-                  id="aspace_89803b9ff0fb7a9f122b1b6dbadc39f6"
-                  level="file">
-                  <did>
-                     <unittitle>
-                        <title>
-                           <part>The Last Lunar Baedeker</part>
-                        </title>
-                     </unittitle>
-                     <unitdatestructured altrender="1923" label="creation" unitdatetype="inclusive">
-                        <datesingle standarddate="1923">1923</datesingle>
-                     </unitdatestructured>
-                     <container altrender="/repositories/11/top_containers/79530 /locations/9"
-                                containerid="39002091430067"
-                                id="aspace_89803b9ff0fb7a9f122b1b6dbadc39f6_c1"
-                                label="Mixed Materials"
-                                localtype="box">5</container>
-                     <container id="aspace_89803b9ff0fb7a9f122b1b6dbadc39f6_c2"
-                                localtype="folder"
-                                parent="aspace_89803b9ff0fb7a9f122b1b6dbadc39f6_c1">149A</container>
-                     <daoset altrender="/repositories/11/digital_objects/211477">
-                        <dao actuate="onrequest"
-                             audience="external"
-                             daotype="unknown"
-                             href="https://collections.library.yale.edu/manifests/32459104"
-                             identifier="oid:32459104"
-                             linktitle="58 images"
-                             linkrole="text-json"
-                             show="embed"/>
-                        <dao actuate="onrequest"
-                             audience="external"
-                             daotype="unknown"
-                             href="https://collections.library.yale.edu/iiif/2/32459105/full/!150,150/0/default.jpg"
-                             identifier="oid:32459104"
-                             linktitle="[Front wrapper recto]"
-                             linkrole="image-thumbnail"
-                             show="embed"/>
-                        <dao actuate="onrequest"
-                             audience="external"
-                             daotype="unknown"
-                             href="https://collections.library.yale.edu/catalog/32459104"
-                             identifier="oid:32459104"
-                             linktitle="[Front wrapper recto]"
-                             linkrole="text-html"
-                             show="new"/>
-                        <descriptivenote>
-                           <p>The Last Lunar Baedeker</p>
-                        </descriptivenote>
-                     </daoset>
-                  </did>
-                  <acqinfo id="aspace_b0c1f30b913443fc506c85a10858a095">
-                     <head>Immediate Source of Acquisition</head>
-                     <p>Gift of Jonathan Bayer, 2009.</p>
-                  </acqinfo>
-                  <scopecontent id="aspace_18ef6780c1eef73ca7151f20cf738e8f">
-                     <head>Scope and Contents</head>
-                     <p>Printed version with manuscript corrections.</p>
-                  </scopecontent>
                </c>
                <c altrender="/repositories/11/archival_objects/674993"
                   id="ref111"

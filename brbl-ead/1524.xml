@@ -75,10 +75,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-11T23:01:15-05:00</eventdatetime>
+            <eventdatetime>2026-12-16T23:01:22-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 11, 2026 at 23:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 16, 2026 at 23:01</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -23622,7 +23622,12 @@
                            <quantity>1</quantity>
                            <unittype>Audiocassette</unittype>
                         </physdescstructured>
+                        <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                           <quantity>01:03:13</quantity>
+                           <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                        </physdescstructured>
                         <unitdate label="creation" unitdatetype="inclusive">undated</unitdate>
+                        <materialspec id="aspace_f3b72c333a5ba05021bde557f3eecf05">Static and distortion are present. Audio, at times, sounds hollow or unclear. Dropouts in the audio are present. An echo can be heard at times.</materialspec>
                         <container altrender="/repositories/11/top_containers/343569 /locations/9"
                                    containerid="39002104957122"
                                    encodinganalog="Paige 15"

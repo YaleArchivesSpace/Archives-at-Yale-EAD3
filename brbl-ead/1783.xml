@@ -45,7 +45,7 @@
                <p>Boxes: 170 (Oversize), 173 (Oversize), 175 (Oversize), 178 (Roll)</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="39">39</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="701">701</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="40">40</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="798">798</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -78,10 +78,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-07T23:00:56-05:00</eventdatetime>
+            <eventdatetime>2026-12-16T23:05:15-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday December  7, 2026 at 23:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 16, 2026 at 23:05</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -1930,6 +1930,35 @@ The papers include research files, drafts, and other material related to Shelley
                                       id="aspace_ref119_c1"
                                       label="Mixed Materials"
                                       localtype="box">39</container>
+                           <daoset altrender="/repositories/11/digital_objects/370597">
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/manifests/34023422"
+                                   identifier="oid:34023422"
+                                   linktitle="97 images"
+                                   linkrole="text-json"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/iiif/2/34023423/full/!150,150/0/default.jpg"
+                                   identifier="oid:34023422"
+                                   linktitle="97 images"
+                                   linkrole="image-thumbnail"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/catalog/34023422"
+                                   identifier="oid:34023422"
+                                   linktitle="97 images"
+                                   linkrole="text-html"
+                                   show="new"/>
+                              <descriptivenote>
+                                 <p>Korean Farmer's Dance, Seoul: No. 1 - No. 2</p>
+                              </descriptivenote>
+                           </daoset>
                         </did>
                      </c>
                   </c>

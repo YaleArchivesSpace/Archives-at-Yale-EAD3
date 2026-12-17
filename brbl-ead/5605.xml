@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-05T00:01:43-05:00</eventdatetime>
+            <eventdatetime>2026-12-16T23:00:24-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December  5, 2026 at 00:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 16, 2026 at 23:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -75607,9 +75607,14 @@ Miller.</p>
                      <quantity>1</quantity>
                      <unittype>Audiocassette</unittype>
                   </physdescstructured>
+                  <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                     <quantity>00:50:14</quantity>
+                     <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                  </physdescstructured>
                   <unitdatestructured altrender="1989 December 3" label="other" unitdatetype="inclusive">
                      <datesingle standarddate="1989-12-03">1989 December 3</datesingle>
                   </unitdatestructured>
+                  <materialspec id="aspace_c73acc67560176a24844ffb1171fcd86">Dropouts and distortion are present. Static can be heard. Audio, at times, sounds hollow or unclear. Muffled from 00:13:26-00:40:02. Gradual volume decrease for the first 13 minutes. There is a hum. There is a buzz. An echo, at times, can be heard.</materialspec>
                   <container altrender="/repositories/11/top_containers/252225 /locations/9"
                              containerid="39002104912630"
                              encodinganalog="card box (5d 3h 12w)"
@@ -75709,9 +75714,14 @@ Miller.</p>
                      <quantity>1</quantity>
                      <unittype>Audiocassette</unittype>
                   </physdescstructured>
+                  <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                     <quantity>00:30:32</quantity>
+                     <unittype>Duration (HH:MM:SS.mmm)</unittype>
+                  </physdescstructured>
                   <unitdatestructured altrender="1988 October 28" label="other" unitdatetype="inclusive">
                      <datesingle standarddate="1988-10-28">1988 October 28</datesingle>
                   </unitdatestructured>
+                  <materialspec id="aspace_c985671d5de66f511ee93ae52d7b6192">Distortion is present. Dropouts in the audio and static. Audio, at times, sounds hollow or unclear. Volume gradually descreases from 00:11:59-00:22:20. Interference is present. Muffled sound from 00:11:59 until the end.</materialspec>
                   <container altrender="/repositories/11/top_containers/252225 /locations/9"
                              containerid="39002104912630"
                              encodinganalog="card box (5d 3h 12w)"
