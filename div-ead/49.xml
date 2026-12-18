@@ -75,10 +75,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-10T18:01:42-05:00</eventdatetime>
+            <eventdatetime>2026-12-18T18:00:44-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 10, 2026 at 18:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 18, 2026 at 18:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -36376,7 +36376,7 @@ See
                                    localtype="box">106</container>
                         <container id="aspace_ref1688_c2"
                                    localtype="folder"
-                                   parent="aspace_ref1688_c1">2378</container>
+                                   parent="aspace_ref1688_c1">2378a</container>
                      </did>
                   </c>
                   <c altrender="/repositories/4/archival_objects/14791"
@@ -36394,7 +36394,7 @@ See
                                    localtype="box">106</container>
                         <container id="aspace_ref1689_c2"
                                    localtype="folder"
-                                   parent="aspace_ref1689_c1">2378</container>
+                                   parent="aspace_ref1689_c1">2378a</container>
                         <dao actuate="onrequest"
                              altrender="/repositories/4/digital_objects/139057"
                              daotype="unknown"
@@ -36451,7 +36451,7 @@ See
                                    localtype="box">106</container>
                         <container id="aspace_ref1690_c2"
                                    localtype="folder"
-                                   parent="aspace_ref1690_c1">2378</container>
+                                   parent="aspace_ref1690_c1">2378a</container>
                      </did>
                   </c>
                   <c altrender="/repositories/4/archival_objects/14793"
@@ -36469,7 +36469,7 @@ See
                                    localtype="box">106</container>
                         <container id="aspace_ref1691_c2"
                                    localtype="folder"
-                                   parent="aspace_ref1691_c1">2378</container>
+                                   parent="aspace_ref1691_c1">2378a</container>
                      </did>
                   </c>
                   <c altrender="/repositories/4/archival_objects/14794"
@@ -73837,6 +73837,48 @@ Ts'en Su-hsing</p>
                                    parent="aspace_ref3407_c1">4433</container>
                      </did>
                   </c>
+                  <c altrender="/repositories/4/archival_objects/16513"
+                     id="ref3411"
+                     level="file">
+                     <did>
+                        <unittitle>Anderson, Frank</unittitle>
+                        <unitdatestructured altrender="1922-1931" label="creation" unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1922">1922</fromdate>
+                              <todate standarddate="1931">1931</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/4/top_containers/3012 /locations/9"
+                                   containerid="39002054454302"
+                                   id="aspace_ref3411_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">282</container>
+                        <container id="aspace_ref3411_c2"
+                                   localtype="folder"
+                                   parent="aspace_ref3411_c1">4435-4437A</container>
+                     </did>
+                  </c>
+                  <c altrender="/repositories/4/archival_objects/16514"
+                     id="ref3412"
+                     level="file">
+                     <did>
+                        <unittitle>Anderson, Frank</unittitle>
+                        <unitdatestructured altrender="1932-1941" label="creation" unitdatetype="inclusive">
+                           <daterange>
+                              <fromdate standarddate="1932">1932</fromdate>
+                              <todate standarddate="1941">1941</todate>
+                           </daterange>
+                        </unitdatestructured>
+                        <container altrender="/repositories/4/top_containers/3013 /locations/9"
+                                   containerid="39002038308111"
+                                   id="aspace_ref3412_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">283</container>
+                        <container id="aspace_ref3412_c2"
+                                   localtype="folder"
+                                   parent="aspace_ref3412_c1">4438-4443</container>
+                     </did>
+                  </c>
                   <c altrender="/repositories/4/archival_objects/16510"
                      id="ref3408"
                      level="file">
@@ -73898,48 +73940,6 @@ Ts'en Su-hsing</p>
                         <container id="aspace_ref3410_c2"
                                    localtype="folder"
                                    parent="aspace_ref3410_c1">4434</container>
-                     </did>
-                  </c>
-                  <c altrender="/repositories/4/archival_objects/16513"
-                     id="ref3411"
-                     level="file">
-                     <did>
-                        <unittitle>Anderson, Frank</unittitle>
-                        <unitdatestructured altrender="1922-1931" label="creation" unitdatetype="inclusive">
-                           <daterange>
-                              <fromdate standarddate="1922">1922</fromdate>
-                              <todate standarddate="1931">1931</todate>
-                           </daterange>
-                        </unitdatestructured>
-                        <container altrender="/repositories/4/top_containers/3012 /locations/9"
-                                   containerid="39002054454302"
-                                   id="aspace_ref3411_c1"
-                                   label="Mixed Materials"
-                                   localtype="box">282</container>
-                        <container id="aspace_ref3411_c2"
-                                   localtype="folder"
-                                   parent="aspace_ref3411_c1">4435-4437A</container>
-                     </did>
-                  </c>
-                  <c altrender="/repositories/4/archival_objects/16514"
-                     id="ref3412"
-                     level="file">
-                     <did>
-                        <unittitle>Anderson, Frank</unittitle>
-                        <unitdatestructured altrender="1932-1941" label="creation" unitdatetype="inclusive">
-                           <daterange>
-                              <fromdate standarddate="1932">1932</fromdate>
-                              <todate standarddate="1941">1941</todate>
-                           </daterange>
-                        </unitdatestructured>
-                        <container altrender="/repositories/4/top_containers/3013 /locations/9"
-                                   containerid="39002038308111"
-                                   id="aspace_ref3412_c1"
-                                   label="Mixed Materials"
-                                   localtype="box">283</container>
-                        <container id="aspace_ref3412_c2"
-                                   localtype="folder"
-                                   parent="aspace_ref3412_c1">4438-4443</container>
                      </did>
                   </c>
                   <c altrender="/repositories/4/archival_objects/16515"
@@ -77527,6 +77527,14 @@ Ts'en Su-hsing</p>
                         <unittitle>Blueprints, architectural drawings (For additional blueprints and architectural drawings, <title localtype="simple" render="italic">
                               <part>see</part>
                            </title>: Oversize material)</unittitle>
+                        <container altrender="/repositories/4/top_containers/3035 /locations/9"
+                                   containerid="39002038308335"
+                                   id="aspace_ref3591_c1"
+                                   label="Mixed Materials"
+                                   localtype="box">305</container>
+                        <container id="aspace_ref3591_c2"
+                                   localtype="folder"
+                                   parent="aspace_ref3591_c1">4724</container>
                      </did>
                   </c>
                   <c altrender="/repositories/4/archival_objects/16694"
@@ -87202,7 +87210,7 @@ Ts'en Su-hsing</p>
                                    localtype="box">344</container>
                         <container id="aspace_ref4066_c2"
                                    localtype="folder"
-                                   parent="aspace_ref4066_c1">5266-5273</container>
+                                   parent="aspace_ref4066_c1">5266-5273a</container>
                      </did>
                   </c>
                   <c altrender="/repositories/4/archival_objects/17169"
