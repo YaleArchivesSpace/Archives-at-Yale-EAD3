@@ -126,6 +126,7 @@ EAD | EAD ID | Identifier | Title | Other versions
  [med.pam.0030.xml](13991.xml) | med.pam.0030 | Pam Coll 30 | History of medicine and science organizations and institutions collection | 
  [med.pam.0032.xml](13993.xml) | med.pam.0032 | Pam Coll 32 | Gertrude Van Wagenen reprints | 
  [med.ms.0126.xml](13994.xml) | med.ms.0126 | Ms Coll 126 | United States enters World War II newspapers collection | 
+ [med.obj.0001.xml](14009.xml) | med.obj.0001 | Obj Coll 1 | Keggi-Rubin hip implant collection | 
  [med.ms.0127.xml](14017.xml) | med.ms.0127 | Ms Coll 127 | C. N. H. (Cyril Norman Hugh) Long photographs | 
  [med.ms.109.xml](14066.xml) | med.ms.109 | Ms Coll 109 | Thomas Joseph Pettigrew letters | 
 
