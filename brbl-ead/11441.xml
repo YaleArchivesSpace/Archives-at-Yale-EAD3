@@ -41,7 +41,7 @@
                <p>Box: 43 (Oversize)</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="458">458</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="388">388</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="459">459</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="388">388</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-16T23:02:27-05:00</eventdatetime>
+            <eventdatetime>2026-12-17T23:01:22-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 16, 2026 at 23:02</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 17, 2026 at 23:01</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -35005,6 +35005,27 @@ Distortion is present. High background noise.</materialspec>
                      <container id="aspace_8b20c8515deab1f06b8c77751595a63f_c2"
                                 localtype="item_barcode"
                                 parent="aspace_8b20c8515deab1f06b8c77751595a63f_c1">39002140968778</container>
+                     <daoset altrender="/repositories/11/digital_objects/370642">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://d9jk7wjtjpu5g.cloudfront.net/public/images/audio-default.png"
+                             identifier="aviary_186913"
+                             linktitle="[Aviary] Michael Lombardo June 26"
+                             linkrole="image-thumbnail"
+                             show="new"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://beineckelibrary.aviaryplatform.com/r/d21rf5nr1x"
+                             identifier="aviary_186913"
+                             linktitle="[Aviary] Michael Lombardo June 26"
+                             linkrole="video-streaming"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>[Aviary] Michael Lombardo June 26</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <accessrestrict id="aspace_db20afe67099a51d316d3aa8e5f3106c"
                                   localtype="RestrictedFragileSpecColl">

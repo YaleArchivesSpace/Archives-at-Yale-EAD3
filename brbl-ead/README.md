@@ -1991,4 +1991,5 @@ EAD | EAD ID | Identifier | Title | Other versions
  [beinecke.aos.xml](14117.xml) | beinecke.aos | GEN MSS 2169 | American Oriental Society archive | 
  [beinecke.koheri.xml](14125.xml) | beinecke.koheri | GEN MSS 2167 | Hesung Chun Koh family papers and East Rock Institute records | 
  [beinecke.kibbutz.xml](14127.xml) | beinecke.kibbutz | GEN MSS 2171 | Kibbutz and Ephemeral Haggadot from Israel and the Yishuv Collection | 
+ [beinecke.hoffmancole.xml](14143.xml) | beinecke.hoffmancole | YCAL MSS 1561 | Adina Hoffman and Peter Cole papers | 
 

@@ -42,7 +42,7 @@
                <p>Boxes: 1-2, 3 (Art), BSD, folder 7</p>
             </controlnote>
             <controlnote localtype="offsite">
-               <p>Boxes: ART, ART</p>
+               <p>Boxes: ART, ART folder 9</p>
             </controlnote>
             <controlnote localtype="digital">
                <p>This collection contains <num localtype="objects" altrender="21">21</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="104">104</num> digital files.</p>
@@ -78,10 +78,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2025-12-06T23:36:58-05:00</eventdatetime>
+            <eventdatetime>2026-12-17T23:02:02-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December  6, 2025 at 23:36</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 17, 2026 at 23:02</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -763,10 +763,11 @@
                      <physdesc id="aspace_ecf6b6a856448d86cd2b2be9b0a5e1ca">Stud sections measure 21 x 8 x 11 cm., and 22.5 x 9 x 11 cm.</physdesc>
                      <container altrender="/repositories/11/top_containers/68669 /locations/9"
                                 containerid="39002098974604"
+                                encodinganalog="flat box (14d 4h 14w)"
                                 id="aspace_ref37_c1"
                                 label="Mixed Materials"
-                                localtype="box">ART</container>
-                     <container id="aspace_ref37_c2" localtype="folder" parent="aspace_ref37_c1">9</container>
+                                localtype="box">ART folder 9</container>
+                     <container id="aspace_ref37_c2" localtype="folder" parent="aspace_ref37_c1">ART folder 9</container>
                      <daoset altrender="/repositories/11/digital_objects/206659">
                         <dao actuate="onrequest"
                              audience="external"
