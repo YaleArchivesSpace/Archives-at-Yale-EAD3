@@ -73,10 +73,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-16T20:00:20-05:00</eventdatetime>
+            <eventdatetime>2026-12-17T20:00:58-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 16, 2026 at 20:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 17, 2026 at 20:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -40657,6 +40657,59 @@
                      <part localtype="agent_person">Lake, Oliver, 1942-</part>
                   </persname>
                </controlaccess>
+            </c>
+         </c>
+         <c altrender="/repositories/7/archival_objects/4070565"
+            id="aspace_0c2a72c83c5dfbc3d0ce84d98c4a9d4a"
+            level="series">
+            <did>
+               <unittitle>Landry, Richard "Dickie" </unittitle>
+            </did>
+            <c altrender="/repositories/7/archival_objects/4070566"
+               id="aspace_8b912b7a98361c0cdcf46ea7bdb2803c"
+               level="item">
+               <did>
+                  <unittitle>Landry, Richard "Dickie"</unittitle>
+                  <unitid>OHV 622 a</unitid>
+                  <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                     <quantity>1</quantity>
+                     <unittype>computer file</unittype>
+                  </physdescstructured>
+                  <physdesc localtype="container_summary">128 megabytes</physdesc>
+                  <unitdatestructured altrender="2026 October 30"
+                                      label="creation"
+                                      unitdatetype="inclusive">
+                     <datesingle standarddate="2026-10-30">2026 October 30</datesingle>
+                  </unitdatestructured>
+                  <physdesc id="aspace_16a3d05a1b3072e64f1ac5946aead783">Approximate running time: 56 mins</physdesc>
+                  <daoset altrender="/repositories/7/digital_objects/370403">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://yalemusiclib.aviaryplatform.com/r/8p5v69bf99"
+                          identifier="aviary_186801"
+                          linkrole="video-streaming"
+                          show="new"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://d9jk7wjtjpu5g.cloudfront.net/collection_resource_files/thumbnails/000/329/215/original/open-uri20261217-379202-vb6ycs?1797541142"
+                          identifier="aviary_186801"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <descriptivenote>
+                        <p>[Aviary] OHV 622 a.u.mp3</p>
+                     </descriptivenote>
+                  </daoset>
+               </did>
+               <scopecontent id="aspace_2fd21bc189845ebe9bc849f7a71a26a3">
+                  <head>Scope and Contents</head>
+                  <p>Interview conducted via videochat.</p>
+               </scopecontent>
+               <phystech id="aspace_82f407c2a69caf5fb4524a3028083fbb">
+                  <head>Physical Characteristics and Technical Requirements</head>
+                  <p>.mp3 file</p>
+               </phystech>
             </c>
          </c>
          <c altrender="/repositories/7/archival_objects/3183808"
