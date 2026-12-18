@@ -68,10 +68,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-06T20:00:12-05:00</eventdatetime>
+            <eventdatetime>2026-12-17T20:00:58-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday November  6, 2026 at 20:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 17, 2026 at 20:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -59586,6 +59586,10 @@
                   level="item">
                   <did>
                      <unittitle>Musique du film Rhumatologie</unittitle>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Audiotape Reel</unittype>
+                     </physdescstructured>
                      <unitdatestructured altrender="1958" label="creation" unitdatetype="inclusive">
                         <datesingle standarddate="1958">1958</datesingle>
                      </unitdatestructured>
@@ -59604,11 +59608,19 @@
                      <container id="aspace_b7c9277c4b4235028d347f144fd1e681_c2"
                                 localtype="folder"
                                 parent="aspace_b7c9277c4b4235028d347f144fd1e681_c1">2</container>
+                     <container id="aspace_b7c9277c4b4235028d347f144fd1e681_c3"
+                                localtype="item_barcode"
+                                parent="aspace_b7c9277c4b4235028d347f144fd1e681_c2">39002132460693</container>
                   </did>
                   <scopecontent id="aspace_6d3ef70ac1264b415d0744de23d323aa">
                      <head>Scope and Contents</head>
                      <p>Danse et affections rhumatismals, episode flute seule</p>
                   </scopecontent>
+                  <accessrestrict id="aspace_4cb1599d848310cb214b08b9da1fb48b"
+                                  localtype="RestrictedFragileSpecColl">
+                     <head>Conditions Governing Access</head>
+                     <p>Restricted fragile audiovisual recording. Reference copy may be available. Please consult Access Services for more information.</p>
+                  </accessrestrict>
                </c>
                <c altrender="/repositories/6/archival_objects/2154458"
                   id="aspace_ec4d0fa4c97ebf54b54e4a470c810194"
@@ -59778,6 +59790,10 @@
                   level="item">
                   <did>
                      <unittitle>Voix Premieres</unittitle>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Audiotape Reel</unittype>
+                     </physdescstructured>
                      <unitdate label="creation" unitdatetype="inclusive">no date</unitdate>
                      <physdesc id="aspace_de10cae4f112b86a8b7db6181f360cdc">5" reel-to-reel tape</physdesc>
                      <container altrender="/repositories/6/top_containers/232220 /locations/9"
@@ -59788,6 +59804,9 @@
                      <container id="aspace_b66ceec9a479ea445162734d8539490d_c2"
                                 localtype="folder"
                                 parent="aspace_b66ceec9a479ea445162734d8539490d_c1">9</container>
+                     <container id="aspace_b66ceec9a479ea445162734d8539490d_c3"
+                                localtype="item_barcode"
+                                parent="aspace_b66ceec9a479ea445162734d8539490d_c2">39002132460685</container>
                   </did>
                </c>
                <c altrender="/repositories/6/archival_objects/2154466"
@@ -59795,6 +59814,10 @@
                   level="item">
                   <did>
                      <unittitle>Voix Premieres</unittitle>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Audiotape Reel</unittype>
+                     </physdescstructured>
                      <unitdate label="creation" unitdatetype="inclusive">no date</unitdate>
                      <physdesc id="aspace_50960868491b598c4f84649733e80b41">7" reel-to-reel tape</physdesc>
                      <container altrender="/repositories/6/top_containers/232218 /locations/9"
@@ -59805,7 +59828,15 @@
                      <container id="aspace_3c7296492dd909977c136901d2d2cf33_c2"
                                 localtype="folder"
                                 parent="aspace_3c7296492dd909977c136901d2d2cf33_c1">26</container>
+                     <container id="aspace_3c7296492dd909977c136901d2d2cf33_c3"
+                                localtype="item_barcode"
+                                parent="aspace_3c7296492dd909977c136901d2d2cf33_c2">39002132460677</container>
                   </did>
+                  <accessrestrict id="aspace_230b511c40ff99fcc43ba674d90c2e47"
+                                  localtype="RestrictedFragileSpecColl">
+                     <head>Conditions Governing Access</head>
+                     <p>Restricted fragile audio material. Please consult Access Services staff for more information regarding access and use.</p>
+                  </accessrestrict>
                </c>
                <c altrender="/repositories/6/archival_objects/2154467"
                   id="aspace_af5724dd519f186c13d97615d7a956e6"
@@ -59916,6 +59947,11 @@
                   level="item">
                   <did>
                      <unittitle>Musique pour film enfant</unittitle>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>1</quantity>
+                        <unittype>Audiotape Reel</unittype>
+                        <physfacet>5" reel-to-reel tape</physfacet>
+                     </physdescstructured>
                      <unitdatestructured altrender="1963" label="creation" unitdatetype="inclusive">
                         <daterange>
                            <fromdate standarddate="1963">1963</fromdate>
@@ -59931,11 +59967,19 @@
                      <container id="aspace_a846a287ec5cad0b8bdbc37fbe8d9ea0_c2"
                                 localtype="folder"
                                 parent="aspace_a846a287ec5cad0b8bdbc37fbe8d9ea0_c1">8</container>
+                     <container id="aspace_a846a287ec5cad0b8bdbc37fbe8d9ea0_c3"
+                                localtype="item_barcode"
+                                parent="aspace_a846a287ec5cad0b8bdbc37fbe8d9ea0_c2">39002132460669</container>
                   </did>
                   <scopecontent id="aspace_5e60624c41b2b8011796cd8db99c8d0b">
                      <head>Scope and Contents</head>
                      <p>Il Signore di Campangna</p>
                   </scopecontent>
+                  <accessrestrict id="aspace_91b47c9cf81ead126a513c8e331b76e2"
+                                  localtype="RestrictedFragileSpecColl">
+                     <head>Conditions Governing Access</head>
+                     <p>Restricted fragile audio material. Please consult Access Services staff for information regarding access and use.</p>
+                  </accessrestrict>
                </c>
                <c altrender="/repositories/6/archival_objects/2154472"
                   id="aspace_3ee317bc0d4c42ec99b6eb24498ae4ce"
