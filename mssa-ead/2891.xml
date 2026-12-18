@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-10T03:00:23-05:00</eventdatetime>
+            <eventdatetime>2026-12-18T03:00:41-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 10, 2026 at 03:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 18, 2026 at 03:00</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -41528,6 +41528,9 @@ Debris in film gate. Black and white reversal.</materialspec>
                            <quantity>1</quantity>
                            <unittype>Videocassette (VHS)</unittype>
                         </physdescstructured>
+                        <unitdatestructured label="creation" unitdatetype="inclusive">
+                           <datesingle standarddate="1974">1974</datesingle>
+                        </unitdatestructured>
                         <container altrender="/repositories/12/top_containers/125365 /locations/3649"
                                    containerid="39002057058290"
                                    encodinganalog="video VHS"
@@ -41535,6 +41538,11 @@ Debris in film gate. Black and white reversal.</materialspec>
                                    label="Mixed Materials"
                                    localtype="box">123U</container>
                      </did>
+                     <accessrestrict id="aspace_d235ba89e4b1c89c297bd71a20bc8252"
+                                     localtype="RestrictedFragileSpecColl">
+                        <head>Conditions Governing Access</head>
+                        <p>Audiovisual material: Restricted fragile. Reference copies may be requested. Consult Access Services for further information.</p>
+                     </accessrestrict>
                   </c>
                </c>
             </c>

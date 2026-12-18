@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-10T03:00:48-05:00</eventdatetime>
+            <eventdatetime>2026-12-18T03:01:03-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 10, 2026 at 03:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 18, 2026 at 03:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -68343,7 +68343,15 @@ See also: <ref actuate="onrequest" show="replace" target="ref79">Series I, box 6
                                 label="Mixed Materials"
                                 localtype="reel">318</container>
                      <container id="aspace_ref3418_c2" localtype="reel" parent="aspace_ref3418_c1">7</container>
+                     <container id="aspace_ref3418_c3"
+                                localtype="item_barcode"
+                                parent="aspace_ref3418_c2">39002140887622</container>
                   </did>
+                  <accessrestrict id="aspace_373c8b34db994748a6da3590d354718f"
+                                  localtype="RestrictedFragileSpecColl">
+                     <head>Conditions Governing Access</head>
+                     <p>Audiovisual material: Restricted fragile. Reference copies may be requested. Consult Access Services for further information.</p>
+                  </accessrestrict>
                </c>
                <c altrender="/repositories/12/archival_objects/1466046"
                   id="ref3419"
