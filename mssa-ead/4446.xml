@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-17T03:01:45-05:00</eventdatetime>
+            <eventdatetime>2026-12-19T03:01:47-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 17, 2026 at 03:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December 19, 2026 at 03:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -9800,6 +9800,10 @@ See also: <ref actuate="onrequest" show="replace" target="ref88">
                   level="file">
                   <did>
                      <unittitle>Latin America, South America, Vietnam, Palestine and Poland</unittitle>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>3</quantity>
+                        <unittype>Folders</unittype>
+                     </physdescstructured>
                      <unitdatestructured altrender="1965-1977, undated"
                                          label="creation"
                                          unitdatetype="inclusive">
@@ -9809,6 +9813,7 @@ See also: <ref actuate="onrequest" show="replace" target="ref88">
                         </daterange>
                      </unitdatestructured>
                      <container altrender="/repositories/12/top_containers/486530"
+                                containerid="39002102304418"
                                 encodinganalog="Custom box [flat, 30' wide]"
                                 id="aspace_ref711_c1"
                                 label="Mixed Materials"
