@@ -72,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-06-26T18:01:13-04:00</eventdatetime>
+            <eventdatetime>2026-12-21T18:00:44-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday June 26, 2026 at 18:01</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Monday December 21, 2026 at 18:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -1007,12 +1007,12 @@
                   level="file">
                   <did>
                      <unittitle>Letters</unittitle>
-                     <unitdatestructured altrender="1934 May-1936 Dec"
+                     <unitdatestructured altrender="1934 May-August"
                                          label="creation"
                                          unitdatetype="inclusive">
                         <daterange>
                            <fromdate standarddate="1934-05">1934 May</fromdate>
-                           <todate standarddate="1936-12">1936 December</todate>
+                           <todate standarddate="1934-08">1934 August</todate>
                         </daterange>
                      </unitdatestructured>
                      <container altrender="/repositories/4/top_containers/5190 /locations/9"
@@ -1020,7 +1020,329 @@
                                 id="aspace_ref52_c1"
                                 label="Mixed Materials"
                                 localtype="box">5</container>
-                     <container id="aspace_ref52_c2" localtype="folder" parent="aspace_ref52_c1">50-57</container>
+                     <container id="aspace_ref52_c2" localtype="folder" parent="aspace_ref52_c1">50</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079913"
+                  id="aspace_0d7ed06511a1cb301dbff8f8ff725502"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1934 September-December"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1934-09">1934 September</fromdate>
+                           <todate standarddate="1934-12">1934 December</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5190 /locations/9"
+                                containerid="39002035360834"
+                                id="aspace_0d7ed06511a1cb301dbff8f8ff725502_c1"
+                                label="Mixed Materials"
+                                localtype="box">5</container>
+                     <container id="aspace_0d7ed06511a1cb301dbff8f8ff725502_c2"
+                                localtype="folder"
+                                parent="aspace_0d7ed06511a1cb301dbff8f8ff725502_c1">51</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079914"
+                  id="aspace_39fa964d0bd936cf7d32ff3f7a538c6d"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1935 January-April"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1935-01">1935 January</fromdate>
+                           <todate standarddate="1935-04">1935 April</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5190 /locations/9"
+                                containerid="39002035360834"
+                                id="aspace_39fa964d0bd936cf7d32ff3f7a538c6d_c1"
+                                label="Mixed Materials"
+                                localtype="box">5</container>
+                     <container id="aspace_39fa964d0bd936cf7d32ff3f7a538c6d_c2"
+                                localtype="folder"
+                                parent="aspace_39fa964d0bd936cf7d32ff3f7a538c6d_c1">52</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079915"
+                  id="aspace_3177c4206180de82e3b84e15ed9b42bb"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1935 May-August"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1935-05">1935 May</fromdate>
+                           <todate standarddate="1935-08">1935 August</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5190 /locations/9"
+                                containerid="39002035360834"
+                                id="aspace_3177c4206180de82e3b84e15ed9b42bb_c1"
+                                label="Mixed Materials"
+                                localtype="box">5</container>
+                     <container id="aspace_3177c4206180de82e3b84e15ed9b42bb_c2"
+                                localtype="folder"
+                                parent="aspace_3177c4206180de82e3b84e15ed9b42bb_c1">53</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079916"
+                  id="aspace_6aa7f50f0dfd8c9cc9cf69c75e3e69b3"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1935 September-December"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1935-09">1935 September</fromdate>
+                           <todate standarddate="1935-12">1935 December</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5190 /locations/9"
+                                containerid="39002035360834"
+                                id="aspace_6aa7f50f0dfd8c9cc9cf69c75e3e69b3_c1"
+                                label="Mixed Materials"
+                                localtype="box">5</container>
+                     <container id="aspace_6aa7f50f0dfd8c9cc9cf69c75e3e69b3_c2"
+                                localtype="folder"
+                                parent="aspace_6aa7f50f0dfd8c9cc9cf69c75e3e69b3_c1">54</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079917"
+                  id="aspace_ff52273ac033824058beaf04bf5b6677"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1936 January-April"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1936-01">1936 January</fromdate>
+                           <todate standarddate="1936-04">1936 April</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5190 /locations/9"
+                                containerid="39002035360834"
+                                id="aspace_ff52273ac033824058beaf04bf5b6677_c1"
+                                label="Mixed Materials"
+                                localtype="box">5</container>
+                     <container id="aspace_ff52273ac033824058beaf04bf5b6677_c2"
+                                localtype="folder"
+                                parent="aspace_ff52273ac033824058beaf04bf5b6677_c1">55</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079918"
+                  id="aspace_6a59d2e1e253565278ef355d6fd9d8af"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1936 May-August"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1936-05">1936 May</fromdate>
+                           <todate standarddate="1936-08">1936 August</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5190 /locations/9"
+                                containerid="39002035360834"
+                                id="aspace_6a59d2e1e253565278ef355d6fd9d8af_c1"
+                                label="Mixed Materials"
+                                localtype="box">5</container>
+                     <container id="aspace_6a59d2e1e253565278ef355d6fd9d8af_c2"
+                                localtype="folder"
+                                parent="aspace_6a59d2e1e253565278ef355d6fd9d8af_c1">56</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079919"
+                  id="aspace_15b80e81c333d06708c7cc5763c6ed4f"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1936 September-December"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1936-09">1936 September</fromdate>
+                           <todate standarddate="1936-12">1936 December</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5190 /locations/9"
+                                containerid="39002035360834"
+                                id="aspace_15b80e81c333d06708c7cc5763c6ed4f_c1"
+                                label="Mixed Materials"
+                                localtype="box">5</container>
+                     <container id="aspace_15b80e81c333d06708c7cc5763c6ed4f_c2"
+                                localtype="folder"
+                                parent="aspace_15b80e81c333d06708c7cc5763c6ed4f_c1">57</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079920"
+                  id="aspace_4e012154df794b7d111c7f6bf0bd9ed3"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1937 January-April"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1937-01">1937 January</fromdate>
+                           <todate standarddate="1937-04">1937 April</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5191 /locations/9"
+                                containerid="39002035360842"
+                                id="aspace_4e012154df794b7d111c7f6bf0bd9ed3_c1"
+                                label="Mixed Materials"
+                                localtype="box">6</container>
+                     <container id="aspace_4e012154df794b7d111c7f6bf0bd9ed3_c2"
+                                localtype="folder"
+                                parent="aspace_4e012154df794b7d111c7f6bf0bd9ed3_c1">58</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079921"
+                  id="aspace_28071fa5b9ccee3c622689402b6e1105"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1937 May-August"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1937-05">1937 May</fromdate>
+                           <todate standarddate="1937-08">1937 August</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5191 /locations/9"
+                                containerid="39002035360842"
+                                id="aspace_28071fa5b9ccee3c622689402b6e1105_c1"
+                                label="Mixed Materials"
+                                localtype="box">6</container>
+                     <container id="aspace_28071fa5b9ccee3c622689402b6e1105_c2"
+                                localtype="folder"
+                                parent="aspace_28071fa5b9ccee3c622689402b6e1105_c1">59</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079922"
+                  id="aspace_128f8655805b2d4b4761286051d47502"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1937 September-December"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1937-09">1937 September</fromdate>
+                           <todate standarddate="1937-12">1937 December</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5191 /locations/9"
+                                containerid="39002035360842"
+                                id="aspace_128f8655805b2d4b4761286051d47502_c1"
+                                label="Mixed Materials"
+                                localtype="box">6</container>
+                     <container id="aspace_128f8655805b2d4b4761286051d47502_c2"
+                                localtype="folder"
+                                parent="aspace_128f8655805b2d4b4761286051d47502_c1">60</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079923"
+                  id="aspace_be2b3ddcc01e01f26784b46b0a8350a6"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1938 January-April"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1938-01">1938 January</fromdate>
+                           <todate standarddate="1938-04">1938 April</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5191 /locations/9"
+                                containerid="39002035360842"
+                                id="aspace_be2b3ddcc01e01f26784b46b0a8350a6_c1"
+                                label="Mixed Materials"
+                                localtype="box">6</container>
+                     <container id="aspace_be2b3ddcc01e01f26784b46b0a8350a6_c2"
+                                localtype="folder"
+                                parent="aspace_be2b3ddcc01e01f26784b46b0a8350a6_c1">61</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079924"
+                  id="aspace_d33cd2717a720f7d011090863c677736"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1938 May-August"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1938-05">1938 May</fromdate>
+                           <todate standarddate="1938-08">1938 August</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5191 /locations/9"
+                                containerid="39002035360842"
+                                id="aspace_d33cd2717a720f7d011090863c677736_c1"
+                                label="Mixed Materials"
+                                localtype="box">6</container>
+                     <container id="aspace_d33cd2717a720f7d011090863c677736_c2"
+                                localtype="folder"
+                                parent="aspace_d33cd2717a720f7d011090863c677736_c1">62</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079925"
+                  id="aspace_b4cce25a621dd26c027f442f7678808d"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1938 September-December"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1938-09">1938 September</fromdate>
+                           <todate standarddate="1938-12">1938 December</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5191 /locations/9"
+                                containerid="39002035360842"
+                                id="aspace_b4cce25a621dd26c027f442f7678808d_c1"
+                                label="Mixed Materials"
+                                localtype="box">6</container>
+                     <container id="aspace_b4cce25a621dd26c027f442f7678808d_c2"
+                                localtype="folder"
+                                parent="aspace_b4cce25a621dd26c027f442f7678808d_c1">63</container>
+                  </did>
+               </c>
+               <c altrender="/repositories/4/archival_objects/4079926"
+                  id="aspace_a894402b69d5ac6f66f72dbdc77445fe"
+                  level="file">
+                  <did>
+                     <unittitle>Letters</unittitle>
+                     <unitdatestructured altrender="1939 January-April"
+                                         label="creation"
+                                         unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1939-01">1939 January</fromdate>
+                           <todate standarddate="1939-04">1939 April</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/5191 /locations/9"
+                                containerid="39002035360842"
+                                id="aspace_a894402b69d5ac6f66f72dbdc77445fe_c1"
+                                label="Mixed Materials"
+                                localtype="box">6</container>
+                     <container id="aspace_a894402b69d5ac6f66f72dbdc77445fe_c2"
+                                localtype="folder"
+                                parent="aspace_a894402b69d5ac6f66f72dbdc77445fe_c1">64</container>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/39685"
@@ -1028,12 +1350,10 @@
                   level="file">
                   <did>
                      <unittitle>Letters</unittitle>
-                     <unitdatestructured altrender="1937 Jan-1939 Aug"
-                                         label="creation"
-                                         unitdatetype="inclusive">
+                     <unitdatestructured altrender="1939 May-July" label="creation" unitdatetype="inclusive">
                         <daterange>
-                           <fromdate standarddate="1937-01">1937 January</fromdate>
-                           <todate standarddate="1939-08">1939 August</todate>
+                           <fromdate standarddate="1939-05">1939 May</fromdate>
+                           <todate standarddate="1939-07">1939 July</todate>
                         </daterange>
                      </unitdatestructured>
                      <container altrender="/repositories/4/top_containers/5191 /locations/9"
@@ -1041,7 +1361,7 @@
                                 id="aspace_ref53_c1"
                                 label="Mixed Materials"
                                 localtype="box">6</container>
-                     <container id="aspace_ref53_c2" localtype="folder" parent="aspace_ref53_c1">58-65</container>
+                     <container id="aspace_ref53_c2" localtype="folder" parent="aspace_ref53_c1">65</container>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/39686"

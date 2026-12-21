@@ -39,6 +39,9 @@
             <controlnote localtype="onsite">
                <p>Box: 18</p>
             </controlnote>
+            <controlnote localtype="digital">
+               <p>This collection contains <num localtype="objects" altrender="1">1</num> published digital object. And that object are comprised of <num localtype="files" altrender="38">38</num> digital files.</p>
+            </controlnote>
          </notestmt>
       </filedesc>
       <maintenancestatus value="derived"/>
@@ -60,10 +63,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-14T18:01:08-05:00</eventdatetime>
+            <eventdatetime>2026-12-21T18:01:28-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday December 14, 2026 at 18:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Monday December 21, 2026 at 18:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -3195,6 +3198,35 @@ No records are available for the following meetings:
                            <container id="aspace_1a8fb569d646d7acb175d637aae87082_c2"
                                       localtype="folder"
                                       parent="aspace_1a8fb569d646d7acb175d637aae87082_c1">3</container>
+                           <daoset altrender="/repositories/4/digital_objects/370705">
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/manifests/34024454"
+                                   identifier="oid:34024454"
+                                   linktitle="38 images"
+                                   linkrole="text-json"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/iiif/2/34024482/full/!150,150/0/default.jpg"
+                                   identifier="oid:34024454"
+                                   linktitle="38 images"
+                                   linkrole="image-thumbnail"
+                                   show="embed"/>
+                              <dao actuate="onrequest"
+                                   audience="external"
+                                   daotype="unknown"
+                                   href="https://collections.library.yale.edu/catalog/34024454"
+                                   identifier="oid:34024454"
+                                   linktitle="38 images"
+                                   linkrole="text-html"
+                                   show="new"/>
+                              <descriptivenote>
+                                 <p>Memos, pamphlets, reports</p>
+                              </descriptivenote>
+                           </daoset>
                         </did>
                         <scopecontent id="aspace_ebe8ce3fbc711408df1801632f888825">
                            <head>Scope and Contents</head>
