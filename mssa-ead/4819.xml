@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-08T05:35:40-05:00</eventdatetime>
+            <eventdatetime>2026-12-22T03:00:43-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December  8, 2026 at 05:35</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December 22, 2026 at 03:00</eventdescription>
          </maintenanceevent>
          <maintenanceevent>
             <eventtype value="revised"/>
@@ -5482,6 +5482,10 @@ Japanese aggression continued. By January 3, 1932, all of Manchuria was in Japan
                   id="ref290"
                   level="file">
                   <did>
+                     <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                        <quantity>29</quantity>
+                        <unittype>Folders</unittype>
+                     </physdescstructured>
                      <unitdatestructured altrender="1950 March-July 19"
                                          label="creation"
                                          unitdatetype="inclusive">
