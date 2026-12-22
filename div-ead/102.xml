@@ -41,7 +41,7 @@
                <p>Boxes: 1-15</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="184">184</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="3373">3,373</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="184">184</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="3386">3,386</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-06-23T18:02:16-04:00</eventdatetime>
+            <eventdatetime>2026-12-22T18:00:31-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday June 23, 2026 at 18:02</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December 22, 2026 at 18:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -1675,16 +1675,35 @@
                                 label="Mixed Materials"
                                 localtype="box">7</container>
                      <container id="aspace_ref36_c2" localtype="folder" parent="aspace_ref36_c1">94</container>
-                     <dao actuate="onrequest"
-                          altrender="/repositories/4/digital_objects/126225"
-                          daotype="unknown"
-                          href="https://adhoc.yalepages.org/Media/PDFs/HildrethPapers/Box_7/rg_015_007_094.pdf"
-                          identifier="https://adhoc.yalepages.org/Media/PDFs/HildrethPapers/Box_7/rg_015_007_094.pdf"
-                          show="new">
+                     <daoset altrender="/repositories/4/digital_objects/370707">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/manifests/34025661"
+                             identifier="oid:34025661"
+                             linktitle="13 images"
+                             linkrole="text-json"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/iiif/2/34025665/full/!150,150/0/default.jpg"
+                             identifier="oid:34025661"
+                             linktitle="13 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34025661"
+                             identifier="oid:34025661"
+                             linktitle="13 images"
+                             linkrole="text-html"
+                             show="new"/>
                         <descriptivenote>
-                           <p>RG15_Box7_Folder94</p>
+                           <p>Associate Mission Treasurers (See also: Lacey, Ethel)</p>
                         </descriptivenote>
-                     </dao>
+                     </daoset>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/33890"

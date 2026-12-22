@@ -41,7 +41,7 @@
                <p>Boxes: 1-52</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="19">19</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="939">939</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="20">20</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1029">1,029</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-03T18:01:58-05:00</eventdatetime>
+            <eventdatetime>2026-12-22T18:00:53-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday November  3, 2026 at 18:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December 22, 2026 at 18:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -7126,6 +7126,35 @@
                              label="Mixed Materials"
                              localtype="box">33</container>
                   <container id="aspace_ref389_c2" localtype="folder" parent="aspace_ref389_c1">89</container>
+                  <daoset altrender="/repositories/4/digital_objects/370733">
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/manifests/34027812"
+                          identifier="oid:34027812"
+                          linktitle="90 images"
+                          linkrole="text-json"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/iiif/2/34027876/full/!150,150/0/default.jpg"
+                          identifier="oid:34027812"
+                          linktitle="90 images"
+                          linkrole="image-thumbnail"
+                          show="embed"/>
+                     <dao actuate="onrequest"
+                          audience="external"
+                          daotype="unknown"
+                          href="https://collections.library.yale.edu/catalog/34027812"
+                          identifier="oid:34027812"
+                          linktitle="90 images"
+                          linkrole="text-html"
+                          show="new"/>
+                     <descriptivenote>
+                        <p>Including: "Rural Reconstruction in Kiangsi," Kuling Estate Council Minutes, Program of the Nanking Theological Seminary</p>
+                     </descriptivenote>
+                  </daoset>
                </did>
             </c>
             <c altrender="/repositories/4/archival_objects/105185"

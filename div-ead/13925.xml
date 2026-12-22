@@ -40,7 +40,7 @@
                <p>Box: 195</p>
             </controlnote>
             <controlnote localtype="digital">
-               <p>This collection contains <num localtype="objects" altrender="15">15</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1301">1,301</num> digital files.</p>
+               <p>This collection contains <num localtype="objects" altrender="16">16</num> published digital objects. And those objects are comprised of <num localtype="files" altrender="1616">1,616</num> digital files.</p>
             </controlnote>
          </notestmt>
       </filedesc>
@@ -63,10 +63,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-19T18:02:22-05:00</eventdatetime>
+            <eventdatetime>2026-12-22T18:02:29-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Saturday December 19, 2026 at 18:02</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December 22, 2026 at 18:02</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -3418,6 +3418,27 @@
                      <container id="aspace_f34c0172521b90d8c5b3d2832d4c2d83_c2"
                                 localtype="folder"
                                 parent="aspace_f34c0172521b90d8c5b3d2832d4c2d83_c1">10-11</container>
+                     <daoset altrender="/repositories/4/digital_objects/370741">
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/images/placeholder_restricted.png"
+                             identifier="oid:34028479"
+                             linktitle="315 images"
+                             linkrole="image-thumbnail"
+                             show="embed"/>
+                        <dao actuate="onrequest"
+                             audience="external"
+                             daotype="unknown"
+                             href="https://collections.library.yale.edu/catalog/34028479"
+                             identifier="oid:34028479"
+                             linktitle="315 images"
+                             linkrole="text-html"
+                             show="new"/>
+                        <descriptivenote>
+                           <p>National Student Relief Committee</p>
+                        </descriptivenote>
+                     </daoset>
                   </did>
                   <scopecontent id="aspace_c2c9c0cc73cc4bbafec08dbb8aa6de55">
                      <head>Scope and Contents</head>
