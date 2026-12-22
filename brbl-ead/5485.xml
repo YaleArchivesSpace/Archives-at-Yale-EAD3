@@ -74,10 +74,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-18T23:01:44-05:00</eventdatetime>
+            <eventdatetime>2026-12-21T23:01:05-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December 18, 2026 at 23:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Monday December 21, 2026 at 23:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -181829,6 +181829,11 @@
             level="series">
             <did>
                <unittitle>Collections</unittitle>
+               <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
+                  <quantity>73.80</quantity>
+                  <unittype>Linear Feet</unittype>
+               </physdescstructured>
+               <physdesc localtype="container_summary">(94 boxes)</physdesc>
                <unitdate label="creation" unitdatetype="inclusive">1877- 2011</unitdate>
             </did>
             <c altrender="/repositories/11/archival_objects/3961325"
