@@ -71,10 +71,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2025-03-18T05:47:47-04:00</eventdatetime>
+            <eventdatetime>2026-12-23T03:01:05-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday March 18, 2025 at 05:47</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 23, 2026 at 03:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2836,6 +2836,25 @@
                   <unittitle>Yale promotion publications</unittitle>
                </did>
             </c>
+         </c>
+         <c altrender="/repositories/12/archival_objects/3865977"
+            id="aspace_da806dad14b7de075a245a8d7c574ddc"
+            level="series">
+            <did>
+               <unittitle>Records of Jonathan Fanton</unittitle>
+               <unitid>Accession 2021-A-0011</unitid>
+               <unitdatestructured altrender="1962-1982" label="creation" unitdatetype="inclusive">
+                  <daterange>
+                     <fromdate standarddate="1962">1962</fromdate>
+                     <todate standarddate="1982">1982</todate>
+                  </daterange>
+               </unitdatestructured>
+            </did>
+            <accessrestrict id="aspace_f464bffc370320a3f8dfa9f340eb275f"
+                            localtype="RestrictedSpecColl">
+               <head>Conditions Governing Access</head>
+               <p>Restricted until January 1, 2099.</p>
+            </accessrestrict>
          </c>
       </dsc>
    </archdesc>
