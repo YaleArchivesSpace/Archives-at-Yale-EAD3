@@ -72,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-04T18:05:40-05:00</eventdatetime>
+            <eventdatetime>2026-12-30T18:01:29-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday December  4, 2026 at 18:05</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 30, 2026 at 18:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -692,11 +692,11 @@
                level="file">
                <did>
                   <unittitle>Miscellaneous, including Chinese language material</unittitle>
-                  <unitdatestructured altrender="1928-1961, n.d."
+                  <unitdatestructured altrender="1922-1961, undated"
                                       label="creation"
                                       unitdatetype="inclusive">
                      <daterange>
-                        <fromdate standarddate="1928">1928</fromdate>
+                        <fromdate standarddate="1922">1922</fromdate>
                         <todate standarddate="1961">1961</todate>
                      </daterange>
                   </unitdatestructured>
@@ -707,6 +707,10 @@
                              localtype="box">2</container>
                   <container id="aspace_ref22_c2" localtype="folder" parent="aspace_ref22_c1">25</container>
                </did>
+               <scopecontent id="aspace_8b9bfdc1ed24e39bbe6dffef310a3ca1">
+                  <head>Scope and Contents</head>
+                  <p>Includes 1941 Student Handbook for Fukien Christian University, 1922 prospectus for Xuzhou Zhengxin Girls' Middle School in Jiangsu Province.</p>
+               </scopecontent>
             </c>
          </c>
       </dsc>

@@ -72,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-06-12T18:00:47-04:00</eventdatetime>
+            <eventdatetime>2026-12-30T18:01:27-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Friday June 12, 2026 at 18:00</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 30, 2026 at 18:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -491,8 +491,11 @@
                id="ref26"
                level="file">
                <did>
-                  <unittitle>Scripture selections and tracts - in Chinese</unittitle>
-                  <unitdate label="creation" unitdatetype="inclusive">n.d.</unitdate>
+                  <unittitle>Chinese language scripture selections and booklet titled <title>
+                        <part>Daily Devotional Schedule / Upper Room</part>
+                     </title>
+                  </unittitle>
+                  <unitdate label="creation" unitdatetype="inclusive">1949, undated</unitdate>
                   <container altrender="/repositories/4/top_containers/4502 /locations/9"
                              containerid="39002038424066"
                              id="aspace_ref26_c1"
@@ -505,8 +508,15 @@
                id="ref27"
                level="file">
                <did>
-                  <unittitle>Additional Chinese language material</unittitle>
-                  <unitdate label="creation" unitdatetype="inclusive">n.d.</unitdate>
+                  <unittitle>Chinese language material including religious education booklet, booklet of tangram/geometric puzzles, Nanjing Christian Council directory, fundraising appeal for church, tourist materials, tracts, personal letters, prospectus for Laura Haygood Normal School.  See folder for detailed list.</unittitle>
+                  <unitdatestructured altrender="1927-1941, undated"
+                                      label="creation"
+                                      unitdatetype="inclusive">
+                     <daterange>
+                        <fromdate standarddate="1927">1927</fromdate>
+                        <todate standarddate="1941">1941</todate>
+                     </daterange>
+                  </unitdatestructured>
                   <container altrender="/repositories/4/top_containers/4502 /locations/9"
                              containerid="39002038424066"
                              id="aspace_ref27_c1"

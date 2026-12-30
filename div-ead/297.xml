@@ -76,10 +76,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-29T18:00:47-05:00</eventdatetime>
+            <eventdatetime>2026-12-30T18:01:00-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Tuesday December 29, 2026 at 18:00</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 30, 2026 at 18:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -24344,7 +24344,7 @@ Groff was a nurse who served primarily at St. Luke's Hospital in Shanghai along 
                              linkrole="text-html"
                              show="new"/>
                         <descriptivenote>
-                           <p>Chinese language material</p>
+                           <p>Chinese language material,  including personal letters and a school transcript</p>
                         </descriptivenote>
                      </daoset>
                   </did>
@@ -43252,11 +43252,36 @@ In 1923, the family returned to the U.S. on furlough, allowing both Grace and Ch
                                 parent="aspace_0e39592c9bbc1f68facdfd4ac60d5d38_c1">38</container>
                   </did>
                </c>
+               <c altrender="/repositories/4/archival_objects/4080075"
+                  id="aspace_a0a7f2b8342c1185f980fecb3f505ba2"
+                  level="file">
+                  <did>
+                     <unittitle>Collected material: Chinese language materials including government documents, Chinese pronunciation chart, church program</unittitle>
+                     <unitdatestructured label="creation" unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1940">1940</fromdate>
+                           <todate standarddate="1942">1942</todate>
+                        </daterange>
+                     </unitdatestructured>
+                     <container altrender="/repositories/4/top_containers/11951 /locations/2"
+                                containerid="39002131150782"
+                                id="aspace_a0a7f2b8342c1185f980fecb3f505ba2_c1"
+                                label="Mixed Materials"
+                                localtype="box">338</container>
+                     <container id="aspace_a0a7f2b8342c1185f980fecb3f505ba2_c2"
+                                localtype="folder"
+                                parent="aspace_a0a7f2b8342c1185f980fecb3f505ba2_c1">38-39</container>
+                  </did>
+                  <scopecontent id="aspace_bc5d5c108ca3297ed12f7bd65ffe0a04">
+                     <head>Scope and Contents</head>
+                     <p>Material includes a chart titled "Phonetic Alphabet", designed for teaching Chinese pronunciation, documents for travel issued by Shaowu County Government in Fujian Province, the printed program for the Christmas Eve service held by Fukien Christian University, an obituary notice, and a calling card used as a letter of introduction for the Manager of the Mutual Benefit Society, Qujiang.</p>
+                  </scopecontent>
+               </c>
                <c altrender="/repositories/4/archival_objects/116320"
                   id="ref2020"
                   level="file">
                   <did>
-                     <unittitle>Collected material, incl. Chinese language material, articles, programs, songbook</unittitle>
+                     <unittitle>Collected material, incl. articles, programs, songbook</unittitle>
                      <unitdatestructured altrender="1936-1937 , n.d."
                                          label="creation"
                                          unitdatetype="inclusive">
@@ -43272,7 +43297,7 @@ In 1923, the family returned to the U.S. on furlough, allowing both Grace and Ch
                                 localtype="box">338</container>
                      <container id="aspace_ref2020_c2"
                                 localtype="folder"
-                                parent="aspace_ref2020_c1">39-41</container>
+                                parent="aspace_ref2020_c1">40-41</container>
                   </did>
                </c>
                <c altrender="/repositories/4/archival_objects/116321"
@@ -44885,7 +44910,7 @@ In 1923, the family returned to the U.S. on furlough, allowing both Grace and Ch
                                          unitdatetype="inclusive">
                         <daterange>
                            <fromdate standarddate="1927">1927</fromdate>
-                           <todate standarddate="1933">1933</todate>
+                           <todate standarddate="1949">1949</todate>
                         </daterange>
                      </unitdatestructured>
                      <container altrender="/repositories/4/top_containers/11992 /locations/2"
@@ -44897,6 +44922,16 @@ In 1923, the family returned to the U.S. on furlough, allowing both Grace and Ch
                                 localtype="folder"
                                 parent="aspace_ref2101_c1">11-15</container>
                   </did>
+                  <scopecontent id="aspace_9afc5e6f87160cfcca20dae7b553e822">
+                     <head>Scope and Contents</head>
+                     <p>Chinese language publications include <title>
+                           <part>We Build Better Homes</part>
+                        </title>, <title>
+                           <part>We Use What We Havw</part>
+                        </title>, <title>
+                           <part>We Build Better Communities</part>
+                        </title>, and a commemorative publication of the Lutheran Church in Shandong, celebrating its 50th anniversary (1888–1948).</p>
+                  </scopecontent>
                </c>
             </c>
             <c altrender="/repositories/4/archival_objects/116391"

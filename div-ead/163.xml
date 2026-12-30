@@ -72,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-05-18T18:00:47-04:00</eventdatetime>
+            <eventdatetime>2026-12-30T18:01:32-05:00</eventdatetime>
             <agenttype value="machine"/>
-            <agent>ArchivesSpace yale-rebased-v3.3.1</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday May 18, 2026 at 18:00</eventdescription>
+            <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday December 30, 2026 at 18:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2947,7 +2947,13 @@
                   id="ref175"
                   level="file">
                   <did>
-                     <unittitle>Chinese language material</unittitle>
+                     <unittitle>Chinese language material including banknote, obituary notices, New Year's blessing scroll and personal greeting, letter requesting help in finding employment for daughter, invitations, farewell keepsakes,  Chinese Christian household motto sheet, photograph</unittitle>
+                     <unitdatestructured label="creation" unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1949">1949</fromdate>
+                           <todate standarddate="1961">1961</todate>
+                        </daterange>
+                     </unitdatestructured>
                      <container altrender="/repositories/4/top_containers/6214 /locations/9"
                                 containerid="39002084396689"
                                 id="aspace_ref175_c1"
@@ -2955,6 +2961,10 @@
                                 localtype="box">12</container>
                      <container id="aspace_ref175_c2" localtype="folder" parent="aspace_ref175_c1">63</container>
                   </did>
+                  <scopecontent id="aspace_23fa2f313f0a9844832ace4e9eaf136f">
+                     <head>Scope and Contents</head>
+                     <p>The photograph is of the combined choir at the Shanghai Christian Youth Christmas Music Worship Service held at Moore Memorial Church on December 27–28, 1952.</p>
+                  </scopecontent>
                </c>
                <c altrender="/repositories/4/archival_objects/52757"
                   id="ref176"
