@@ -75,10 +75,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-12-21T18:01:20-05:00</eventdatetime>
+            <eventdatetime>2026-12-31T18:00:57-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Monday December 21, 2026 at 18:01</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 31, 2026 at 18:00</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -1903,7 +1903,13 @@
                   id="aspace_8a2f1284a0bf9fa68f9758f9ff7b6d41"
                   level="file">
                   <did>
-                     <unittitle>Chinese language materials</unittitle>
+                     <unittitle>Chinese language material related to Yenching University, including bulletins of the Yenching University Anti-Hunger, Anti-Persecution Action Committee, Yenching University Human Rights Protection Committee, and Yenching University Child Welfare Station</unittitle>
+                     <unitdatestructured label="creation" unitdatetype="inclusive">
+                        <daterange>
+                           <fromdate standarddate="1947">1947</fromdate>
+                           <todate standarddate="1948">1948</todate>
+                        </daterange>
+                     </unitdatestructured>
                      <container altrender="/repositories/4/top_containers/236282 /locations/9"
                                 containerid="39002129364072"
                                 id="aspace_8a2f1284a0bf9fa68f9758f9ff7b6d41_c1"

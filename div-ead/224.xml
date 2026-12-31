@@ -72,10 +72,10 @@
       <maintenancehistory>
          <maintenanceevent>
             <eventtype value="derived"/>
-            <eventdatetime>2026-11-04T18:02:02-05:00</eventdatetime>
+            <eventdatetime>2026-12-31T18:01:00-05:00</eventdatetime>
             <agenttype value="machine"/>
             <agent>ArchivesSpace v3.3.1-yale-prod-10282026</agent>
-            <eventdescription>This finding aid was produced using ArchivesSpace on Wednesday November  4, 2026 at 18:02</eventdescription>
+            <eventdescription>This finding aid was produced using ArchivesSpace on Thursday December 31, 2026 at 18:01</eventdescription>
          </maintenanceevent>
       </maintenancehistory>
    </control>
@@ -2574,7 +2574,15 @@
                id="ref131"
                level="file">
                <did>
-                  <unittitle>Chinese language materials</unittitle>
+                  <unittitle>Chinese language materials including handmade card, calendar page, personal letter, bank check</unittitle>
+                  <unitdatestructured altrender="1930-1934, undated"
+                                      label="creation"
+                                      unitdatetype="inclusive">
+                     <daterange>
+                        <fromdate standarddate="1930">1930</fromdate>
+                        <todate standarddate="1934">1934</todate>
+                     </daterange>
+                  </unitdatestructured>
                   <container altrender="/repositories/4/top_containers/7717 /locations/9"
                              containerid="39002054419636"
                              id="aspace_ref131_c1"
@@ -2582,6 +2590,10 @@
                              localtype="box">9</container>
                   <container id="aspace_ref131_c2" localtype="folder" parent="aspace_ref131_c1">124</container>
                </did>
+               <scopecontent id="aspace_0c1ad45422a2aed68f4a9fc23e7a37e8">
+                  <head>Scope and Contents</head>
+                  <p>The card incorporates the character "wei" which was the Wickes' Chinese name. The letter is from Wang Wenzhi to Pastor Wei , accepting an invitation to attend the church's 50th anniversary celebration and deliver a speech.</p>
+               </scopecontent>
             </c>
             <c altrender="/repositories/4/archival_objects/71902"
                id="ref132"
